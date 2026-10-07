@@ -273,7 +273,60 @@ tables:
         rarity: 2
       - item: minecraft:diamond
         rarity: 2
+      - item: minecraft:lead
+        rarity: 5
+      - item: minecraft:enchanted_golden_apple
+        rarity: 1
+      - item: minecraft:music_disc_13
+        rarity: 4
+      - item: minecraft:music_disc_cat
+        rarity: 4
+      - item: minecraft:chainmail_chestplate
+        rarity: 2
+      - item: minecraft:diamond_hoe
+        rarity: 4
+      - item: minecraft:diamond_chestplate
+        rarity: 1
+      - item: minecraft:gold_ingot
+        rarity: 1
+        amount: 1-4
+      - item: minecraft:wheat
+        rarity: 4
+        amount: 1-4
+      - item: minecraft:bucket
+        rarity: 2
+      - item: minecraft:redstone
+        rarity: 3
+        amount: 1-4
+      - item: minecraft:coal
+        rarity: 3
+        amount: 1-4
+      - item: minecraft:melon_seeds
+        rarity: 2
+        amount: 2-4
+      - item: minecraft:pumpkin_seeds
+        rarity: 2
+        amount: 2-4
+      - item: minecraft:beetroot_seeds
+        rarity: 2
+        amount: 2-4
+      - item: minecraft:resin_clump
+        rarity: 9
+        amount: 2-4
+      - item: minecraft:bone
+        rarity: 10
+        amount: 1-8
+      - item: minecraft:rotten_flesh
+        rarity: 10
+        amount: 1-8
+      - item: minecraft:string
+        rarity: 10
+        amount: 1-8
     - draws: 1
       loot:
       - item: minecraft:trial_key
+        rarity: 1
+    - draws: 1
+      loot:
+      - item: minecraft:vex_armor_trim_smithing_template
         rarity: 1

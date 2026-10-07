@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.4.0 - 2026-10-07
+- Village chests now also hold the things plain Minecraft puts in them: beetroot seeds and beetroot soup in snowy villages, bread, apples, emeralds, sweet berries, saddles and more, plus the same small chance of a bundle. Each one turns up about as often as in plain Minecraft, on top of the pack's own loot
+- Pillager outpost chests can now also hold a crossbow, crops, dark oak logs and a goat horn, like in plain Minecraft
+- The pillagers, vindicators and illusioner guarding outposts no longer disappear when nobody is around. They now stay put until you get there, and so do the caged allays
+- Barrels at the fishermen's huts and the market stalls, and two chests in a savanna house, now have loot. They were always empty before
+- A big plains tree with hanging lanterns, which was in the pack but never used, now grows in plains villages
+- Pillager outposts can now, once in a while, have a witch, an evoker or a friendly allay hanging around with the usual guards
+
 ## v1.3.2 - 2026-09-27
 - Fixed villagers getting stuck at some doorways: a rug placed right against the door was making the opening too narrow to walk through, in 17 buildings across every village type
 

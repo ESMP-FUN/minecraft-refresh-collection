@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.3.0 - 2026-10-07
+- Trial Chambers now appear about 40% less often. The chambers are much bigger than normal ones, so the world was getting crowded with them
+- Only new, unexplored parts of the world are affected. Ones that already generated stay where they are
+- Chests, barrels and reward vaults now also hold the things plain Minecraft puts in them (stone tools, torches, tuff, arrows, a golden apple now and then, and so on). Each one turns up about as often as in plain Minecraft, on top of the pack's own loot
+- The supply chests in the rooms now also get one to three extra items from plain Minecraft's supply barrels, which can include a diamond, a compass or diamond tools
+- Five chests and barrels in the large chambers were always empty. They now have loot
+- A second version of the small tree room, which was in the pack but never used, now shows up
+- Two new boss fights: a skeleton and a zombie in enchanted diamond armour with a sword and shield. In an ominous trial they wear netherite and carry an axe and a mace
+- Removed three empty room files that could never generate
+
 ## v1.2.0 - 2026-09-19
 - Now works on both Minecraft 26.2 and 26.3 from the same download - the pack picks the right version for you
 - Updated everything 26.3 changed: loot tables, chest and barrel rewards, weathered blocks and the mobs that guard the place

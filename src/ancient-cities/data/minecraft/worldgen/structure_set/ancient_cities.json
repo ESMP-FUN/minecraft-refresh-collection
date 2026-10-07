@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "minecraft:ancient_city",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 20083232,
+    "spacing": 31,
+    "separation": 10,
+    "type": "minecraft:random_spread"
+  }
+}

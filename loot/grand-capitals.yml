@@ -13,26 +13,60 @@
 # =============================================================
 tables:
   minecraft/chests/pillager_outpost:
-    draws: 10
-    loot:
-    - item: minecraft:emerald
-      rarity: 10
-    - item: minecraft:emerald_block
-      rarity: 2
-    - item: minecraft:name_tag
-      rarity: 2
-    - item: minecraft:experience_bottle
-      rarity: 7
-    - item: minecraft:iron_ingot
-      rarity: 7
-    - item: minecraft:sentry_armor_trim_smithing_template
-      rarity: 1
-    - item: minecraft:diamond
-      rarity: 1
-    - item: minecraft:target
-      rarity: 2
-    - item: minecraft:book
-      rarity: 1
+    pools:
+    - draws: 10
+      loot:
+      - item: minecraft:emerald
+        rarity: 10
+      - item: minecraft:emerald_block
+        rarity: 2
+      - item: minecraft:name_tag
+        rarity: 2
+      - item: minecraft:experience_bottle
+        rarity: 7
+      - item: minecraft:iron_ingot
+        rarity: 7
+      - item: minecraft:sentry_armor_trim_smithing_template
+        rarity: 1
+      - item: minecraft:diamond
+        rarity: 1
+      - item: minecraft:target
+        rarity: 2
+      - item: minecraft:book
+        rarity: 1
+      - item: minecraft:string
+        rarity: 2
+        amount: 1-6
+      - item: minecraft:arrow
+        rarity: 2
+        amount: 2-7
+      - item: minecraft:tripwire_hook
+        rarity: 1
+        amount: 1-3
+    - draws: 0-1
+      loot:
+      - item: minecraft:crossbow
+        rarity: 1
+    - draws: 2-3
+      loot:
+      - item: minecraft:wheat
+        rarity: 7
+        amount: 3-5
+      - item: minecraft:potato
+        rarity: 5
+        amount: 2-5
+      - item: minecraft:carrot
+        rarity: 5
+        amount: 3-5
+    - draws: 1-3
+      loot:
+      - item: minecraft:dark_oak_log
+        rarity: 1
+        amount: 2-3
+    - draws: 0-1
+      loot:
+      - item: minecraft:goat_horn
+        rarity: 1
   minecraft/chests/village/village_armorer:
     draws: 10
     loot:
@@ -58,6 +92,11 @@ tables:
       rarity: 1
     - item: minecraft:cobweb
       rarity: 7
+    - item: minecraft:bread
+      rarity: 4
+      amount: 1-4
+    - item: minecraft:emerald
+      rarity: 1
   minecraft/chests/village/village_butcher:
     draws: 10
     loot:
@@ -93,6 +132,11 @@ tables:
       rarity: 1
     - item: minecraft:cobweb
       rarity: 7
+    - item: minecraft:emerald
+      rarity: 1
+    - item: minecraft:wheat
+      rarity: 4
+      amount: 1-3
   minecraft/chests/village/village_cartographer:
     pools:
     - draws: 10
@@ -111,41 +155,65 @@ tables:
         rarity: 4
       - item: minecraft:cobweb
         rarity: 20
+      - item: minecraft:bread
+        rarity: 7
+        amount: 1-4
+      - item: minecraft:stick
+        rarity: 2
+        amount: 1-2
     - draws: 1
       loot:
       - item: minecraft:book
         rarity: 1
+    - draws: 1
+      loot:
+      - item: minecraft:bundle
+        rarity: 1
+        amount: 1
   minecraft/chests/village/village_desert_house:
-    draws: 15
-    loot:
-    - item: minecraft:emerald
-      rarity: 1
-    - item: minecraft:acacia_sapling
-      rarity: 2
-    - item: minecraft:dead_bush
-      rarity: 2
-    - item: minecraft:stick
-      rarity: 2
-    - item: minecraft:flower_pot
-      rarity: 2
-    - item: minecraft:beetroot
-      rarity: 5
-    - item: minecraft:melon_slice
-      rarity: 5
-    - item: minecraft:wheat
-      rarity: 10
-    - item: minecraft:bread
-      rarity: 5
-    - item: minecraft:book
-      rarity: 1
-    - item: minecraft:paper
-      rarity: 1
-    - item: minecraft:hay_block
-      rarity: 3
-    - item: minecraft:brick
-      rarity: 3
-    - item: minecraft:poppy
-      rarity: 3
+    pools:
+    - draws: 15
+      loot:
+      - item: minecraft:emerald
+        rarity: 1
+      - item: minecraft:acacia_sapling
+        rarity: 2
+      - item: minecraft:dead_bush
+        rarity: 2
+      - item: minecraft:stick
+        rarity: 2
+      - item: minecraft:flower_pot
+        rarity: 2
+      - item: minecraft:beetroot
+        rarity: 5
+      - item: minecraft:melon_slice
+        rarity: 5
+      - item: minecraft:wheat
+        rarity: 10
+      - item: minecraft:bread
+        rarity: 5
+      - item: minecraft:book
+        rarity: 1
+      - item: minecraft:paper
+        rarity: 1
+      - item: minecraft:hay_block
+        rarity: 3
+      - item: minecraft:brick
+        rarity: 3
+      - item: minecraft:poppy
+        rarity: 3
+      - item: minecraft:clay_ball
+        rarity: 1
+      - item: minecraft:green_dye
+        rarity: 1
+      - item: minecraft:cactus
+        rarity: 5
+        amount: 1-4
+    - draws: 1
+      loot:
+      - item: minecraft:bundle
+        rarity: 1
+        amount: 1
   minecraft/chests/village/village_fisher:
     draws: 10
     loot:
@@ -167,6 +235,17 @@ tables:
       rarity: 3
     - item: minecraft:cobweb
       rarity: 7
+    - item: minecraft:emerald
+      rarity: 2
+    - item: minecraft:barrel
+      rarity: 2
+      amount: 1-3
+    - item: minecraft:wheat_seeds
+      rarity: 5
+      amount: 1-3
+    - item: minecraft:coal
+      rarity: 3
+      amount: 1-3
   minecraft/chests/village/village_fletcher:
     draws: 10
     loot:
@@ -186,6 +265,14 @@ tables:
       rarity: 3
     - item: minecraft:cobweb
       rarity: 7
+    - item: minecraft:emerald
+      rarity: 1
+    - item: minecraft:feather
+      rarity: 6
+      amount: 1-3
+    - item: minecraft:egg
+      rarity: 2
+      amount: 1-3
   minecraft/chests/village/village_mason:
     draws: 10
     loot:
@@ -205,66 +292,121 @@ tables:
       rarity: 5
     - item: minecraft:cobweb
       rarity: 7
-  minecraft/chests/village/village_plains_house:
-    draws: 15
-    loot:
-    - item: minecraft:emerald
-      rarity: 1
-    - item: minecraft:oak_sapling
-      rarity: 2
-    - item: minecraft:stick
-      rarity: 2
-    - item: minecraft:flower_pot
-      rarity: 2
-    - item: minecraft:carrot
-      rarity: 5
-    - item: minecraft:potato
-      rarity: 5
-    - item: minecraft:wheat
-      rarity: 10
-    - item: minecraft:bread
-      rarity: 5
-    - item: minecraft:book
-      rarity: 1
-    - item: minecraft:paper
-      rarity: 1
-    - item: minecraft:hay_block
-      rarity: 3
-    - item: minecraft:brick
-      rarity: 3
-    - item: minecraft:poppy
-      rarity: 3
-  minecraft/chests/village/village_savanna_house:
-    draws: 15
-    loot:
-    - item: minecraft:emerald
-      rarity: 1
-    - item: minecraft:acacia_sapling
-      rarity: 2
-    - item: minecraft:dead_bush
-      rarity: 2
-    - item: minecraft:stick
-      rarity: 2
-    - item: minecraft:flower_pot
-      rarity: 2
-    - item: minecraft:potato
-      rarity: 5
-    - item: minecraft:melon_slice
-      rarity: 5
-    - item: minecraft:wheat
-      rarity: 10
-    - item: minecraft:bread
-      rarity: 5
-    - item: minecraft:book
-      rarity: 1
-    - item: minecraft:paper
-      rarity: 1
-    - item: minecraft:hay_block
-      rarity: 3
     - item: minecraft:clay_ball
-      rarity: 3
-    - item: minecraft:poppy
-      rarity: 3
+      rarity: 2
+      amount: 1-3
+    - item: minecraft:flower_pot
+      rarity: 2
+    - item: minecraft:stone_bricks
+      rarity: 4
+    - item: minecraft:bread
+      rarity: 9
+      amount: 1-4
+    - item: minecraft:yellow_dye
+      rarity: 2
+    - item: minecraft:smooth_stone
+      rarity: 2
+    - item: minecraft:emerald
+      rarity: 2
+  minecraft/chests/village/village_plains_house:
+    pools:
+    - draws: 15
+      loot:
+      - item: minecraft:emerald
+        rarity: 1
+      - item: minecraft:oak_sapling
+        rarity: 2
+      - item: minecraft:stick
+        rarity: 2
+      - item: minecraft:flower_pot
+        rarity: 2
+      - item: minecraft:carrot
+        rarity: 5
+      - item: minecraft:potato
+        rarity: 5
+      - item: minecraft:wheat
+        rarity: 10
+      - item: minecraft:bread
+        rarity: 5
+      - item: minecraft:book
+        rarity: 1
+      - item: minecraft:paper
+        rarity: 1
+      - item: minecraft:hay_block
+        rarity: 3
+      - item: minecraft:brick
+        rarity: 3
+      - item: minecraft:poppy
+        rarity: 3
+      - item: minecraft:gold_nugget
+        rarity: 1
+        amount: 1-3
+      - item: minecraft:dandelion
+        rarity: 1
+      - item: minecraft:apple
+        rarity: 4
+        amount: 1-5
+      - item: minecraft:feather
+        rarity: 1
+    - draws: 1
+      loot:
+      - item: minecraft:bundle
+        rarity: 1
+        amount: 1
+  minecraft/chests/village/village_savanna_house:
+    pools:
+    - draws: 15
+      loot:
+      - item: minecraft:emerald
+        rarity: 1
+      - item: minecraft:acacia_sapling
+        rarity: 2
+      - item: minecraft:dead_bush
+        rarity: 2
+      - item: minecraft:stick
+        rarity: 2
+      - item: minecraft:flower_pot
+        rarity: 2
+      - item: minecraft:potato
+        rarity: 5
+      - item: minecraft:melon_slice
+        rarity: 5
+      - item: minecraft:wheat
+        rarity: 10
+      - item: minecraft:bread
+        rarity: 5
+      - item: minecraft:book
+        rarity: 1
+      - item: minecraft:paper
+        rarity: 1
+      - item: minecraft:hay_block
+        rarity: 3
+      - item: minecraft:clay_ball
+        rarity: 3
+      - item: minecraft:poppy
+        rarity: 3
+      - item: minecraft:gold_nugget
+        rarity: 1
+        amount: 1-3
+      - item: minecraft:short_grass
+        rarity: 2
+      - item: minecraft:tall_grass
+        rarity: 2
+      - item: minecraft:wheat_seeds
+        rarity: 4
+        amount: 1-5
+      - item: minecraft:saddle
+        rarity: 1
+      - item: minecraft:torch
+        rarity: 1
+        amount: 1-2
+      - item: minecraft:bucket
+        rarity: 1
+    - draws: 1
+      loot:
+      - item: minecraft:bundle
+        rarity: 1
+        amount: 1
   minecraft/chests/village/village_shepherd:
     draws: 10
     loot:
@@ -288,83 +430,153 @@ tables:
       rarity: 10
     - item: minecraft:cobweb
       rarity: 7
+    - item: minecraft:light_gray_wool
+      rarity: 3
+      amount: 1-3
+    - item: minecraft:emerald
+      rarity: 1
+    - item: minecraft:wheat
+      rarity: 8
+      amount: 1-6
   minecraft/chests/village/village_snowy_house:
-    draws: 15
-    loot:
-    - item: minecraft:emerald
-      rarity: 1
-    - item: minecraft:spruce_sapling
-      rarity: 2
-    - item: minecraft:snowball
-      rarity: 2
-    - item: minecraft:stick
-      rarity: 2
-    - item: minecraft:flower_pot
-      rarity: 2
-    - item: minecraft:beetroot
-      rarity: 5
-    - item: minecraft:potato
-      rarity: 5
-    - item: minecraft:ice
-      rarity: 10
-    - item: minecraft:pumpkin_pie
-      rarity: 5
-    - item: minecraft:book
-      rarity: 1
-    - item: minecraft:paper
-      rarity: 1
-    - item: minecraft:snow_block
-      rarity: 3
-    - item: minecraft:brick
-      rarity: 3
-    - item: minecraft:poppy
-      rarity: 3
+    pools:
+    - draws: 15
+      loot:
+      - item: minecraft:emerald
+        rarity: 1
+      - item: minecraft:spruce_sapling
+        rarity: 2
+      - item: minecraft:snowball
+        rarity: 2
+      - item: minecraft:stick
+        rarity: 2
+      - item: minecraft:flower_pot
+        rarity: 2
+      - item: minecraft:beetroot
+        rarity: 5
+      - item: minecraft:potato
+        rarity: 5
+      - item: minecraft:ice
+        rarity: 10
+      - item: minecraft:pumpkin_pie
+        rarity: 5
+      - item: minecraft:book
+        rarity: 1
+      - item: minecraft:paper
+        rarity: 1
+      - item: minecraft:snow_block
+        rarity: 3
+      - item: minecraft:brick
+        rarity: 3
+      - item: minecraft:poppy
+        rarity: 3
+      - item: minecraft:blue_ice
+        rarity: 1
+      - item: minecraft:bread
+        rarity: 3
+        amount: 1-4
+      - item: minecraft:beetroot_seeds
+        rarity: 3
+        amount: 1-5
+      - item: minecraft:beetroot_soup
+        rarity: 1
+      - item: minecraft:furnace
+        rarity: 1
+      - item: minecraft:coal
+        rarity: 2
+        amount: 1-4
+    - draws: 1
+      loot:
+      - item: minecraft:bundle
+        rarity: 1
+        amount: 1
   minecraft/chests/village/village_taiga_house:
-    draws: 15
-    loot:
-    - item: minecraft:emerald
-      rarity: 1
-    - item: minecraft:spruce_sapling
-      rarity: 2
-    - item: minecraft:stick
-      rarity: 2
-    - item: minecraft:flower_pot
-      rarity: 2
-    - item: minecraft:carrot
-      rarity: 5
-    - item: minecraft:bone
-      rarity: 5
-    - item: minecraft:pumpkin_seeds
-      rarity: 10
-    - item: minecraft:pumpkin_pie
-      rarity: 5
-    - item: minecraft:book
-      rarity: 1
-    - item: minecraft:paper
-      rarity: 1
-    - item: minecraft:clay
-      rarity: 3
-    - item: minecraft:poppy
-      rarity: 3
+    pools:
+    - draws: 15
+      loot:
+      - item: minecraft:emerald
+        rarity: 1
+      - item: minecraft:spruce_sapling
+        rarity: 2
+      - item: minecraft:stick
+        rarity: 2
+      - item: minecraft:flower_pot
+        rarity: 2
+      - item: minecraft:carrot
+        rarity: 5
+      - item: minecraft:bone
+        rarity: 5
+      - item: minecraft:pumpkin_seeds
+        rarity: 10
+      - item: minecraft:pumpkin_pie
+        rarity: 5
+      - item: minecraft:book
+        rarity: 1
+      - item: minecraft:paper
+        rarity: 1
+      - item: minecraft:clay
+        rarity: 3
+      - item: minecraft:poppy
+        rarity: 3
+      - item: minecraft:iron_nugget
+        rarity: 1
+        amount: 1-5
+      - item: minecraft:fern
+        rarity: 1
+      - item: minecraft:large_fern
+        rarity: 1
+      - item: minecraft:potato
+        rarity: 3
+        amount: 1-7
+      - item: minecraft:sweet_berries
+        rarity: 1
+        amount: 1-7
+      - item: minecraft:bread
+        rarity: 3
+        amount: 1-4
+      - item: minecraft:spruce_sign
+        rarity: 1
+      - item: minecraft:spruce_log
+        rarity: 3
+        amount: 1-5
+    - draws: 1
+      loot:
+      - item: minecraft:bundle
+        rarity: 1
+        amount: 1
   minecraft/chests/village/village_tannery:
-    draws: 10
-    loot:
-    - item: minecraft:leather
-      rarity: 20
-    - item: minecraft:rabbit_hide
-      rarity: 20
-    - item: minecraft:stick
-      rarity: 10
-    - item: minecraft:leather_helmet
-      rarity: 5
-    - item: minecraft:leather_chestplate
-      rarity: 5
-    - item: minecraft:leather_leggings
-      rarity: 5
-    - item: minecraft:leather_boots
-      rarity: 5
-    - item: minecraft:cobweb
-      rarity: 7
+    pools:
+    - draws: 10
+      loot:
+      - item: minecraft:leather
+        rarity: 20
+      - item: minecraft:rabbit_hide
+        rarity: 20
+      - item: minecraft:stick
+        rarity: 10
+      - item: minecraft:leather_helmet
+        rarity: 5
+      - item: minecraft:leather_chestplate
+        rarity: 5
+      - item: minecraft:leather_leggings
+        rarity: 5
+      - item: minecraft:leather_boots
+        rarity: 5
+      - item: minecraft:cobweb
+        rarity: 7
+      - item: minecraft:bread
+        rarity: 7
+        amount: 1-4
+      - item: minecraft:saddle
+        rarity: 1
+      - item: minecraft:emerald
+        rarity: 1
+        amount: 1-4
+    - draws: 1
+      loot:
+      - item: minecraft:bundle
+        rarity: 1
+        amount: 1
   minecraft/chests/village/village_toolsmith:
     draws: 10
     loot:
@@ -386,29 +598,80 @@ tables:
       rarity: 1
     - item: minecraft:cobweb
       rarity: 7
-  minecraft/chests/village/village_weaponsmith:
-    draws: 10
-    loot:
-    - item: minecraft:iron_ingot
-      rarity: 10
-    - item: minecraft:iron_nugget
+    - item: minecraft:bread
       rarity: 5
-    - item: minecraft:gold_ingot
-      rarity: 5
-    - item: minecraft:diamond
-      rarity: 2
-    - item: minecraft:iron_sword
-      rarity: 3
-    - item: minecraft:golden_sword
+      amount: 1-3
+    - item: minecraft:coal
       rarity: 1
-    - item: minecraft:iron_axe
-      rarity: 3
-    - item: minecraft:bow
-      rarity: 3
-    - item: minecraft:crossbow
-      rarity: 1
-    - item: minecraft:cobweb
+      amount: 1-3
+    - item: minecraft:stick
       rarity: 7
+      amount: 1-3
+  minecraft/chests/village/village_weaponsmith:
+    pools:
+    - draws: 10
+      loot:
+      - item: minecraft:iron_ingot
+        rarity: 10
+      - item: minecraft:iron_nugget
+        rarity: 5
+      - item: minecraft:gold_ingot
+        rarity: 5
+      - item: minecraft:diamond
+        rarity: 2
+      - item: minecraft:iron_sword
+        rarity: 3
+      - item: minecraft:golden_sword
+        rarity: 1
+      - item: minecraft:iron_axe
+        rarity: 3
+      - item: minecraft:bow
+        rarity: 3
+      - item: minecraft:crossbow
+        rarity: 1
+      - item: minecraft:cobweb
+        rarity: 7
+      - item: minecraft:bread
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:apple
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:iron_pickaxe
+        rarity: 1
+      - item: minecraft:iron_spear
+        rarity: 1
+      - item: minecraft:copper_spear
+        rarity: 1
+      - item: minecraft:iron_chestplate
+        rarity: 1
+      - item: minecraft:iron_helmet
+        rarity: 1
+      - item: minecraft:iron_leggings
+        rarity: 1
+      - item: minecraft:iron_boots
+        rarity: 1
+      - item: minecraft:obsidian
+        rarity: 1
+        amount: 3-7
+      - item: minecraft:oak_sapling
+        rarity: 1
+        amount: 3-7
+      - item: minecraft:saddle
+        rarity: 1
+      - item: minecraft:copper_horse_armor
+        rarity: 1
+      - item: minecraft:iron_horse_armor
+        rarity: 1
+      - item: minecraft:golden_horse_armor
+        rarity: 1
+      - item: minecraft:diamond_horse_armor
+        rarity: 1
+    - draws: 1
+      loot:
+      - item: minecraft:bundle
+        rarity: 1
+        amount: 1
   revampedvillages/desert_common:
     draws: 1
     loot: []

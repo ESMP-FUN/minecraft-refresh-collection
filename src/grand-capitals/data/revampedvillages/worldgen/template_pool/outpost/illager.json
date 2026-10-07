@@ -19,6 +19,33 @@
         "projection": "terrain_matching",
         "element_type": "minecraft:legacy_single_pool_element"
       }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "revampedvillages:entities/witch",
+        "processors": "revampedvillages:village_weathering",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "revampedvillages:entities/evoker",
+        "processors": "revampedvillages:village_weathering",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "revampedvillages:entities/allay",
+        "processors": "revampedvillages:village_weathering",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
     }
   ]
 }

@@ -28,6 +28,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:trident"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple",
+          "weight": 3
         }
       ]
     }

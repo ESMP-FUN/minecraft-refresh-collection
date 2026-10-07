@@ -7,16 +7,25 @@
       "element": {
         "location": "mansions:entities/villager",
         "processors": "minecraft:empty",
-		"projection": "terrain_matching",
+        "projection": "terrain_matching",
         "element_type": "minecraft:legacy_single_pool_element"
       }
-    },  
+    },
     {
       "weight": 5,
       "element": {
         "location": "mansions:entities/allay",
         "processors": "minecraft:empty",
-		"projection": "terrain_matching",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "location": "mansions:entities/zombie_villager",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
         "element_type": "minecraft:legacy_single_pool_element"
       }
     }

@@ -12,6 +12,15 @@
       }
     },
     {
+      "weight": 2,
+      "element": {
+        "location": "revampedvillages:plains/decor/tree_1",
+        "processors": "revampedvillages:village_weathering",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
       "weight": 3,
       "element": {
         "location": "revampedvillages:plains/tree_3",

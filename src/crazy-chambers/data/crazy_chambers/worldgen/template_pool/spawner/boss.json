@@ -14,7 +14,25 @@
     {
       "weight": 10,
       "element": {
+        "location": "crazy_chambers:spawner/boss_zombie",
+        "processors": "crazy_chambers:chamber_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
         "location": "crazy_chambers:spawner/boss_2",
+        "processors": "crazy_chambers:chamber_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "crazy_chambers:spawner/boss_skeleton",
         "processors": "crazy_chambers:chamber_degradation",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
