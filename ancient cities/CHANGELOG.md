@@ -5,7 +5,7 @@
 - Barrels are now small supply caches: food, candles, soul torches, arrows, coal and now and then something rarer. Some are empty, the way an abandoned city should be. No more wool, carpet and cobwebs
 - The city centre, the biggest part of the city, now has a few barrels worth finding in every section, with books, echo shards, amethyst, iron, gold and the odd enchanted book. The freezer has two as well
 - Pots now and then hold bones, candles, soul torches or even an echo shard
-- The new loot only applies to cities that generate after updating. Loot tables of chests that already exist update right away
+- Chests, barrels and pots that nobody has opened yet get the new loot straight away. The caches in the city centre and the freezer only appear in cities that generate after updating
 
 ## v1.5 - 2026-10-07
 - Ancient Cities now appear about 40% less often. The cities are much bigger than normal ones, so the world was getting crowded with them
