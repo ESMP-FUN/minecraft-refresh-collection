@@ -13,25 +13,101 @@
 # =============================================================
 tables:
   ancient_cities/ancient_city_barrel:
-    draws: 6
+    draws: 2-4
     loot:
-    - item: minecraft:sculk_vein
+    - item: minecraft:bread
       rarity: 6
-    - item: minecraft:cobweb
-      rarity: 4
+      amount: 1-3
+    - item: minecraft:baked_potato
+      rarity: 6
+      amount: 1-3
     - item: minecraft:glow_berries
+      rarity: 6
+      amount: 2-6
+    - item: minecraft:candle
+      rarity: 5
+      amount: 1-3
+    - item: minecraft:soul_torch
+      rarity: 5
+      amount: 2-6
+    - item: minecraft:bone
+      rarity: 5
+      amount: 2-6
+    - item: minecraft:string
+      rarity: 4
+      amount: 1-4
+    - item: minecraft:arrow
+      rarity: 4
+      amount: 4-10
+    - item: minecraft:coal
+      rarity: 4
+      amount: 2-6
+    - item: minecraft:amethyst_shard
+      rarity: 3
+      amount: 1-4
+    - item: minecraft:experience_bottle
+      rarity: 2
+      amount: 1-2
+    - item: minecraft:book
+      rarity: 1
+    - item: minecraft:echo_shard
+      rarity: 1
+    - item: minecraft:disc_fragment_5
+      rarity: 1
+  ancient_cities/ancient_city_cache:
+    draws: 4-6
+    loot:
+    - item: minecraft:coal
+      rarity: 6
+      amount: 4-10
+    - item: minecraft:book
+      rarity: 5
+      amount: 2-6
+    - item: minecraft:amethyst_shard
+      rarity: 5
+      amount: 2-8
+    - item: minecraft:bone
+      rarity: 4
+      amount: 2-8
+    - item: minecraft:experience_bottle
+      rarity: 5
+      amount: 1-3
+    - item: minecraft:echo_shard
+      rarity: 4
+      amount: 1-2
+    - item: minecraft:disc_fragment_5
+      rarity: 3
+      amount: 1-2
+    - item: minecraft:raw_iron
+      rarity: 4
+      amount: 2-5
+    - item: minecraft:gold_ingot
+      rarity: 3
+      amount: 1-4
+    - item: minecraft:glow_berries
+      rarity: 3
+      amount: 2-8
+    - item: minecraft:candle
+      rarity: 3
+      amount: 1-3
+    - item: minecraft:soul_torch
+      rarity: 3
+      amount: 2-8
+    - item: minecraft:golden_apple
+      rarity: 1
+    - item: minecraft:name_tag
+      rarity: 2
+    - item: minecraft:lead
       rarity: 2
     - item: minecraft:book
       rarity: 3
-    - item: gray_wool
-      rarity: 2
-    - item: minecraft:gray_carpet
+    - item: minecraft:potion
       rarity: 2
   ancient_cities/ancient_city_pot:
     draws: 1
     loot:
     - item: minecraft:sculk_vein
-      rarity: 125
+      rarity: 70
       amount: 1-3
     - item: minecraft:glow_berries
       rarity: 100
@@ -42,6 +118,19 @@ tables:
     - item: minecraft:skeleton_skull
       rarity: 5
       amount: 1-2
+    - item: minecraft:bone
+      rarity: 40
+      amount: 1-4
+    - item: minecraft:candle
+      rarity: 30
+      amount: 1-2
+    - item: minecraft:soul_torch
+      rarity: 30
+      amount: 1-4
+    - item: minecraft:echo_shard
+      rarity: 3
+    - item: minecraft:disc_fragment_5
+      rarity: 3
   minecraft/chests/ancient_city:
     draws: 10
     loot:
@@ -62,29 +151,27 @@ tables:
       amount: 1
     - item: minecraft:disc_fragment_5
       rarity: 6
+      amount: 1-3
     - item: minecraft:name_tag
       rarity: 6
     - item: bone
       rarity: 8
-      amount: 4-8
-    - item: minecraft:sculk_vein
-      rarity: 8
-      amount: 1-2
+      amount: 1-15
     - item: minecraft:echo_shard
       rarity: 4
-      amount: 1-2
+      amount: 1-3
     - item: minecraft:sculk
       rarity: 5
       amount: 4-5
     - item: minecraft:experience_bottle
       rarity: 6
+      amount: 1-3
     - item: minecraft:amethyst_shard
       rarity: 8
-    - item: minecraft:saddle
-      rarity: 4
+      amount: 1-15
     - item: minecraft:coal
-      rarity: 4
-      amount: 1-7
+      rarity: 7
+      amount: 6-15
     - item: minecraft:raw_iron
       rarity: 3
       amount: 2-4
@@ -94,8 +181,10 @@ tables:
       rarity: 5
     - item: minecraft:potion
       rarity: 4
+      amount: 1-3
     - item: minecraft:enchanted_golden_apple
       rarity: 1
+      amount: 1-2
     - item: minecraft:golden_apple
       rarity: 3
       amount: 1-2
@@ -134,6 +223,9 @@ tables:
     - item: minecraft:soul_torch
       rarity: 4
       amount: 1-15
+    - item: minecraft:book
+      rarity: 5
+      amount: 3-10
   minecraft/chests/ancient_city_ice_box:
     draws: 4-10
     loot:
