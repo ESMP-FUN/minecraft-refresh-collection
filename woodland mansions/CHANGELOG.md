@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.5 - 2026-10-11
+- The mansion's barrels are worth opening now. Instead of the same cobwebs, sticks and iron nuggets everywhere, every group of barrels belongs to a kind of room:
+  - Pantries with bread, potatoes, carrots, apples, pies, cookies and now and then a cake
+  - Armouries with arrows, spectral arrows, feathers, flint and sometimes a worn crossbow, axe, helmet or shield
+  - Libraries with paper, books, ink, lapis, candles, maps and the odd enchanted book
+  - Workshops with redstone, nuggets, copper, gunpowder, levers and sometimes a compass or clock
+  - Storerooms with dark oak, coal, torches, lanterns, buckets and leads
+- Some barrels are empty, but any barrel can hide something special: emeralds, gold, bottles o' enchanting, a name tag, an enchanted book, a golden apple, a music disc or even a diamond
+- No more cobwebs in barrels
+- In mansions that already exist, barrels nobody has opened yet get storeroom loot straight away. The themed rooms appear in mansions that generate after updating
+
 ## v1.4 - 2026-10-07
 - Removed almost 200 dead mobs that had been saved into the mansion by accident. Ravagers, zombie villagers, skeletons, creepers, zombies, spiders and endermen played a death animation and vanished the moment a mansion appeared, which also made mansions slower to load. The few living ravagers and zombie villagers are still there
 - Pillagers and vindicators no longer disappear when nobody is around. They now stay in the mansion until you get there

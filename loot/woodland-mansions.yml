@@ -12,6 +12,319 @@
 #  Spell item names exactly, e.g. minecraft:diamond
 # =============================================================
 tables:
+  mansions/barrel_armory:
+    pools:
+    - draws: 2-4
+      loot:
+      - item: minecraft:arrow
+        rarity: 8
+        amount: 4-12
+      - item: minecraft:iron_nugget
+        rarity: 6
+        amount: 3-9
+      - item: minecraft:spectral_arrow
+        rarity: 3
+        amount: 2-6
+      - item: minecraft:string
+        rarity: 4
+        amount: 2-5
+      - item: minecraft:feather
+        rarity: 4
+        amount: 2-6
+      - item: minecraft:flint
+        rarity: 3
+        amount: 1-4
+      - item: minecraft:leather
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:crossbow
+        rarity: 2
+      - item: minecraft:iron_axe
+        rarity: 1
+      - item: minecraft:iron_helmet
+        rarity: 1
+      - item: minecraft:chainmail_chestplate
+        rarity: 1
+      - item: minecraft:shield
+        rarity: 1
+      - item: minecraft:crossbow
+        rarity: 1
+    - draws: 1
+      loot:
+      - item: minecraft:emerald
+        rarity: 6
+        amount: 1-3
+      - item: minecraft:gold_ingot
+        rarity: 3
+        amount: 1-2
+      - item: minecraft:experience_bottle
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:name_tag
+        rarity: 1
+      - item: minecraft:book
+        rarity: 2
+      - item: minecraft:diamond
+        rarity: 1
+      - item: minecraft:golden_apple
+        rarity: 1
+      - item: minecraft:music_disc_13
+        rarity: 1
+      - item: minecraft:music_disc_cat
+        rarity: 1
+  mansions/barrel_library:
+    pools:
+    - draws: 2-4
+      loot:
+      - item: minecraft:paper
+        rarity: 8
+        amount: 2-8
+      - item: minecraft:book
+        rarity: 7
+        amount: 1-3
+      - item: minecraft:ink_sac
+        rarity: 4
+        amount: 1-3
+      - item: minecraft:feather
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:lapis_lazuli
+        rarity: 4
+        amount: 2-6
+      - item: minecraft:candle
+        rarity: 4
+        amount: 1-3
+      - item: minecraft:map
+        rarity: 2
+      - item: minecraft:writable_book
+        rarity: 2
+      - item: minecraft:bookshelf
+        rarity: 1
+      - item: minecraft:glow_ink_sac
+        rarity: 2
+        amount: 1-2
+      - item: minecraft:book
+        rarity: 3
+      - item: minecraft:experience_bottle
+        rarity: 2
+        amount: 1-2
+    - draws: 1
+      loot:
+      - item: minecraft:emerald
+        rarity: 6
+        amount: 1-3
+      - item: minecraft:gold_ingot
+        rarity: 3
+        amount: 1-2
+      - item: minecraft:experience_bottle
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:name_tag
+        rarity: 1
+      - item: minecraft:book
+        rarity: 2
+      - item: minecraft:diamond
+        rarity: 1
+      - item: minecraft:golden_apple
+        rarity: 1
+      - item: minecraft:music_disc_13
+        rarity: 1
+      - item: minecraft:music_disc_cat
+        rarity: 1
+  mansions/barrel_pantry:
+    pools:
+    - draws: 2-4
+      loot:
+      - item: minecraft:bread
+        rarity: 8
+        amount: 1-4
+      - item: minecraft:potato
+        rarity: 7
+        amount: 2-6
+      - item: minecraft:carrot
+        rarity: 7
+        amount: 2-6
+      - item: minecraft:apple
+        rarity: 5
+        amount: 1-3
+      - item: minecraft:pumpkin_pie
+        rarity: 4
+        amount: 1-2
+      - item: minecraft:cookie
+        rarity: 4
+        amount: 2-8
+      - item: minecraft:wheat
+        rarity: 5
+        amount: 3-9
+      - item: minecraft:sugar
+        rarity: 3
+        amount: 1-4
+      - item: minecraft:egg
+        rarity: 3
+        amount: 1-4
+      - item: minecraft:beetroot
+        rarity: 3
+        amount: 2-5
+      - item: minecraft:baked_potato
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:honey_bottle
+        rarity: 1
+        amount: 1-2
+      - item: minecraft:cake
+        rarity: 1
+    - draws: 1
+      loot:
+      - item: minecraft:emerald
+        rarity: 6
+        amount: 1-3
+      - item: minecraft:gold_ingot
+        rarity: 3
+        amount: 1-2
+      - item: minecraft:experience_bottle
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:name_tag
+        rarity: 1
+      - item: minecraft:book
+        rarity: 2
+      - item: minecraft:diamond
+        rarity: 1
+      - item: minecraft:golden_apple
+        rarity: 1
+      - item: minecraft:music_disc_13
+        rarity: 1
+      - item: minecraft:music_disc_cat
+        rarity: 1
+  mansions/barrel_storage:
+    pools:
+    - draws: 2-4
+      loot:
+      - item: minecraft:dark_oak_log
+        rarity: 6
+        amount: 2-8
+      - item: minecraft:coal
+        rarity: 6
+        amount: 2-8
+      - item: minecraft:torch
+        rarity: 5
+        amount: 2-8
+      - item: minecraft:bone
+        rarity: 4
+        amount: 2-6
+      - item: minecraft:white_wool
+        rarity: 3
+        amount: 1-4
+      - item: minecraft:dark_oak_sapling
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:glass_bottle
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:lantern
+        rarity: 2
+      - item: minecraft:bucket
+        rarity: 2
+      - item: minecraft:lead
+        rarity: 2
+      - item: minecraft:saddle
+        rarity: 1
+      - item: minecraft:emerald
+        rarity: 2
+        amount: 1-2
+      - item: minecraft:pumpkin
+        rarity: 2
+        amount: 1-2
+      - item: minecraft:melon_slice
+        rarity: 3
+        amount: 2-6
+    - draws: 1
+      loot:
+      - item: minecraft:emerald
+        rarity: 6
+        amount: 1-3
+      - item: minecraft:gold_ingot
+        rarity: 3
+        amount: 1-2
+      - item: minecraft:experience_bottle
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:name_tag
+        rarity: 1
+      - item: minecraft:book
+        rarity: 2
+      - item: minecraft:diamond
+        rarity: 1
+      - item: minecraft:golden_apple
+        rarity: 1
+      - item: minecraft:music_disc_13
+        rarity: 1
+      - item: minecraft:music_disc_cat
+        rarity: 1
+  mansions/barrel_workshop:
+    pools:
+    - draws: 2-4
+      loot:
+      - item: minecraft:redstone
+        rarity: 6
+        amount: 2-8
+      - item: minecraft:iron_nugget
+        rarity: 6
+        amount: 3-9
+      - item: minecraft:gold_nugget
+        rarity: 5
+        amount: 3-9
+      - item: minecraft:string
+        rarity: 4
+        amount: 2-5
+      - item: minecraft:slime_ball
+        rarity: 2
+        amount: 1-3
+      - item: minecraft:gunpowder
+        rarity: 3
+        amount: 1-4
+      - item: minecraft:tripwire_hook
+        rarity: 2
+        amount: 1-2
+      - item: minecraft:lever
+        rarity: 2
+        amount: 1-2
+      - item: minecraft:piston
+        rarity: 1
+      - item: minecraft:iron_pickaxe
+        rarity: 1
+      - item: minecraft:shears
+        rarity: 2
+      - item: minecraft:compass
+        rarity: 1
+      - item: minecraft:clock
+        rarity: 1
+      - item: minecraft:copper_ingot
+        rarity: 4
+        amount: 2-6
+    - draws: 1
+      loot:
+      - item: minecraft:emerald
+        rarity: 6
+        amount: 1-3
+      - item: minecraft:gold_ingot
+        rarity: 3
+        amount: 1-2
+      - item: minecraft:experience_bottle
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:name_tag
+        rarity: 1
+      - item: minecraft:book
+        rarity: 2
+      - item: minecraft:diamond
+        rarity: 1
+      - item: minecraft:golden_apple
+        rarity: 1
+      - item: minecraft:music_disc_13
+        rarity: 1
+      - item: minecraft:music_disc_cat
+        rarity: 1
   mansions/mansion_common:
     draws: 1
     loot: []
@@ -37,16 +350,70 @@ tables:
       rarity: 10
       amount: 1-1
   mansions/mansion_junk:
-    draws: 5
-    loot:
-    - item: minecraft:cobweb
-      rarity: 20
-    - item: minecraft:stick
-      rarity: 10
-    - item: minecraft:iron_nugget
-      rarity: 10
-    - item: minecraft:emerald
-      rarity: 2
+    pools:
+    - draws: 2-4
+      loot:
+      - item: minecraft:dark_oak_log
+        rarity: 6
+        amount: 2-8
+      - item: minecraft:coal
+        rarity: 6
+        amount: 2-8
+      - item: minecraft:torch
+        rarity: 5
+        amount: 2-8
+      - item: minecraft:bone
+        rarity: 4
+        amount: 2-6
+      - item: minecraft:white_wool
+        rarity: 3
+        amount: 1-4
+      - item: minecraft:dark_oak_sapling
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:glass_bottle
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:lantern
+        rarity: 2
+      - item: minecraft:bucket
+        rarity: 2
+      - item: minecraft:lead
+        rarity: 2
+      - item: minecraft:saddle
+        rarity: 1
+      - item: minecraft:emerald
+        rarity: 2
+        amount: 1-2
+      - item: minecraft:pumpkin
+        rarity: 2
+        amount: 1-2
+      - item: minecraft:melon_slice
+        rarity: 3
+        amount: 2-6
+    - draws: 1
+      loot:
+      - item: minecraft:emerald
+        rarity: 6
+        amount: 1-3
+      - item: minecraft:gold_ingot
+        rarity: 3
+        amount: 1-2
+      - item: minecraft:experience_bottle
+        rarity: 3
+        amount: 1-3
+      - item: minecraft:name_tag
+        rarity: 1
+      - item: minecraft:book
+        rarity: 2
+      - item: minecraft:diamond
+        rarity: 1
+      - item: minecraft:golden_apple
+        rarity: 1
+      - item: minecraft:music_disc_13
+        rarity: 1
+      - item: minecraft:music_disc_cat
+        rarity: 1
   mansions/mansion_spawner_eject:
     draws: 1
     loot:
