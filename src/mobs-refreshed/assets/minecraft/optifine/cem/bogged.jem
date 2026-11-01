@@ -280,8 +280,38 @@
 			]
 		},
 		{
-			"part": "mushrooms",
-			"id": "mushrooms",
+			"part": "red_mushroom_1",
+			"id": "red_mushroom_1",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0]
+		},
+		{
+			"part": "red_mushroom_2",
+			"id": "red_mushroom_2",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0]
+		},
+		{
+			"part": "brown_mushroom_1",
+			"id": "brown_mushroom_1",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0]
+		},
+		{
+			"part": "brown_mushroom_2",
+			"id": "brown_mushroom_2",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0]
+		},
+		{
+			"part": "brown_mushroom_3",
+			"id": "brown_mushroom_3",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0]
+		},
+		{
+			"part": "brown_mushroom_4",
+			"id": "brown_mushroom_4",
 			"invertAxis": "xy",
 			"translate": [0, 0, 0]
 		},
