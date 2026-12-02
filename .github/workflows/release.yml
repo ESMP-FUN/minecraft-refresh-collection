@@ -57,12 +57,16 @@ jobs:
           STEM="$FOLDER/$SLUG-v$VERSION-mc26.3"
           FILES=("$STEM.zip")
           [ "$KIND" = resource ] || FILES+=("$STEM.jar")
+          for EXTRA in "$FOLDER/$SLUG"-*-v"$VERSION"-mc26.3.zip; do
+            [ -e "$EXTRA" ] && FILES+=("$EXTRA")
+          done
           gh release create "$GITHUB_REF_NAME" "${FILES[@]}" --title "$NAME $VERSION" --notes-file RELEASE_NOTES.md
         env:
           GH_TOKEN: ${{ github.token }}
 
       # Data packs go up twice, the way the pages already list them: the .zip as a
-      # data pack and the .jar as a mod. Resource packs are just the .zip.
+      # data pack and the .jar as a mod. Resource packs are just the .zip, plus any
+      # variant zips (Mobs Refreshed without Fresh Animations) in the same version.
       # Add new Minecraft versions to MC_VERSIONS.
       - name: Upload to Modrinth
         env:
@@ -75,8 +79,11 @@ jobs:
             *) TYPE=release ;;
           esac
           upload() {
-            python3 - "$1" > data.json <<'PY'
+            LOADERS="$1"
+            shift
+            python3 - "$LOADERS" "$#" > data.json <<'PY'
           import json, os, sys
+          parts = [f"file{i}" for i in range(int(sys.argv[2]))]
           print(json.dumps({
               "project_id": os.environ["PROJECT_ID"],
               "version_number": os.environ["VERSION"],
@@ -88,21 +95,32 @@ jobs:
               "dependencies": [],
               "featured": True,
               "status": "listed",
-              "file_parts": ["file"],
-              "primary_file": "file",
+              "file_parts": parts,
+              "primary_file": parts[0],
           }))
           PY
+            FORM=(-F "data=<data.json;type=application/json")
+            I=0
+            for FILE in "$@"; do
+              case "$FILE" in *.jar) MIME=application/java-archive ;; *) MIME=application/zip ;; esac
+              FORM+=(-F "file$I=@$FILE;type=$MIME")
+              I=$((I + 1))
+            done
             curl --fail-with-body -sS -X POST https://api.modrinth.com/v2/version \
               -H "Authorization: $MODRINTH_TOKEN" \
               -H "User-Agent: ESMP-FUN/minecraft-refresh-collection release workflow" \
-              -F "data=<data.json;type=application/json" \
-              -F "file=@$2;type=$3"
+              "${FORM[@]}"
           }
           export TYPE
           STEM="$FOLDER/$SLUG-v$VERSION-mc26.3"
           if [ "$KIND" = resource ]; then
-            upload "minecraft" "$STEM.zip" application/zip
+            # The main zip comes first, so it is the primary file.
+            EXTRAS=()
+            for EXTRA in "$FOLDER/$SLUG"-*-v"$VERSION"-mc26.3.zip; do
+              [ -e "$EXTRA" ] && EXTRAS+=("$EXTRA")
+            done
+            upload "minecraft" "$STEM.zip" "${EXTRAS[@]}"
           else
-            upload "datapack" "$STEM.zip" application/zip
-            upload "fabric forge neoforge quilt" "$STEM.jar" application/java-archive
+            upload "datapack" "$STEM.zip"
+            upload "fabric forge neoforge quilt" "$STEM.jar"
           fi

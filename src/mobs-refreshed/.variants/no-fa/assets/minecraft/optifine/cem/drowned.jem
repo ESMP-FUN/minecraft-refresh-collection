@@ -1,0 +1,213 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"submodels": [
+				{
+					"id": "headz",
+					"invertAxis": "xy",
+					"translate": [0, 24, 0],
+					"boxes": [
+						{"coordinates": [-4, 0, -4, 8, 8, 8], "textureOffset": [0, 0], "sizeAdd": 0.01}
+					],
+					"submodels": [
+						{
+							"id": "right_fin",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"submodels": [
+								{
+									"id": "bone10",
+									"invertAxis": "xy",
+									"mirrorTexture": "u",
+									"translate": [4, 3, -4],
+									"rotate": [0, -45, 0],
+									"boxes": [
+										{"coordinates": [0, -3, 0, 3, 7, 0], "textureOffset": [0, 0]}
+									]
+								},
+								{
+									"id": "bone11",
+									"invertAxis": "xy",
+									"mirrorTexture": "u",
+									"translate": [4, 3, 0],
+									"rotate": [0, -27.5, 0],
+									"boxes": [
+										{"coordinates": [0, -3, 0, 5, 9, 0], "textureOffset": [36, 39]}
+									]
+								}
+							]
+						},
+						{
+							"id": "left_fin",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"submodels": [
+								{
+									"id": "bone12",
+									"invertAxis": "xy",
+									"translate": [-4, 3, -4],
+									"rotate": [0, 45, 0],
+									"boxes": [
+										{"coordinates": [-3, -3, 0, 3, 7, 0], "textureOffset": [0, 0]}
+									]
+								},
+								{
+									"id": "bone13",
+									"invertAxis": "xy",
+									"translate": [-4, 3, 0],
+									"rotate": [0, 27.5, 0],
+									"boxes": [
+										{"coordinates": [-5, -3, 0, 5, 9, 0], "textureOffset": [36, 39]}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "headwear",
+			"id": "headwear",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0]
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"submodels": [
+				{
+					"id": "bodyx",
+					"invertAxis": "xy",
+					"translate": [0, 24, 0],
+					"submodels": [
+						{
+							"id": "body2",
+							"invertAxis": "xy",
+							"translate": [0, -10, 1],
+							"boxes": [
+								{"coordinates": [-4, -2, -3, 8, 12, 4], "textureOffset": [0, 16]}
+							],
+							"submodels": [
+								{
+									"id": "tail_1",
+									"invertAxis": "xy",
+									"translate": [0, -1, -1],
+									"rotate": [-22.5, 0, 0],
+									"boxes": [
+										{"coordinates": [-4, -8.16851, -2.22044, 8, 8, 4], "textureOffset": [24, 16], "sizeAdd": -0.01}
+									],
+									"submodels": [
+										{
+											"id": "tail_2",
+											"invertAxis": "xy",
+											"translate": [0, -8.08242, -0.64032],
+											"rotate": [-20, 0, 0],
+											"boxes": [
+												{"coordinates": [-3, -6.26559, -1.26863, 6, 7, 4], "textureOffset": [0, 32], "sizeAdd": 0.01}
+											],
+											"submodels": [
+												{
+													"id": "tail_3",
+													"invertAxis": "xy",
+													"translate": [-1, -6.26559, 0.73137],
+													"rotate": [-27.5, 0, 0],
+													"submodels": [
+														{
+															"id": "bone8",
+															"invertAxis": "xy",
+															"translate": [0, 28.63975, -0.87444],
+															"rotate": [-25, 0, 0],
+															"boxes": [
+																{"coordinates": [-1.01, -31.73743, -12.54272, 4, 7, 4], "textureOffset": [36, 28]},
+																{"coordinates": [-5, -35, -11, 12, 8, 0], "textureOffset": [24, 0]}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			],
+			"animations": [
+				{
+					"tail_1.rx": "torad(30)+0.3*sin(age/15)",
+					"tail_2.rx": "torad(15)+0.4*sin(age/15)",
+					"tail_3.rx": "torad(15)+-0.6*cos(age/15)"
+				}
+			]
+		},
+		{
+			"part": "left_arm",
+			"id": "left_arm",
+			"invertAxis": "xy",
+			"translate": [5, -22, 0],
+			"submodels": [
+				{
+					"id": "left_arm2",
+					"invertAxis": "xy",
+					"translate": [-5, 22, 0],
+					"submodels": [
+						{
+							"id": "left_arm3",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"boxes": [
+								{"coordinates": [-3, -10, -2, 4, 12, 4], "textureOffset": [20, 28]}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "right_arm",
+			"id": "right_arm",
+			"invertAxis": "xy",
+			"translate": [-5, -22, 0],
+			"submodels": [
+				{
+					"id": "right_arm2",
+					"invertAxis": "xy",
+					"translate": [5, 22, 0],
+					"submodels": [
+						{
+							"id": "right_arm3",
+							"invertAxis": "xy",
+							"mirrorTexture": "u",
+							"translate": [0, 0, 0],
+							"boxes": [
+								{"coordinates": [-1, -10, -2, 4, 12, 4], "textureOffset": [20, 28]}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "left_leg",
+			"id": "left_leg",
+			"invertAxis": "xy",
+			"translate": [1.9, -12, -0.1]
+		},
+		{
+			"part": "right_leg",
+			"id": "right_leg",
+			"invertAxis": "xy",
+			"translate": [-1.9, -12, -0.1]
+		}
+	]
+}

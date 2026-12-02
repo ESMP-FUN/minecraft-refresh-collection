@@ -5,6 +5,9 @@ Pack builder for the refresh collection.
 Turns each unpacked pack under  src/<slug>/  into the two files that ship:
   <folder>/<slug>-v<version>-mc<mcver>.zip   the plain data pack
   <folder>/<slug>-v<version>-mc<mcver>.jar   the same payload plus loader metadata
+A pack can also list "variants" in pack.json: each one is a second .zip, named
+<slug>-<variant>-v<version>-mc<mcver>.zip, made of the pack with the files in
+src/<slug>/.variants/<variant>/ laid over it and the files in "drop" left out.
 
 Run with no arguments to build everything, or name one or more slugs.
 """
@@ -27,7 +30,7 @@ ROOT = collection_root()
 SRC = ROOT / "src"
 
 # Never ends up inside a built archive.
-EXCLUDE_NAMES = {".loader", "pack.json", ".gitkeep", ".DS_Store", "Thumbs.db"}
+EXCLUDE_NAMES = {".loader", ".variants", "pack.json", ".gitkeep", ".DS_Store", "Thumbs.db"}
 EXCLUDE_SUFFIXES = {".bbmodel"}  # working files, never part of a shipped pack
 
 
@@ -52,6 +55,19 @@ def write_archive(target, entries):
     return target
 
 
+def build_variants(pack_dir, meta, payload, out_dir, slug):
+    for name, spec in meta.get("variants", {}).items():
+        files = {arc: source for source, arc in payload}
+        for arc in spec.get("drop", []):
+            if files.pop(arc, None) is None:
+                sys.exit(f"{slug} {name}: nothing to drop at {arc}")
+        overlay = pack_dir / ".variants" / name
+        files.update({arc: source for source, arc in payload_files(overlay)})
+        target = out_dir / f"{slug}-{name}-v{meta['version']}-mc{MC_VERSION}.zip"
+        write_archive(target, [(source, arc) for arc, source in sorted(files.items())])
+        print(f"{slug}: {target.name} ({len(files)} files)")
+
+
 def build(slug):
     pack_dir = SRC / slug
     meta = json.loads((pack_dir / "pack.json").read_text(encoding="utf-8"))
@@ -61,6 +77,7 @@ def build(slug):
 
     payload = list(payload_files(pack_dir))
     zip_path = write_archive(out_dir / f"{stem}.zip", payload)
+    build_variants(pack_dir, meta, payload, out_dir, slug)
 
     if meta.get("kind") == "resource":
         # A resource pack has no loader wrapper; the .zip is the whole product.

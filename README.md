@@ -29,6 +29,8 @@ These change how mobs look. Drop the `.zip` into your `resourcepacks` folder and
 
 Each resource pack also carries optional model files for reshaped mob bodies. Plain Minecraft ignores them, so the new pictures work either way; the reshaped bodies need **OptiFine**, or **Entity Model Features (EMF)** on Fabric.
 
+Mobs Refreshed comes as two files. Pick `mobs-refreshed-v...zip` if you use the **Fresh Animations** pack (it makes the mobs move, and needs EMF or OptiFine), and put Mobs Refreshed above it. Pick `mobs-refreshed-no-fa-v...zip` if you don't.
+
 Each data pack folder contains the data pack (`.zip`), the loader mod (`.jar`, for Fabric / Forge / NeoForge / Quilt), and a `modrinth-description.md` used as the store page text. Resource pack folders hold just the `.zip` and their description.
 
 ## One download, two Minecraft versions
@@ -56,7 +58,7 @@ Each pack is released on its own, by pushing a tag named after the pack and its 
    git push origin ancient-cities-v1.7
    ```
 
-GitHub then builds that pack, makes a GitHub release with the new changelog section, and uploads it to the pack's Modrinth page: the `.zip` as a data pack and the `.jar` as a mod, or just the `.zip` for a resource pack. A version with `alpha`, `beta` or `rc` in it goes up as an alpha or beta.
+GitHub then builds that pack, makes a GitHub release with the new changelog section, and uploads it to the pack's Modrinth page: the `.zip` as a data pack and the `.jar` as a mod, or just the `.zip` for a resource pack (Mobs Refreshed sends both of its zips in one version). A version with `alpha`, `beta` or `rc` in it goes up as an alpha or beta.
 
 The pack names to use are `ancient-cities`, `crazy-chambers`, `strongholds`, `woodland-mansions`, `grand-capitals`, `mobs-refreshed` and `boss-refreshed`. The release stops without uploading anything if the tag's version does not match `pack.json`.
 

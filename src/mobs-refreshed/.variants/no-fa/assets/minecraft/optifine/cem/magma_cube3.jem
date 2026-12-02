@@ -1,0 +1,101 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"models": [
+		{
+			"part": "segment1",
+			"id": "segment1",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"boxes": [
+				{"coordinates": [-4, 0, -4, 8, 8, 8], "textureOffset": [0, 0]}
+			],
+			"submodels": [
+				{
+					"id": "side_head",
+					"invertAxis": "xy",
+					"translate": [3, 24, -1],
+					"rotate": [0, -45, 0],
+					"boxes": [
+						{"coordinates": [-0.14612, -24, -3.29289, 6, 6, 6], "textureOffset": [0, 16]}
+					]
+				},
+				{
+					"id": "bone",
+					"invertAxis": "xy",
+					"translate": [-6.43901, 5, 1],
+					"rotate": [-37.8618, 18.31135, -23.4466],
+					"boxes": [
+						{"coordinates": [-1.56099, -2, -5, 4, 4, 6], "textureOffset": [0, 28]}
+					]
+				},
+				{
+					"id": "side_head2",
+					"invertAxis": "xy",
+					"translate": [-4, 6, 3],
+					"rotate": [-152.75801, -16.28463, -163.98328],
+					"boxes": [
+						{"coordinates": [-3.30705, -2.49269, -2.62647, 6, 6, 6], "textureOffset": [0, 16]}
+					]
+				},
+				{
+					"id": "side_head3",
+					"invertAxis": "xy",
+					"translate": [3, 8, 2],
+					"rotate": [23.92895, 0.6191, -26.06629],
+					"boxes": [
+						{"coordinates": [-1.96879, -2.10639, -1.94975, 6, 6, 6], "textureOffset": [0, 16]}
+					]
+				}
+			]
+		},
+		{
+			"part": "segment2",
+			"id": "segment2",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0]
+		},
+		{
+			"part": "segment3",
+			"id": "segment3",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0]
+		},
+		{
+			"part": "segment4",
+			"id": "segment4",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0]
+		},
+		{
+			"part": "segment5",
+			"id": "segment5",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0]
+		},
+		{
+			"part": "segment6",
+			"id": "segment6",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0]
+		},
+		{
+			"part": "segment7",
+			"id": "segment7",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0]
+		},
+		{
+			"part": "segment8",
+			"id": "segment8",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0]
+		},
+		{
+			"part": "core",
+			"id": "core",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0]
+		}
+	]
+}

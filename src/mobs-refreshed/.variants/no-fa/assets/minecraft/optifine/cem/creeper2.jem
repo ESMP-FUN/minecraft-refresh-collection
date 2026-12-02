@@ -1,0 +1,182 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -18, 0],
+			"boxes": [
+				{"coordinates": [-3.5, 17, -3, 7, 7, 7], "textureOffset": [0, 0], "sizeAdd": 0.5},
+				{"coordinates": [-2.5, 18, -2, 5, 5, 5], "textureOffset": [24, 9], "sizeAdd": 0.5}
+			]
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -18, 0],
+			"submodels": [
+				{
+					"id": "bone",
+					"invertAxis": "xy",
+					"translate": [0, 12, 1],
+					"rotate": [12.5, 0, 0],
+					"boxes": [
+						{"coordinates": [-4, -6, -2, 8, 12, 4], "textureOffset": [0, 14], "sizeAdd": -0.1}
+					],
+					"submodels": [
+						{
+							"id": "rightlung",
+							"invertAxis": "xy",
+							"translate": [1, 5, -3],
+							"rotate": [7.5, 5, 0],
+							"boxes": [
+								{"coordinates": [-5, -7, 1, 4, 7, 3], "textureOffset": [0, 30]}
+							]
+						},
+						{
+							"id": "leftlung",
+							"invertAxis": "xy",
+							"mirrorTexture": "u",
+							"translate": [-1, 5, -3],
+							"rotate": [7.5, -5, 0],
+							"boxes": [
+								{"coordinates": [1, -7, 1, 4, 7, 3], "textureOffset": [0, 30]}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "leg1",
+			"id": "leg1",
+			"invertAxis": "xy",
+			"translate": [-2, -6, -4],
+			"submodels": [
+				{
+					"id": "creeper_leg3",
+					"invertAxis": "xy",
+					"translate": [0, 8, -1],
+					"rotate": [0, -22.5, 0],
+					"submodels": [
+						{
+							"id": "bone4",
+							"invertAxis": "xy",
+							"mirrorTexture": "u",
+							"translate": [6, -1, 6],
+							"rotate": [0, -45, 0],
+							"boxes": [
+								{"coordinates": [-2.48528, -7, -3, 4, 6, 4], "textureOffset": [24, 19], "sizeAdd": 0.01}
+							]
+						},
+						{
+							"id": "bone5",
+							"invertAxis": "xy",
+							"mirrorTexture": "u",
+							"translate": [0, 0, 0],
+							"rotate": [0, -45, 0]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "leg2",
+			"id": "leg2",
+			"invertAxis": "xy",
+			"translate": [2, -6, -4],
+			"submodels": [
+				{
+					"id": "creeper_leg4",
+					"invertAxis": "xy",
+					"translate": [0, 8, -1],
+					"rotate": [0, 22.5, 0],
+					"submodels": [
+						{
+							"id": "bone6",
+							"invertAxis": "xy",
+							"translate": [-6, -1, 6],
+							"rotate": [0, 45, 0],
+							"boxes": [
+								{"coordinates": [-1.51472, -7, -3, 4, 6, 4], "textureOffset": [24, 19], "sizeAdd": 0.01}
+							]
+						},
+						{
+							"id": "bone7",
+							"invertAxis": "xy",
+							"mirrorTexture": "u",
+							"translate": [0, 0, 0],
+							"rotate": [0, 45, 0]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "leg3",
+			"id": "leg3",
+			"invertAxis": "xy",
+			"translate": [-2, -6, 4],
+			"submodels": [
+				{
+					"id": "creeper_leg5",
+					"invertAxis": "xy",
+					"translate": [0, 8, 0],
+					"submodels": [
+						{
+							"id": "bone8",
+							"invertAxis": "xy",
+							"mirrorTexture": "u",
+							"translate": [6, -1, -6],
+							"rotate": [0, 45, 0],
+							"boxes": [
+								{"coordinates": [-2.48528, -7, -1, 4, 6, 4], "textureOffset": [24, 19], "sizeAdd": 0.01}
+							]
+						},
+						{
+							"id": "bone9",
+							"invertAxis": "xy",
+							"mirrorTexture": "u",
+							"translate": [0, 0, 0],
+							"rotate": [0, 45, 0]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "leg4",
+			"id": "leg4",
+			"invertAxis": "xy",
+			"translate": [2, -6, 4],
+			"submodels": [
+				{
+					"id": "creeper_leg2",
+					"invertAxis": "xy",
+					"translate": [0, 8, 0],
+					"submodels": [
+						{
+							"id": "bone2",
+							"invertAxis": "xy",
+							"translate": [-6, -1, -6],
+							"rotate": [0, -45, 0],
+							"boxes": [
+								{"coordinates": [-1.51472, -7, -1, 4, 6, 4], "textureOffset": [24, 19], "sizeAdd": 0.01}
+							]
+						},
+						{
+							"id": "bone3",
+							"invertAxis": "xy",
+							"mirrorTexture": "u",
+							"translate": [0, 0, 0],
+							"rotate": [0, -45, 0]
+						}
+					]
+				}
+			]
+		}
+	]
+}

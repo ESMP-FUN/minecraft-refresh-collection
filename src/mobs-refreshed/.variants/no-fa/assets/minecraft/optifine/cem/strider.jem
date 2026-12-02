@@ -1,0 +1,141 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"models": [
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -23, 0],
+			"boxes": [
+				{"coordinates": [-8, 15, -8, 16, 14, 16], "textureOffset": [0, 0]}
+			],
+			"submodels": [
+				{
+					"id": "left_flipper",
+					"invertAxis": "xy",
+					"mirrorTexture": "u",
+					"translate": [5, 17, 3],
+					"rotate": [0, -30, -40],
+					"boxes": [
+						{"coordinates": [0, 0, -5, 10, 0, 11], "textureOffset": [5, 30]}
+					]
+				},
+				{
+					"id": "left_fin",
+					"invertAxis": "xy",
+					"mirrorTexture": "u",
+					"translate": [8, 20, -1],
+					"rotate": [0, -55, 0],
+					"boxes": [
+						{"coordinates": [0, -4, 0, 10, 11, 0], "textureOffset": [16, 30]}
+					]
+				},
+				{
+					"id": "left_whiskers",
+					"invertAxis": "xy",
+					"mirrorTexture": "u",
+					"translate": [8, 19, -8],
+					"rotate": [0, -67.5, 0],
+					"boxes": [
+						{"coordinates": [0, -4, 0, 7, 9, 0], "textureOffset": [36, 30]}
+					]
+				},
+				{
+					"id": "right_whiskers",
+					"invertAxis": "xy",
+					"translate": [-8, 19, -8],
+					"rotate": [0, 67.5, 0],
+					"boxes": [
+						{"coordinates": [-7, -4, 0, 7, 9, 0], "textureOffset": [36, 30]}
+					]
+				},
+				{
+					"id": "middle_fin",
+					"invertAxis": "xy",
+					"translate": [0, 22, 6],
+					"rotate": [20, 0, 0],
+					"boxes": [
+						{"coordinates": [0, -7, -2, 0, 13, 12], "textureOffset": [16, 29]}
+					]
+				},
+				{
+					"id": "right_fin",
+					"invertAxis": "xy",
+					"translate": [-8, 20, -1],
+					"rotate": [0, 55, 0],
+					"boxes": [
+						{"coordinates": [-10, -4, 0, 10, 11, 0], "textureOffset": [16, 30]}
+					]
+				},
+				{
+					"id": "right_flipper",
+					"invertAxis": "xy",
+					"translate": [-5, 17, 3],
+					"rotate": [0, 30, 40],
+					"boxes": [
+						{"coordinates": [-10, 0, -5, 10, 0, 11], "textureOffset": [5, 30]}
+					]
+				}
+			]
+		},
+		{
+			"part": "left_leg",
+			"id": "left_leg",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [-4, -17, 0],
+			"boxes": [
+				{"coordinates": [2, 0, -2, 4, 17, 4], "textureOffset": [0, 30]}
+			]
+		},
+		{
+			"part": "right_leg",
+			"id": "right_leg",
+			"invertAxis": "xy",
+			"translate": [4, -17, 0],
+			"boxes": [
+				{"coordinates": [-6, 0, -2, 4, 17, 4], "textureOffset": [0, 30]}
+			]
+		},
+		{
+			"part": "hair_left_top",
+			"id": "hair_left_top",
+			"invertAxis": "xy",
+			"translate": [8, -29, 8]
+		},
+		{
+			"part": "hair_left_middle",
+			"id": "hair_left_middle",
+			"invertAxis": "xy",
+			"translate": [8, -25, 8]
+		},
+		{
+			"part": "hair_left_bottom",
+			"id": "hair_left_bottom",
+			"invertAxis": "xy",
+			"translate": [8, -20, 8]
+		},
+		{
+			"part": "hair_right_top",
+			"id": "hair_right_top",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [-8, -28, 8]
+		},
+		{
+			"part": "hair_right_middle",
+			"id": "hair_right_middle",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [-8, -24, 8]
+		},
+		{
+			"part": "hair_right_bottom",
+			"id": "hair_right_bottom",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [-8, -19, 8]
+		}
+	]
+}

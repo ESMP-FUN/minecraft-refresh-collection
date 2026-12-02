@@ -1,0 +1,117 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"models": [
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -39, 0],
+			"submodels": [
+				{
+					"id": "bone3",
+					"invertAxis": "xy",
+					"translate": [-1, 0, 0],
+					"boxes": [
+						{"coordinates": [-3, 31, -2, 8, 10, 4], "textureOffset": [32, 0]}
+					]
+				}
+			]
+		},
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -36, 0],
+			"submodels": [
+				{
+					"id": "bone",
+					"invertAxis": "xy",
+					"translate": [-0.96308, 33, 0],
+					"boxes": [
+						{"coordinates": [-3.03692, 5.57803, -4, 8, 8, 8], "textureOffset": [0, 16]}
+					],
+					"submodels": [
+						{
+							"id": "bone6",
+							"invertAxis": "xy",
+							"translate": [-8, 7, 0],
+							"rotate": [0, 0, -180]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "headwear",
+			"id": "headwear",
+			"invertAxis": "xy",
+			"translate": [0, -39, 0],
+			"submodels": [
+				{
+					"id": "bone2",
+					"invertAxis": "xy",
+					"translate": [-1.96308, -1, -1],
+					"boxes": [
+						{"coordinates": [-2.03692, 41.57803, -3, 8, 8, 8], "textureOffset": [0, 0], "sizeAdd": -0.5}
+					]
+				}
+			]
+		},
+		{
+			"part": "right_arm",
+			"id": "right_arm",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [-5, -37, 0],
+			"boxes": [
+				{"coordinates": [4, 11, -1, 2, 30, 2], "textureOffset": [30, 30]}
+			]
+		},
+		{
+			"part": "left_arm",
+			"id": "left_arm",
+			"invertAxis": "xy",
+			"translate": [5, -37, 0],
+			"boxes": [
+				{"coordinates": [-6, 11, -1, 2, 30, 2], "textureOffset": [30, 30]}
+			]
+		},
+		{
+			"part": "right_leg",
+			"id": "right_leg",
+			"invertAxis": "xy",
+			"translate": [-2, -30, 0],
+			"submodels": [
+				{
+					"id": "bone7",
+					"invertAxis": "xy",
+					"mirrorTexture": "u",
+					"translate": [2, 30, 0],
+					"rotate": [0, 0, 2.5],
+					"boxes": [
+						{"coordinates": [-1, -30, -1, 2, 32, 2], "textureOffset": [30, 30]}
+					]
+				}
+			]
+		},
+		{
+			"part": "left_leg",
+			"id": "left_leg",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [2, -30, 0],
+			"submodels": [
+				{
+					"id": "bone4",
+					"invertAxis": "xy",
+					"translate": [-2, 30, 0],
+					"rotate": [0, 0, -2.5],
+					"boxes": [
+						{"coordinates": [-1, -30, -1, 2, 32, 2], "textureOffset": [30, 30]}
+					]
+				}
+			]
+		}
+	]
+}
