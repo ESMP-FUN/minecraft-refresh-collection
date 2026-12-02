@@ -43,6 +43,25 @@ Each mod `.jar` is a Modrinth-style **data-pack-in-a-jar wrapper**: the same dat
 
 The editable files live in [`src/`](./src), one folder per pack. Run `python3 tools/build_pack.py` to turn them back into the `.zip` and `.jar` you see in each project folder. The 26.3 folder inside each pack is generated automatically by `tools/convert_26_3.py`, so only the main files are ever edited by hand.
 
+## How to release
+
+Each pack is released on its own, by pushing a tag named after the pack and its new version.
+
+1. Raise `version` in `src/<pack>/pack.json` and add a `## v<version> - <date>` section at the top of that pack's `CHANGELOG.md`.
+2. Commit and push.
+3. Tag and push the tag, for example for Ancient Cities 1.7:
+
+   ```
+   git tag ancient-cities-v1.7
+   git push origin ancient-cities-v1.7
+   ```
+
+GitHub then builds that pack, makes a GitHub release with the new changelog section, and uploads it to the pack's Modrinth page: the `.zip` as a data pack and the `.jar` as a mod, or just the `.zip` for a resource pack. A version with `alpha`, `beta` or `rc` in it goes up as an alpha or beta.
+
+The pack names to use are `ancient-cities`, `crazy-chambers`, `strongholds`, `woodland-mansions`, `grand-capitals`, `mobs-refreshed` and `boss-refreshed`. The release stops without uploading anything if the tag's version does not match `pack.json`.
+
+The repository needs a secret called `MODRINTH_TOKEN` (a Modrinth personal access token that may create versions) under **Settings > Secrets and variables > Actions**. When a new Minecraft version comes out, add it to `MC_VERSIONS` in `.github/workflows/release.yml`.
+
 ## Change how often villages appear (Grand Capitals)
 
 Grand Capitals villages are much bigger than normal ones, so they are spread further apart than in plain Minecraft. If you want more or fewer of them, you can make a tiny data pack of your own:

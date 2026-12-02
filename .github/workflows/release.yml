@@ -1,0 +1,108 @@
+name: Release
+
+# One pack per tag: <pack>-v<version>, for example ancient-cities-v1.7.
+# The version must match the one in src/<pack>/pack.json.
+on:
+  push:
+    tags: ['*-v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      # The packs are built with tools/build_pack.py, the same script Build-Loot.exe
+      # runs. It needs only the Python that ships with the runner.
+      - uses: actions/checkout@v7
+
+      - name: Read tag
+        run: |
+          SLUG="${GITHUB_REF_NAME%-v*}"
+          VERSION="${GITHUB_REF_NAME##*-v}"
+          case "$SLUG" in
+            ancient-cities) PROJECT_ID=Rq3ZtyZO ;;
+            crazy-chambers) PROJECT_ID=FapP9XhG ;;
+            strongholds) PROJECT_ID=tA5fSlQx ;;
+            woodland-mansions) PROJECT_ID=z4NIOLjI ;;
+            grand-capitals) PROJECT_ID=ZvQgzPPs ;;
+            mobs-refreshed) PROJECT_ID=95sf3rN0 ;;
+            boss-refreshed) PROJECT_ID=fwQ9d5ra ;;
+            *) echo "No Modrinth project for '$SLUG'"; exit 1 ;;
+          esac
+          python3 - "$SLUG" "$VERSION" >> "$GITHUB_ENV" <<'PY'
+          import json, sys
+          slug, version = sys.argv[1], sys.argv[2]
+          meta = json.load(open(f"src/{slug}/pack.json", encoding="utf-8"))
+          if meta["version"] != version:
+              sys.exit(f"Tag says {version}, but src/{slug}/pack.json says {meta['version']}")
+          print(f"FOLDER={meta['folder']}")
+          print(f"NAME={meta['name']}")
+          print(f"KIND={meta['kind']}")
+          PY
+          echo "SLUG=$SLUG" >> "$GITHUB_ENV"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "PROJECT_ID=$PROJECT_ID" >> "$GITHUB_ENV"
+
+      - name: Build
+        run: python3 tools/build_pack.py "$SLUG"
+
+      - name: Extract changelog section
+        run: |
+          awk '/^## /{n++} n==1' "$FOLDER/CHANGELOG.md" > RELEASE_NOTES.md || echo "See CHANGELOG.md" > RELEASE_NOTES.md
+
+      - name: Create release
+        run: |
+          STEM="$FOLDER/$SLUG-v$VERSION-mc26.3"
+          FILES=("$STEM.zip")
+          [ "$KIND" = resource ] || FILES+=("$STEM.jar")
+          gh release create "$GITHUB_REF_NAME" "${FILES[@]}" --title "$NAME $VERSION" --notes-file RELEASE_NOTES.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      # Data packs go up twice, the way the pages already list them: the .zip as a
+      # data pack and the .jar as a mod. Resource packs are just the .zip.
+      # Add new Minecraft versions to MC_VERSIONS.
+      - name: Upload to Modrinth
+        env:
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+          MC_VERSIONS: 26.1 26.1.1 26.1.2 26.2 26.3
+        run: |
+          case "$VERSION" in
+            *alpha*) TYPE=alpha ;;
+            *beta*|*rc*) TYPE=beta ;;
+            *) TYPE=release ;;
+          esac
+          upload() {
+            python3 - "$1" > data.json <<'PY'
+          import json, os, sys
+          print(json.dumps({
+              "project_id": os.environ["PROJECT_ID"],
+              "version_number": os.environ["VERSION"],
+              "name": os.environ["NAME"] + " " + os.environ["VERSION"],
+              "version_type": os.environ["TYPE"],
+              "changelog": open("RELEASE_NOTES.md").read(),
+              "loaders": sys.argv[1].split(),
+              "game_versions": os.environ["MC_VERSIONS"].split(),
+              "dependencies": [],
+              "featured": True,
+              "status": "listed",
+              "file_parts": ["file"],
+              "primary_file": "file",
+          }))
+          PY
+            curl --fail-with-body -sS -X POST https://api.modrinth.com/v2/version \
+              -H "Authorization: $MODRINTH_TOKEN" \
+              -H "User-Agent: ESMP-FUN/minecraft-refresh-collection release workflow" \
+              -F "data=<data.json;type=application/json" \
+              -F "file=@$2;type=$3"
+          }
+          export TYPE
+          STEM="$FOLDER/$SLUG-v$VERSION-mc26.3"
+          if [ "$KIND" = resource ]; then
+            upload "minecraft" "$STEM.zip" application/zip
+          else
+            upload "datapack" "$STEM.zip" application/zip
+            upload "fabric forge neoforge quilt" "$STEM.jar" application/java-archive
+          fi
