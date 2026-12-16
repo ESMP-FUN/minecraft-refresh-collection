@@ -1,4 +1,4 @@
-<center><img src="https://raw.githubusercontent.com/darkstarworks/minecraft-refresh-collection/main/boss%20refreshed/boss_refreshed_banner.png" alt="Boss Refreshed" width="550">
+<center><img src="https://raw.githubusercontent.com/ESMP-FUN/minecraft-refresh-collection/main/boss%20refreshed/boss_refreshed_banner.png" alt="Boss Refreshed" width="550">
 
 > This is a highly improved & optimised **derivative** of a resource pack originally by [lukidonu](https://modrinth.com/user/lukidonu).</center>
 
@@ -38,4 +38,4 @@ The full collection of revived data packs & mods:
 
 - [darkstarworks on Modrinth](https://modrinth.com/user/darkstarworks)
 - [My premium plugins (ESMP)](https://esmp.fun)
-- [GitHub: minecraft-refresh-collection](https://github.com/darkstarworks/minecraft-refresh-collection)
+- [GitHub: minecraft-refresh-collection](https://github.com/ESMP-FUN/minecraft-refresh-collection)

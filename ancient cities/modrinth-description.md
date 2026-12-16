@@ -1,4 +1,4 @@
-<center><img src="https://raw.githubusercontent.com/darkstarworks/minecraft-refresh-collection/main/ancient%20cities/ancient_cities_banner.png" alt="Ancient Cities Banner" width="550">
+<center><img src="https://raw.githubusercontent.com/ESMP-FUN/minecraft-refresh-collection/main/ancient%20cities/ancient_cities_banner.png" alt="Ancient Cities Banner" width="550">
 
 > This is a highly improved & optimised **derivative** of a data pack originally by [lukidonu](https://modrinth.com/user/lukidonu).</center>
 
@@ -28,7 +28,7 @@ Find it alongside my other plugins in the [ESMP collection](https://modrinth.com
 Want different rewards? This and the other data packs in this collection comes with a simple **loot editor**. <br>
 No commands, no JSON. Just open a plain-text settings file, change how common each item is, how many drop, and how full each container rolls, then double-click **Build-Loot** to apply it. 
 
-You can add or remove items too, and misspelled item names are caught before anything is saved. Grab it from the [GitHub collection](https://github.com/darkstarworks/minecraft-refresh-collection) and read **HOW TO CHANGE LOOT.txt**.
+You can add or remove items too, and misspelled item names are caught before anything is saved. Grab it from the [GitHub collection](https://github.com/ESMP-FUN/minecraft-refresh-collection) and read **HOW TO CHANGE LOOT.txt**.
 
 ## Credits
 
@@ -41,4 +41,4 @@ The full collection of revived data packs & mods:
 
 - [darkstarworks on Modrinth](https://modrinth.com/user/darkstarworks)
 - [My premium plugins (ESMP)](https://esmp.fun)
-- [GitHub: minecraft-refresh-collection](https://github.com/darkstarworks/minecraft-refresh-collection)
+- [GitHub: minecraft-refresh-collection](https://github.com/ESMP-FUN/minecraft-refresh-collection)

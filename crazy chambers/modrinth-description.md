@@ -1,4 +1,4 @@
-<center><img src="https://raw.githubusercontent.com/darkstarworks/minecraft-refresh-collection/main/crazy%20chambers/crazy_chambers_banner.png" alt="Crazy Chambers Banner" width="550">
+<center><img src="https://raw.githubusercontent.com/ESMP-FUN/minecraft-refresh-collection/main/crazy%20chambers/crazy_chambers_banner.png" alt="Crazy Chambers Banner" width="550">
 
 <br>
 
@@ -33,4 +33,4 @@ The full collection of revived data packs & mods:
 
 - [darkstarworks on Modrinth](https://modrinth.com/user/darkstarworks)
 - [My premium plugins (ESMP)](https://esmp.fun)
-- [GitHub: minecraft-refresh-collection](https://github.com/darkstarworks/minecraft-refresh-collection)
+- [GitHub: minecraft-refresh-collection](https://github.com/ESMP-FUN/minecraft-refresh-collection)
