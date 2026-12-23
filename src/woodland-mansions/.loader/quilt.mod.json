@@ -3,7 +3,7 @@
     "quilt_loader": {
         "group": "com.modrinth",
         "id": "woodland_mansions",
-        "version": "1.5",
+        "version": "1.5.1",
         "metadata": {
             "name": "Woodland Mansions",
             "description": "New Mansions to explore and traverse.",

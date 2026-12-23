@@ -12,11 +12,11 @@ Every project here started as a data pack by **[lukidonu](https://modrinth.com/u
 
 | Project | What it does | Status |
 |---|---|---|
-| [Crazy Chambers](./crazy%20chambers) | Bigger, more varied Trial Chambers | ✅ 26.2 & 26.3 (data pack + mod) |
-| [Woodland Mansions](./woodland%20mansions) | Larger, reimagined Woodland Mansions | ✅ 26.2 & 26.3 (data pack + mod) |
-| [Grand Capitals](./grand%20capitals) | Rebuilt villages & illager structures | ✅ 26.2 & 26.3 (data pack + mod) |
-| [Strongholds](./strongholds) | Bigger, more dangerous Strongholds | ✅ 26.2 & 26.3 (data pack + mod) |
-| [Ancient Cities](./ancient%20cities) | New Ancient Cities to be lost in | ✅ 26.2 & 26.3 (data pack + mod) |
+| [Crazy Chambers](./crazy%20chambers) | Bigger, more varied Trial Chambers | ✅ 26.2 to 26.4.1 (data pack + mod) |
+| [Woodland Mansions](./woodland%20mansions) | Larger, reimagined Woodland Mansions | ✅ 26.2 to 26.4.1 (data pack + mod) |
+| [Grand Capitals](./grand%20capitals) | Rebuilt villages & illager structures | ✅ 26.2 to 26.4.1 (data pack + mod) |
+| [Strongholds](./strongholds) | Bigger, more dangerous Strongholds | ✅ 26.2 to 26.4.1 (data pack + mod) |
+| [Ancient Cities](./ancient%20cities) | New Ancient Cities to be lost in | ✅ 26.2 to 26.4.1 (data pack + mod) |
 
 ### Resource packs
 
@@ -24,18 +24,18 @@ These change how mobs look. Drop the `.zip` into your `resourcepacks` folder and
 
 | Project | What it does | Status |
 |---|---|---|
-| [Boss Refreshed](./boss%20refreshed) | New looks for the Ender Dragon, Wither, Warden & Elder Guardian | ✅ 26.2 & 26.3 |
-| [Mobs Refreshed](./mobs%20refreshed) | New looks for the hostile mobs | ✅ 26.2 & 26.3 |
+| [Boss Refreshed](./boss%20refreshed) | New looks for the Ender Dragon, Wither, Warden & Elder Guardian | ✅ 26.2 to 26.4.1 |
+| [Mobs Refreshed](./mobs%20refreshed) | New looks for the hostile mobs | ✅ 26.2 to 26.4.1 |
 
-Each resource pack also carries optional model files for reshaped mob bodies. Plain Minecraft ignores them, so the new pictures work either way; the reshaped bodies need **OptiFine**, or **Entity Model Features (EMF)** on Fabric.
+Each resource pack also carries optional model files for reshaped mob bodies. The reshaped bodies need **OptiFine**, or **Entity Model Features (EMF)** on Fabric or NeoForge. Mobs Refreshed needs one of the two: many of its skins are drawn for the reshaped bodies and look scrambled in plain Minecraft.
 
 Mobs Refreshed comes as two files. Pick `mobs-refreshed-v...zip` if you use the **Fresh Animations** pack (it makes the mobs move, and needs EMF or OptiFine), and put Mobs Refreshed above it. Pick `mobs-refreshed-no-fa-v...zip` if you don't.
 
 Each data pack folder contains the data pack (`.zip`), the loader mod (`.jar`, for Fabric / Forge / NeoForge / Quilt), and a `modrinth-description.md` used as the store page text. Resource pack folders hold just the `.zip` and their description.
 
-## One download, two Minecraft versions
+## One download, every version from 26.2 to 26.4.1
 
-Every pack works on both **26.2** and **26.3** from the same file. 26.3 changed the way several things are written, so each pack carries a small extra folder with the 26.3 wording; Minecraft picks whichever set matches the version you are running and ignores the other. You do not have to choose a download.
+Every pack works on **26.2**, **26.3**, **26.4** and **26.4.1** from the same file. 26.3 changed the way several things are written, so each pack carries a small extra folder with the 26.3 wording; Minecraft picks whichever set matches the version you are running and ignores the other. You do not have to choose a download.
 
 ## How these work
 
@@ -43,7 +43,7 @@ Each mod `.jar` is a Modrinth-style **data-pack-in-a-jar wrapper**: the same dat
 
 ## Building from source
 
-The editable files live in [`src/`](./src), one folder per pack. Run `python3 tools/build_pack.py` to turn them back into the `.zip` and `.jar` you see in each project folder. The 26.3 folder inside each pack is generated automatically by `tools/convert_26_3.py`, so only the main files are ever edited by hand.
+The editable files live in [`src/`](./src), one folder per pack. Run `python3 tools/build_pack.py` to turn them back into the `.zip` and `.jar` you see in each project folder. The 26.3 folder inside each pack is generated automatically by `tools/convert_26_3.py`, so only the main files are ever edited by hand. Ancient Cities also has a small `v26_4` folder, for the one block in its loot that only exists from 26.4 on.
 
 ## How to release
 

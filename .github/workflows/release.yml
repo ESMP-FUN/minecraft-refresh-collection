@@ -54,10 +54,10 @@ jobs:
 
       - name: Create release
         run: |
-          STEM="$FOLDER/$SLUG-v$VERSION-mc26.3"
+          STEM="$FOLDER/$SLUG-v$VERSION-mc26.4"
           FILES=("$STEM.zip")
           [ "$KIND" = resource ] || FILES+=("$STEM.jar")
-          for EXTRA in "$FOLDER/$SLUG"-*-v"$VERSION"-mc26.3.zip; do
+          for EXTRA in "$FOLDER/$SLUG"-*-v"$VERSION"-mc26.4.zip; do
             [ -e "$EXTRA" ] && FILES+=("$EXTRA")
           done
           gh release create "$GITHUB_REF_NAME" "${FILES[@]}" --title "$NAME $VERSION" --notes-file RELEASE_NOTES.md
@@ -71,7 +71,7 @@ jobs:
       - name: Upload to Modrinth
         env:
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
-          MC_VERSIONS: 26.1 26.1.1 26.1.2 26.2 26.3
+          MC_VERSIONS: 26.1 26.1.1 26.1.2 26.2 26.3 26.4 26.4.1
         run: |
           case "$VERSION" in
             *alpha*) TYPE=alpha ;;
@@ -112,11 +112,11 @@ jobs:
               "${FORM[@]}"
           }
           export TYPE
-          STEM="$FOLDER/$SLUG-v$VERSION-mc26.3"
+          STEM="$FOLDER/$SLUG-v$VERSION-mc26.4"
           if [ "$KIND" = resource ]; then
             # The main zip comes first, so it is the primary file.
             EXTRAS=()
-            for EXTRA in "$FOLDER/$SLUG"-*-v"$VERSION"-mc26.3.zip; do
+            for EXTRA in "$FOLDER/$SLUG"-*-v"$VERSION"-mc26.4.zip; do
               [ -e "$EXTRA" ] && EXTRAS+=("$EXTRA")
             done
             upload "minecraft" "$STEM.zip" "${EXTRAS[@]}"

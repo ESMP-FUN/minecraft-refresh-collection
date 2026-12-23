@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.4.1 - 2026-12-23
+- Works on Minecraft 26.4 and 26.4.1. The same download still works on the older versions
+
 ## v1.4 - 2026-10-07
 - Corridor and room chests now also hold the things plain Minecraft puts in them (gold, redstone, leather, horse armour, an iron pickaxe now and then). Each one turns up about as often as in plain Minecraft, on top of the pack's own loot
 - In one storage room the stacked barrels were all empty. About half of them now have loot

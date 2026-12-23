@@ -15,7 +15,7 @@ Bigger, more varied, and more dangerous than the cramped vanilla layout, giving 
 
 ## What's been done
 
-- Works on **Minecraft 26.2 and 26.3** from one download
+- Works on **Minecraft 26.2, 26.3, 26.4 and 26.4.1** from one download
 - Fixed MANY features that were broken or not behaving as intended
 - Repackaged for **Fabric, Forge, NeoForge & Quilt** (data pack + mod)
 - Added a built-in **loot editor** to tune every chest, barrel, pot & vault to your server

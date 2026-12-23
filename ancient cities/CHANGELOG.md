@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.7 - 2026-12-23
+- Works on Minecraft 26.4 and 26.4.1. The same download still works on the older versions
+- City chests can now hold chiseled soulshale, the way plain Minecraft 26.4 has it. On older versions you get a piece of sculk in its place
+
 ## v1.6 - 2026-10-11
 - City chests hold as much as plain Minecraft again: more coal, amethyst, bottles o' enchanting, echo shards, disc fragments and potions, and the plain books are back. The saddles and sculk veins that took up space are gone
 - Barrels are now small supply caches: food, candles, soul torches, arrows, coal and now and then something rarer. Some are empty, the way an abandoned city should be. No more wool, carpet and cobwebs

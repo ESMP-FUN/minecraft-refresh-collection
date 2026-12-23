@@ -16,7 +16,7 @@ from pathlib import Path
 
 import convert_26_3
 
-MC_VERSION = "26.3"
+MC_VERSION = "26.4"
 
 
 def collection_root():

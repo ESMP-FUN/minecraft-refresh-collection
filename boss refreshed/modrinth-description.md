@@ -15,7 +15,7 @@ New looks for the **Ender Dragon**, the **Wither**, the **Warden** and the **Eld
 
 ## What's been done
 
-- Works on **Minecraft 26.2 and 26.3** from one download
+- Works on **Minecraft 26.2, 26.3, 26.4 and 26.4.1** from one download
 - Fixed MANY things that were broken or not behaving as intended
 - Works on any Minecraft launcher - it is a plain resource pack, no mod loader needed
 

@@ -11,16 +11,16 @@ This resource pack completely refreshes most Hostile mobs with brand new designs
 
 ## What's been done
 
-- Works on **Minecraft 26.2 and 26.3** from one download
+- Works on **Minecraft 26.2, 26.3, 26.4 and 26.4.1** from one download
 - Fixed MANY things that were broken or not behaving as intended
-- Works on any Minecraft launcher - it is a plain resource pack, no mod loader needed
+- A resource pack you simply switch on. It needs **Entity Model Features (EMF)** or **OptiFine**: many of the new mob skins are drawn for reshaped mob bodies and look scrambled without one of them
 
 ## Which file do I pick?
 
 There are two downloads in every version:
 
 - **mobs-refreshed-v...zip** (the main file) is made for the **Fresh Animations** pack, which makes the mobs move. Fresh Animations needs **Entity Model Features (EMF)** on Fabric or NeoForge, or **OptiFine**. Put Mobs Refreshed above Fresh Animations in the list.
-- **mobs-refreshed-no-fa-v...zip** is for everyone without Fresh Animations. It works in plain Minecraft. With EMF or OptiFine you also get the reshaped mob bodies, moving the way plain Minecraft moves them.
+- **mobs-refreshed-no-fa-v...zip** is for everyone without Fresh Animations. The mobs have their reshaped bodies and move the way plain Minecraft moves them. This one needs EMF or OptiFine too.
 
 ## How to use it
 

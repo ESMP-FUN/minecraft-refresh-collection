@@ -487,6 +487,11 @@
               "add": false
             }
           ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "ancient_cities:newer_blocks",
+          "weight": 3
         }
       ]
     }

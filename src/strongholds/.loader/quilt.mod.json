@@ -3,7 +3,7 @@
     "quilt_loader": {
         "group": "com.modrinth",
         "id": "strongholds",
-        "version": "1.4",
+        "version": "1.4.1",
         "metadata": {
             "name": "Strongholds",
             "description": "New Strongholds to uncover and conquer.",

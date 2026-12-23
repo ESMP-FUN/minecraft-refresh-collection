@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.3.1 - 2026-12-23
+- Works on Minecraft 26.4 and 26.4.1. The same download still works on the older versions
+
 ## v1.3.0 - 2026-10-07
 - Trial Chambers now appear about 40% less often. The chambers are much bigger than normal ones, so the world was getting crowded with them
 - Only new, unexplored parts of the world are affected. Ones that already generated stay where they are

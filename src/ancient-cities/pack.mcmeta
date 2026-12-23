@@ -6,7 +6,8 @@
   },
   "overlays": {
     "entries": [
-      { "directory": "v26_3", "min_format": 121, "max_format": 999 }
+      { "directory": "v26_3", "min_format": 121, "max_format": 999 },
+      { "directory": "v26_4", "min_format": 129, "max_format": 999 }
     ]
   }
 }

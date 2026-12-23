@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.4.1 - 2026-12-23
+- Works on Minecraft 26.4 and 26.4.1. The same download still works on the older versions
+- Opening an armorer's chest no longer fills the server console with "Couldn't set damage of loot item" warnings. The loot itself is the same
+
 ## v1.4.0 - 2026-10-07
 - Village chests now also hold the things plain Minecraft puts in them: beetroot seeds and beetroot soup in snowy villages, bread, apples, emeralds, sweet berries, saddles and more, plus the same small chance of a bundle. Each one turns up about as often as in plain Minecraft, on top of the pack's own loot
 - Pillager outpost chests can now also hold a crossbow, crops, dark oak logs and a goat horn, like in plain Minecraft

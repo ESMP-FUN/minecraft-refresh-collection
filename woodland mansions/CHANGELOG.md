@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.5.1 - 2026-12-23
+- Works on Minecraft 26.4 and 26.4.1. The same download still works on the older versions
+
 ## v1.5 - 2026-10-11
 - The mansion's barrels are worth opening now. Instead of the same cobwebs, sticks and iron nuggets everywhere, every group of barrels belongs to a kind of room:
   - Pantries with bread, potatoes, carrots, apples, pies, cookies and now and then a cake
