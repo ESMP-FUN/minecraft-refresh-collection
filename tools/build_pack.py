@@ -9,29 +9,39 @@ A pack can also list "variants" in pack.json: each one is a second .zip, named
 <slug>-<variant>-v<version>-mc<mcver>.zip, made of the pack with the files in
 src/<slug>/.variants/<variant>/ laid over it and the files in "drop" left out.
 
+pack.json is the only place a version, name or description is written down. The
+Fabric, Quilt, Forge and NeoForge files inside the .jar are made from it.
+
 Run with no arguments to build everything, or name one or more slugs.
 """
-import json, os, sys, zipfile
+import json, sys, zipfile
 from pathlib import Path
 
 import convert_26_3
 
+# The newest Minecraft the packs are made for. It ends up in the file names.
 MC_VERSION = "26.4"
+# Every Minecraft version the packs run on, as listed on Modrinth.
+GAME_VERSIONS = ["26.1", "26.1.1", "26.1.2", "26.2", "26.3", "26.4", "26.4.1"]
 
+# The data pack format of each Minecraft version that added items or changed how
+# packs are written. The newest one has to be last.
+DATA_FORMATS = {"26.1": 101, "26.2": 107, "26.3": 121, "26.4": 129}
 
-def collection_root():
-    """The collection folder: where Build-Loot sits, or one level above tools/."""
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).resolve().parent
-    return Path(__file__).resolve().parent.parent
-
-
-ROOT = collection_root()
+ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 
 # Never ends up inside a built archive.
-EXCLUDE_NAMES = {".loader", ".variants", "pack.json", ".gitkeep", ".DS_Store", "Thumbs.db"}
+EXCLUDE_NAMES = {".variants", "pack.json", ".gitkeep", ".DS_Store", "Thumbs.db"}
 EXCLUDE_SUFFIXES = {".bbmodel"}  # working files, never part of a shipped pack
+
+
+def slugs():
+    return sorted(p.name for p in SRC.iterdir() if (p / "pack.json").is_file())
+
+
+def read_meta(slug):
+    return json.loads((SRC / slug / "pack.json").read_text(encoding="utf-8"))
 
 
 def payload_files(pack_dir):
@@ -47,61 +57,122 @@ def payload_files(pack_dir):
         yield path, rel.as_posix()
 
 
+def loader_files(meta):
+    """The mod loader files for the .jar, as {archive path: text}."""
+    page = f"https://modrinth.com/datapack/{meta['slug']}"
+    updates = f"https://api.modrinth.com/updates/{meta['modrinth_id']}/forge_updates.json"
+    licence = "LicenseRef-All-Rights-Reserved"
+
+    fabric = {
+        "schemaVersion": 1,
+        "id": meta["mod_id"],
+        "version": meta["version"],
+        "name": meta["name"],
+        "description": meta["description"],
+        "authors": ["darkstarworks"],
+        "contact": {"homepage": page},
+        "license": licence,
+        "icon": "pack.png",
+        "environment": "*",
+        "depends": {"fabric-resource-loader-v1": "*"},
+    }
+    # Quilt has no resource loader of its own on 26.x, so it uses Fabric API's.
+    quilt = {
+        "schema_version": 1,
+        "quilt_loader": {
+            "group": "com.modrinth",
+            "id": meta["mod_id"],
+            "version": meta["version"],
+            "metadata": {
+                "name": meta["name"],
+                "description": meta["description"],
+                "contributors": {"darkstarworks": "Owner"},
+                "contact": {"homepage": page},
+                "icon": "pack.png",
+            },
+            "intermediate_mappings": "net.fabricmc:intermediary",
+            "depends": [{"id": "fabric-resource-loader-v1", "versions": "*"}],
+        },
+    }
+
+    def toml(language, language_version, update_url):
+        quote = lambda text: json.dumps(text, ensure_ascii=False)
+        return "\n".join([
+            f"modLoader = {quote(language)}",
+            f"loaderVersion = {quote(language_version)}",
+            f"license = {quote(licence)}",
+            "showAsResourcePack = false",
+            "",
+            "[[mods]]",
+            f"modId = {quote(meta['mod_id'])}",
+            f"version = {quote(meta['version'])}",
+            f"displayName = {quote(meta['name'])}",
+            f"description = {quote(meta['description'])}",
+            'logoFile = "pack.png"',
+            f"updateJSONURL = {quote(update_url)}",
+            'credits = "Original pack by lukidonu"',
+            'authors = "darkstarworks"',
+            f"displayURL = {quote(page)}",
+            "",
+        ])
+
+    return {
+        "fabric.mod.json": json.dumps(fabric, indent=2, ensure_ascii=False) + "\n",
+        "quilt.mod.json": json.dumps(quilt, indent=2, ensure_ascii=False) + "\n",
+        "META-INF/mods.toml": toml("lowcodefml", "[40,)", updates),
+        # NeoForge dropped lowcodefml; its javafml also loads mods without code.
+        "META-INF/neoforge.mods.toml": toml("javafml", "[1,)", updates + "?neoforge=only"),
+    }
+
+
 def write_archive(target, entries):
+    """Write (path or text, archive path) pairs; the same input gives the same file."""
     target.parent.mkdir(parents=True, exist_ok=True)
-    with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as zf:
+    with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         for source, name in entries:
-            zf.write(source, name)
+            info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.create_system = 3
+            info.external_attr = 0o100644 << 16
+            data = source.encode("utf-8") if isinstance(source, str) else source.read_bytes()
+            zf.writestr(info, data, compresslevel=9)
     return target
 
 
-def build_variants(pack_dir, meta, payload, out_dir, slug):
-    for name, spec in meta.get("variants", {}).items():
-        files = {arc: source for source, arc in payload}
-        for arc in spec.get("drop", []):
-            if files.pop(arc, None) is None:
-                sys.exit(f"{slug} {name}: nothing to drop at {arc}")
-        overlay = pack_dir / ".variants" / name
-        files.update({arc: source for source, arc in payload_files(overlay)})
-        target = out_dir / f"{slug}-{name}-v{meta['version']}-mc{MC_VERSION}.zip"
-        write_archive(target, [(source, arc) for arc, source in sorted(files.items())])
-        print(f"{slug}: {target.name} ({len(files)} files)")
+def variant_files(pack_dir, slug, name, spec, payload):
+    files = {arc: source for source, arc in payload}
+    for arc in spec.get("drop", []):
+        if files.pop(arc, None) is None:
+            sys.exit(f"{slug} {name}: nothing to drop at {arc}")
+    files.update({arc: source for source, arc in payload_files(pack_dir / ".variants" / name)})
+    return [(source, arc) for arc, source in sorted(files.items())]
 
 
-def build(slug):
+def build(slug, out_root=ROOT):
+    """Build one pack. Returns the files made, the main one first."""
     pack_dir = SRC / slug
-    meta = json.loads((pack_dir / "pack.json").read_text(encoding="utf-8"))
+    meta = read_meta(slug)
     convert_26_3.generate(pack_dir)
-    out_dir = ROOT / meta["folder"]
-    stem = f"{slug}-v{meta['version']}-mc{MC_VERSION}"
+    out_dir = out_root / meta["folder"]
+    ending = f"v{meta['version']}-mc{MC_VERSION}"
 
     payload = list(payload_files(pack_dir))
-    zip_path = write_archive(out_dir / f"{stem}.zip", payload)
-    build_variants(pack_dir, meta, payload, out_dir, slug)
+    built = [write_archive(out_dir / f"{slug}-{ending}.zip", payload)]
+    for name, spec in meta.get("variants", {}).items():
+        files = variant_files(pack_dir, slug, name, spec, payload)
+        built.append(write_archive(out_dir / f"{slug}-{name}-{ending}.zip", files))
 
-    if meta.get("kind") == "resource":
-        # A resource pack has no loader wrapper; the .zip is the whole product.
-        print(f"{slug}: {zip_path.name} ({len(payload)} files)")
-        return
-
-    loader = pack_dir / ".loader"
-    jar_entries = list(payload)
-    for path in sorted(loader.rglob("*")):
-        if path.is_file():
-            jar_entries.append((path, path.relative_to(loader).as_posix()))
-    # The loader metadata points at its own copy of the icon.
-    icon = pack_dir / "pack.png"
-    if icon.is_file():
-        jar_entries.append((icon, meta["logo"]))
-    jar_path = write_archive(out_dir / f"{stem}.jar", jar_entries)
-
-    print(f"{slug}: {zip_path.name} ({len(payload)} files), {jar_path.name} ({len(jar_entries)} files)")
+    # A resource pack has no loader wrapper; the .zip is the whole product.
+    if meta["kind"] != "resource":
+        extra = [(text, name) for name, text in loader_files(meta).items()]
+        built.append(write_archive(out_dir / f"{slug}-{ending}.jar", payload + extra))
+    return built
 
 
 def main(argv):
-    slugs = argv[1:] or sorted(p.name for p in SRC.iterdir() if (p / "pack.json").is_file())
-    for slug in slugs:
-        build(slug)
+    for slug in argv[1:] or slugs():
+        for path in build(slug):
+            print(f"{slug}: {path.name} ({path.stat().st_size // 1024} KB)")
 
 
 if __name__ == "__main__":

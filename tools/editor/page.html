@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Loot Editor</title>
+<!-- Made by tools/build_editor.py from tools/editor/. Change it there, not here. -->
+<style>
+{{style.css}}
+</style>
+</head>
+<body>
+
+<section id="start">
+  <div class="start-box">
+    <div class="start-top">
+      <span class="pill offline-pill">100% Offline</span>
+      <button type="button" id="theme-start" class="icon-btn" aria-label="Switch light or dark theme" title="Switch light or dark theme"></button>
+    </div>
+
+    <div class="start-hero">
+      <h1>Minecraft Loot Editor</h1>
+      <p class="lead">Customize what spawns in chests, barrels, pots, vaults, and mob gear.</p>
+    </div>
+
+    <button type="button" id="drop" class="drop">
+      <span class="drop-icon" id="drop-icon" aria-hidden="true"></span>
+      <strong>Drop your pack here</strong>
+      <span class="drop-sub">or click to choose a .zip or .jar file</span>
+      <span class="drop-hint">Use the file straight as you downloaded it. Do not unzip it.</span>
+    </button>
+
+    <p id="start-error" class="error-banner" role="alert" hidden></p>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <span class="step-num">1</span>
+        <div>
+          <strong>Open your pack</strong>
+          <p>Drop any .zip data pack or .jar mod file.</p>
+        </div>
+      </div>
+      <div class="step-card">
+        <span class="step-num">2</span>
+        <div>
+          <strong>Tweak the loot</strong>
+          <p>Add items, cut junk, and test-roll chests live.</p>
+        </div>
+      </div>
+      <div class="step-card">
+        <span class="step-num">3</span>
+        <div>
+          <strong>Save and swap</strong>
+          <p>Replace the old file in your datapacks or mods folder.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pack-pills" aria-label="Supported packs">
+      <span class="pack-pill">Ancient Cities</span>
+      <span class="pack-pill">Crazy Chambers</span>
+      <span class="pack-pill">Grand Capitals</span>
+      <span class="pack-pill">Strongholds</span>
+      <span class="pack-pill">Woodland Mansions</span>
+      <span class="pack-pill pack-pill-muted">+ other data packs</span>
+    </div>
+
+    <p class="quiet start-note">Everything runs locally in your browser. Nothing is uploaded, and no internet is needed.</p>
+  </div>
+</section>
+
+<section id="editor" hidden>
+  <header>
+    <div class="pack-meta">
+      <span class="brand-badge" id="brand-icon" aria-hidden="true"></span>
+      <div class="pack-title-wrap">
+        <h1 id="pack-name"></h1>
+        <div class="pack-badges">
+          <span id="pack-kind" class="pill"></span>
+          <span id="status" class="status-pill" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button type="button" id="undo" title="Undo last change (Ctrl+Z)"></button>
+      <button type="button" id="carry" title="Copy your loot edits from an older saved version of this pack"></button>
+      <button type="button" id="open">Switch Pack</button>
+      <button type="button" id="theme" class="icon-btn" aria-label="Switch light or dark theme" title="Switch light or dark theme"></button>
+      <button type="button" id="save" class="main"></button>
+    </div>
+  </header>
+
+  <div class="columns">
+    <nav aria-label="Loot locations">
+      <div class="nav-top">
+        <div class="search-wrap">
+          <span class="search-icon" id="search-icon" aria-hidden="true"></span>
+          <input type="search" id="search" placeholder="Search items or places..." autocomplete="off" spellcheck="false" aria-label="Search items or places">
+          <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden></button>
+        </div>
+        <div class="nav-filters" role="group" aria-label="Filter loot locations">
+          <button type="button" id="filter-all" aria-pressed="true">All</button>
+          <button type="button" id="filter-edited" aria-pressed="false">Edited <span id="edited-count" class="count-badge">0</span></button>
+        </div>
+      </div>
+      <div id="tables"></div>
+    </nav>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</section>
+
+<div id="swap" hidden>
+  <input type="search" id="swap-search" role="combobox" aria-expanded="true" aria-controls="swap-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" aria-label="Swap for another item">
+  <div id="swap-list" role="listbox" aria-label="Items"></div>
+  <p class="quiet">Weight and stack size stay the same.</p>
+</div>
+
+<dialog id="picker" aria-labelledby="picker-title">
+  <form method="dialog">
+    <div class="dialog-head">
+      <h2 id="picker-title">Add an Item</h2>
+      <button type="submit" value="cancel" formnovalidate class="icon-btn dialog-close" aria-label="Close"></button>
+    </div>
+    <div class="picker-search-wrap">
+      <input type="search" id="pick-search" placeholder="Type an item name (diamond, golden apple, mace...)" autocomplete="off" spellcheck="false" aria-label="Search for an item">
+      <p class="quiet picker-hint">Modded item? Type its full ID like <code>create:brass_ingot</code></p>
+    </div>
+    <div id="pick-quick" class="quick-picks" aria-label="Popular items"></div>
+    <div id="pick-list" role="listbox" aria-label="Items"></div>
+    <div id="pick-options"></div>
+    <div class="buttons">
+      <button type="submit" value="cancel" formnovalidate>Cancel</button>
+      <button type="button" id="pick-add" class="main" disabled>Add Item</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="message" aria-labelledby="message-title">
+  <form method="dialog">
+    <div class="dialog-head">
+      <h2 id="message-title"></h2>
+      <button type="submit" value="close" formnovalidate class="icon-btn dialog-close" aria-label="Close"></button>
+    </div>
+    <div id="message-text"></div>
+    <div class="buttons"><button type="submit" class="main" id="message-ok">Got it</button></div>
+  </form>
+</dialog>
+
+<input type="file" id="file" accept=".zip,.jar" hidden>
+<noscript><p class="error-banner">This page needs JavaScript enabled. Open it in Chrome, Edge, Firefox, or Safari.</p></noscript>
+
+<script id="known" type="application/json">{{known}}</script>
+<script id="core">
+{{core.js}}
+</script>
+<script id="page">
+{{page.js}}
+</script>
+</body>
+</html>

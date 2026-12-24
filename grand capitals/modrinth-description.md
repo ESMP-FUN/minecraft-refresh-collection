@@ -13,24 +13,28 @@ Breathe new life into your world with settlements that finally feel like real, g
 
 <br>
 
-> **Works great with [Better Trial Chambers](https://modrinth.com/plugin/bettertrialchambers):** the **trial spawners** and **trial vaults** can be paired with BTC (+ its premium modules) to snapshot, protect, auto-reset and manage loot for each chamber easily.
+> **Want trial spawners and trial vaults too?** Those are in [Crazy Chambers](https://modrinth.com/project/FapP9XhG), [Strongholds](https://modrinth.com/project/tA5fSlQx) and [Woodland Mansions](https://modrinth.com/project/z4NIOLjI). On a server, [Better Trial Chambers](https://modrinth.com/plugin/bettertrialchambers) can protect them, reset them and manage their loot.
 
 <br>
 
 ## What's been done
 
-- Works on **Minecraft 26.2, 26.3, 26.4 and 26.4.1** from one download
+- Works on **every Minecraft version from 26.1 to 26.4.1** from one download
 - Fixed MANY features that were broken or not behaving as intended
 > like the village generation that used to be seed-specific. since 1.3.1 it generates more like vanilla, but still a little less due to the larger size of the villages
 - Repackaged for **Fabric, Forge, NeoForge & Quilt** (data pack + mod)
-- Added a built-in **loot editor** to tune every chest, barrel, pot & vault to your server
+- Comes with a **loot editor** to tune all the loot to your server
 
 ## Customise the loot
 
-Want different rewards? This and the other data packs in this collection comes with a simple **loot editor**. <br>
-No commands, no JSON. Just open a plain-text settings file, change how common each item is, how many drop, and how full each container rolls, then double-click **Build-Loot** to apply it. 
+Want different rewards? Use the **[Loot Editor](https://github.com/ESMP-FUN/minecraft-refresh-collection/releases/latest/download/Loot-Editor.html)**. It is one small file that opens in your browser, on Windows, Linux or Mac. Nothing to install.
 
-You can add or remove items too, and misspelled item names are caught before anything is saved. Grab it from the [GitHub collection](https://github.com/ESMP-FUN/minecraft-refresh-collection) and read **HOW TO CHANGE LOOT.txt**.
+1. Download **Loot-Editor.html** and double-click it.
+2. Open the `.zip` or `.jar` of this pack in it.
+3. Change what you like: how common an item is, how many you get, how full a chest is. Add items or take them out.
+4. Save the pack and use it in place of the old one.
+
+Everything happens on your own computer. When a new version of the pack comes out, the editor can bring your changes over to it.
 
 ## Credits
 

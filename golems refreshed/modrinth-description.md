@@ -4,7 +4,7 @@
 
 <br>
 
-### 27 refreshed golems
+### 30 refreshed golems
 New looks for **Iron Golems** and **Snow Golems**. Iron Golems change with the biome they spawn in, including the **Dappled Forest**, and eleven more appear when you use a name tag.
 
 [![Discord](https://img.shields.io/badge/join_%E2%86%92_-_Discord-gray?style=flat&logo=discord&logoSize=amd)](https://discord.gg/aWMU2JNXex)
@@ -32,8 +32,9 @@ Wood Golem, Cobblestone Golem, Coal Golem, Resin Golem, Amethyst Golem, Lapis Go
 
 ## What's been done
 
-- Works on **Minecraft 26.2, 26.3, 26.4 and 26.4.1** from one download
+- Works on **every Minecraft version from 26.1 to 26.4.1** from one download
 - Added a new golem for the **Dappled Forest**
+- Brought back three golems that were in the pack but never showed up: one covered in roses for flower and birch forests, an overgrown one with a golden face for meadows and cherry groves, and one with emerald eyes for windswept hills and mountain peaks
 - Fixed the Lapis, Diamond and Netherite name tags
 
 ## Credits

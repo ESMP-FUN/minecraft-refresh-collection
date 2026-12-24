@@ -3,6 +3,10 @@
   "folder": "boss refreshed",
   "name": "Boss Refreshed",
   "description": "New looks for the Ender Dragon, the Wither, the Warden and the Elder Guardian.",
-  "version": "3.0.1",
-  "kind": "resource"
+  "version": "3.0.2",
+  "modrinth_id": "fwQ9d5ra",
+  "kind": "resource",
+  "optional_dependencies": {
+    "Entity Model Features": "4I1XuqiY"
+  }
 }

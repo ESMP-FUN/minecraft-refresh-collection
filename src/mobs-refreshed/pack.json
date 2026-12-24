@@ -3,8 +3,14 @@
   "folder": "mobs refreshed",
   "name": "Mobs Refreshed",
   "description": "New looks for the hostile mobs, from creepers and skeletons to shulkers and striders.",
-  "version": "3.1.0",
+  "version": "3.1.1",
+  "modrinth_id": "95sf3rN0",
   "kind": "resource",
+  "optional_dependencies": {
+    "Entity Model Features": "4I1XuqiY",
+    "Entity Texture Features": "BVzZfTc1",
+    "Fresh Animations": "50dA9Sha"
+  },
   "variants": {
     "no-fa": {
       "drop": [

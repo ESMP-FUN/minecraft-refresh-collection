@@ -1,1688 +1,6946 @@
-[
-"abandoned_camp_map",
-"acacia_boat",
-"acacia_button",
-"acacia_chest_boat",
-"acacia_door",
-"acacia_fence",
-"acacia_fence_gate",
-"acacia_hanging_sign",
-"acacia_leaves",
-"acacia_log",
-"acacia_planks",
-"acacia_pressure_plate",
-"acacia_sapling",
-"acacia_shelf",
-"acacia_sign",
-"acacia_slab",
-"acacia_stairs",
-"acacia_trapdoor",
-"acacia_wood",
-"activator_rail",
-"air",
-"allay_spawn_egg",
-"allium",
-"amethyst_block",
-"amethyst_cluster",
-"amethyst_shard",
-"ancient_debris",
-"andesite",
-"andesite_slab",
-"andesite_stairs",
-"andesite_wall",
-"angler_pottery_sherd",
-"anvil",
-"apple",
-"archer_pottery_sherd",
-"armadillo_scute",
-"armadillo_spawn_egg",
-"armor_stand",
-"arms_up_pottery_sherd",
-"arrow",
-"axolotl_bucket",
-"axolotl_spawn_egg",
-"azalea",
-"azalea_leaves",
-"azure_bluet",
-"baked_potato",
-"bamboo",
-"bamboo_block",
-"bamboo_button",
-"bamboo_chest_raft",
-"bamboo_door",
-"bamboo_fence",
-"bamboo_fence_gate",
-"bamboo_hanging_sign",
-"bamboo_mosaic",
-"bamboo_mosaic_slab",
-"bamboo_mosaic_stairs",
-"bamboo_planks",
-"bamboo_pressure_plate",
-"bamboo_raft",
-"bamboo_shelf",
-"bamboo_sign",
-"bamboo_slab",
-"bamboo_stairs",
-"bamboo_trapdoor",
-"barrel",
-"barrier",
-"basalt",
-"bat_spawn_egg",
-"beacon",
-"bedrock",
-"bee_nest",
-"bee_spawn_egg",
-"beef",
-"beehive",
-"beetroot",
-"beetroot_seeds",
-"beetroot_soup",
-"bell",
-"big_dripleaf",
-"birch_boat",
-"birch_button",
-"birch_chest_boat",
-"birch_door",
-"birch_fence",
-"birch_fence_gate",
-"birch_hanging_sign",
-"birch_leaves",
-"birch_log",
-"birch_planks",
-"birch_pressure_plate",
-"birch_sapling",
-"birch_shelf",
-"birch_sign",
-"birch_slab",
-"birch_stairs",
-"birch_trapdoor",
-"birch_wood",
-"black_banner",
-"black_bed",
-"black_bundle",
-"black_candle",
-"black_carpet",
-"black_concrete",
-"black_concrete_powder",
-"black_concrete_slab",
-"black_concrete_stairs",
-"black_cushion",
-"black_dye",
-"black_glazed_terracotta",
-"black_harness",
-"black_shulker_box",
-"black_stained_glass",
-"black_stained_glass_pane",
-"black_terracotta",
-"black_wool",
-"black_wool_slab",
-"black_wool_stairs",
-"blackstone",
-"blackstone_slab",
-"blackstone_stairs",
-"blackstone_wall",
-"blade_pottery_sherd",
-"blast_furnace",
-"blaze_powder",
-"blaze_rod",
-"blaze_spawn_egg",
-"blue_banner",
-"blue_bed",
-"blue_bundle",
-"blue_candle",
-"blue_carpet",
-"blue_concrete",
-"blue_concrete_powder",
-"blue_concrete_slab",
-"blue_concrete_stairs",
-"blue_cushion",
-"blue_dye",
-"blue_egg",
-"blue_glazed_terracotta",
-"blue_harness",
-"blue_ice",
-"blue_orchid",
-"blue_shulker_box",
-"blue_stained_glass",
-"blue_stained_glass_pane",
-"blue_terracotta",
-"blue_wool",
-"blue_wool_slab",
-"blue_wool_stairs",
-"bogged_spawn_egg",
-"bolt_armor_trim_smithing_template",
-"bone",
-"bone_block",
-"bone_meal",
-"book",
-"bookshelf",
-"bordure_indented_banner_pattern",
-"bow",
-"bowl",
-"brain_coral",
-"brain_coral_block",
-"brain_coral_fan",
-"bread",
-"breeze_rod",
-"breeze_spawn_egg",
-"brewer_pottery_sherd",
-"brewing_stand",
-"brick",
-"brick_slab",
-"brick_stairs",
-"brick_wall",
-"bricks",
-"brittle_ice",
-"brown_banner",
-"brown_bed",
-"brown_bundle",
-"brown_candle",
-"brown_carpet",
-"brown_concrete",
-"brown_concrete_powder",
-"brown_concrete_slab",
-"brown_concrete_stairs",
-"brown_cushion",
-"brown_dye",
-"brown_egg",
-"brown_glazed_terracotta",
-"brown_harness",
-"brown_mushroom",
-"brown_mushroom_block",
-"brown_shulker_box",
-"brown_stained_glass",
-"brown_stained_glass_pane",
-"brown_terracotta",
-"brown_wool",
-"brown_wool_slab",
-"brown_wool_stairs",
-"brush",
-"bubble_coral",
-"bubble_coral_block",
-"bubble_coral_fan",
-"bucket",
-"budding_amethyst",
-"bundle",
-"buried_ancient_city_map",
-"buried_mineshaft_map",
-"buried_treasure_map",
-"buried_trial_chambers_map",
-"burn_pottery_sherd",
-"bush",
-"cactus",
-"cactus_flower",
-"cake",
-"calcite",
-"calcite_pillar",
-"calcite_slab",
-"calcite_stairs",
-"calcite_wall",
-"calibrated_sculk_sensor",
-"camel_husk_spawn_egg",
-"camel_spawn_egg",
-"campfire",
-"candle",
-"carrot",
-"carrot_on_a_stick",
-"cartography_table",
-"carved_pumpkin",
-"cat_spawn_egg",
-"cauldron",
-"cave_spider_spawn_egg",
-"chain_command_block",
-"chainmail_boots",
-"chainmail_chestplate",
-"chainmail_helmet",
-"chainmail_leggings",
-"charcoal",
-"cherry_boat",
-"cherry_button",
-"cherry_chest_boat",
-"cherry_door",
-"cherry_fence",
-"cherry_fence_gate",
-"cherry_hanging_sign",
-"cherry_leaves",
-"cherry_log",
-"cherry_planks",
-"cherry_pressure_plate",
-"cherry_sapling",
-"cherry_shelf",
-"cherry_sign",
-"cherry_slab",
-"cherry_stairs",
-"cherry_trapdoor",
-"cherry_wood",
-"chest",
-"chest_minecart",
-"chicken",
-"chicken_spawn_egg",
-"chipped_anvil",
-"chiseled_bookshelf",
-"chiseled_cinnabar",
-"chiseled_copper",
-"chiseled_deepslate",
-"chiseled_nether_bricks",
-"chiseled_packed_ice",
-"chiseled_polished_blackstone",
-"chiseled_quartz_block",
-"chiseled_red_sandstone",
-"chiseled_resin_bricks",
-"chiseled_sandstone",
-"chiseled_soulshale",
-"chiseled_stone_bricks",
-"chiseled_sulfur",
-"chiseled_tuff",
-"chiseled_tuff_bricks",
-"chorus_flower",
-"chorus_fruit",
-"chorus_plant",
-"cinnabar",
-"cinnabar_brick_slab",
-"cinnabar_brick_stairs",
-"cinnabar_brick_wall",
-"cinnabar_bricks",
-"cinnabar_slab",
-"cinnabar_stairs",
-"cinnabar_wall",
-"clay",
-"clay_ball",
-"clock",
-"closed_eyeblossom",
-"coal",
-"coal_block",
-"coal_ore",
-"coarse_dirt",
-"coast_armor_trim_smithing_template",
-"cobbled_deepslate",
-"cobbled_deepslate_slab",
-"cobbled_deepslate_stairs",
-"cobbled_deepslate_wall",
-"cobblestone",
-"cobblestone_slab",
-"cobblestone_stairs",
-"cobblestone_wall",
-"cobweb",
-"cocoa_beans",
-"cod",
-"cod_bucket",
-"cod_spawn_egg",
-"command_block",
-"command_block_minecart",
-"comparator",
-"compass",
-"composter",
-"conduit",
-"cooked_beef",
-"cooked_chicken",
-"cooked_cod",
-"cooked_mutton",
-"cooked_porkchop",
-"cooked_rabbit",
-"cooked_salmon",
-"cookie",
-"copper_axe",
-"copper_bars",
-"copper_block",
-"copper_boots",
-"copper_bulb",
-"copper_chain",
-"copper_chest",
-"copper_chestplate",
-"copper_door",
-"copper_golem_spawn_egg",
-"copper_golem_statue",
-"copper_grate",
-"copper_helmet",
-"copper_hoe",
-"copper_horse_armor",
-"copper_ingot",
-"copper_lantern",
-"copper_leggings",
-"copper_nautilus_armor",
-"copper_nugget",
-"copper_ore",
-"copper_pickaxe",
-"copper_shovel",
-"copper_spear",
-"copper_sword",
-"copper_torch",
-"copper_trapdoor",
-"cornflower",
-"cow_spawn_egg",
-"cracked_deepslate_bricks",
-"cracked_deepslate_tiles",
-"cracked_nether_bricks",
-"cracked_polished_blackstone_bricks",
-"cracked_stone_bricks",
-"crafter",
-"crafting_table",
-"creaking_heart",
-"creaking_spawn_egg",
-"creeper_banner_pattern",
-"creeper_head",
-"creeper_spawn_egg",
-"crimson_button",
-"crimson_door",
-"crimson_fence",
-"crimson_fence_gate",
-"crimson_fungus",
-"crimson_hanging_sign",
-"crimson_hyphae",
-"crimson_nylium",
-"crimson_planks",
-"crimson_pressure_plate",
-"crimson_roots",
-"crimson_shelf",
-"crimson_sign",
-"crimson_slab",
-"crimson_stairs",
-"crimson_stem",
-"crimson_trapdoor",
-"crossbow",
-"crying_obsidian",
-"cut_copper",
-"cut_copper_slab",
-"cut_copper_stairs",
-"cut_red_sandstone",
-"cut_red_sandstone_slab",
-"cut_sandstone",
-"cut_sandstone_slab",
-"cyan_banner",
-"cyan_bed",
-"cyan_bundle",
-"cyan_candle",
-"cyan_carpet",
-"cyan_concrete",
-"cyan_concrete_powder",
-"cyan_concrete_slab",
-"cyan_concrete_stairs",
-"cyan_cushion",
-"cyan_dye",
-"cyan_glazed_terracotta",
-"cyan_harness",
-"cyan_shulker_box",
-"cyan_stained_glass",
-"cyan_stained_glass_pane",
-"cyan_terracotta",
-"cyan_wool",
-"cyan_wool_slab",
-"cyan_wool_stairs",
-"damaged_anvil",
-"dandelion",
-"danger_pottery_sherd",
-"dark_oak_boat",
-"dark_oak_button",
-"dark_oak_chest_boat",
-"dark_oak_door",
-"dark_oak_fence",
-"dark_oak_fence_gate",
-"dark_oak_hanging_sign",
-"dark_oak_leaves",
-"dark_oak_log",
-"dark_oak_planks",
-"dark_oak_pressure_plate",
-"dark_oak_sapling",
-"dark_oak_shelf",
-"dark_oak_sign",
-"dark_oak_slab",
-"dark_oak_stairs",
-"dark_oak_trapdoor",
-"dark_oak_wood",
-"dark_prismarine",
-"dark_prismarine_slab",
-"dark_prismarine_stairs",
-"daylight_detector",
-"dead_brain_coral",
-"dead_brain_coral_block",
-"dead_brain_coral_fan",
-"dead_bubble_coral",
-"dead_bubble_coral_block",
-"dead_bubble_coral_fan",
-"dead_bush",
-"dead_fire_coral",
-"dead_fire_coral_block",
-"dead_fire_coral_fan",
-"dead_horn_coral",
-"dead_horn_coral_block",
-"dead_horn_coral_fan",
-"dead_tube_coral",
-"dead_tube_coral_block",
-"dead_tube_coral_fan",
-"debug_stick",
-"decorated_pot",
-"deepslate",
-"deepslate_brick_slab",
-"deepslate_brick_stairs",
-"deepslate_brick_wall",
-"deepslate_bricks",
-"deepslate_coal_ore",
-"deepslate_copper_ore",
-"deepslate_diamond_ore",
-"deepslate_emerald_ore",
-"deepslate_gold_ore",
-"deepslate_iron_ore",
-"deepslate_lapis_ore",
-"deepslate_redstone_ore",
-"deepslate_tile_slab",
-"deepslate_tile_stairs",
-"deepslate_tile_wall",
-"deepslate_tiles",
-"desert_pyramid_map",
-"desert_village_map",
-"detector_rail",
-"diamond",
-"diamond_axe",
-"diamond_block",
-"diamond_boots",
-"diamond_chestplate",
-"diamond_helmet",
-"diamond_hoe",
-"diamond_horse_armor",
-"diamond_leggings",
-"diamond_nautilus_armor",
-"diamond_ore",
-"diamond_pickaxe",
-"diamond_shovel",
-"diamond_spear",
-"diamond_sword",
-"diorite",
-"diorite_slab",
-"diorite_stairs",
-"diorite_wall",
-"dirt",
-"dirt_path",
-"disc_fragment_5",
-"dispenser",
-"dolphin_spawn_egg",
-"donkey_spawn_egg",
-"dragon_breath",
-"dragon_egg",
-"dragon_head",
-"dried_ghast",
-"dried_kelp",
-"dried_kelp_block",
-"dripstone_block",
-"dropper",
-"drowned_spawn_egg",
-"dune_armor_trim_smithing_template",
-"echo_shard",
-"egg",
-"elder_guardian_spawn_egg",
-"elytra",
-"emerald",
-"emerald_block",
-"emerald_ore",
-"enchanted_book",
-"enchanted_golden_apple",
-"enchanting_table",
-"end_crystal",
-"end_portal_frame",
-"end_rod",
-"end_stone",
-"end_stone_brick_slab",
-"end_stone_brick_stairs",
-"end_stone_brick_wall",
-"end_stone_bricks",
-"ender_chest",
-"ender_dragon_spawn_egg",
-"ender_eye",
-"ender_pearl",
-"enderman_spawn_egg",
-"endermite_spawn_egg",
-"evoker_spawn_egg",
-"experience_bottle",
-"explorer_pottery_sherd",
-"exposed_chiseled_copper",
-"exposed_copper",
-"exposed_copper_bars",
-"exposed_copper_bulb",
-"exposed_copper_chain",
-"exposed_copper_chest",
-"exposed_copper_door",
-"exposed_copper_golem_statue",
-"exposed_copper_grate",
-"exposed_copper_lantern",
-"exposed_copper_trapdoor",
-"exposed_cut_copper",
-"exposed_cut_copper_slab",
-"exposed_cut_copper_stairs",
-"exposed_lightning_rod",
-"eye_armor_trim_smithing_template",
-"farmland",
-"feather",
-"fermented_spider_eye",
-"fern",
-"field_masoned_banner_pattern",
-"filled_map",
-"fire_charge",
-"fire_coral",
-"fire_coral_block",
-"fire_coral_fan",
-"firefly_bush",
-"firework_rocket",
-"firework_star",
-"fishing_rod",
-"fletching_table",
-"flint",
-"flint_and_steel",
-"flow_armor_trim_smithing_template",
-"flow_banner_pattern",
-"flow_pottery_sherd",
-"flower_banner_pattern",
-"flower_pot",
-"flowering_azalea",
-"flowering_azalea_leaves",
-"fox_spawn_egg",
-"friend_pottery_sherd",
-"frog_spawn_egg",
-"frogspawn",
-"frostbite_spawn_egg",
-"furnace",
-"furnace_minecart",
-"ghast_spawn_egg",
-"ghast_tear",
-"gilded_blackstone",
-"glass",
-"glass_bottle",
-"glass_pane",
-"glistering_melon_slice",
-"globe_banner_pattern",
-"glow_berries",
-"glow_ink_sac",
-"glow_item_frame",
-"glow_lichen",
-"glow_squid_spawn_egg",
-"glowstone",
-"glowstone_dust",
-"goat_horn",
-"goat_spawn_egg",
-"gold_block",
-"gold_ingot",
-"gold_nugget",
-"gold_ore",
-"golden_apple",
-"golden_axe",
-"golden_boots",
-"golden_carrot",
-"golden_chestplate",
-"golden_dandelion",
-"golden_helmet",
-"golden_hoe",
-"golden_horse_armor",
-"golden_leggings",
-"golden_nautilus_armor",
-"golden_pickaxe",
-"golden_shovel",
-"golden_spear",
-"golden_sword",
-"granite",
-"granite_slab",
-"granite_stairs",
-"granite_wall",
-"grass_block",
-"gravel",
-"gray_banner",
-"gray_bed",
-"gray_bundle",
-"gray_candle",
-"gray_carpet",
-"gray_concrete",
-"gray_concrete_powder",
-"gray_concrete_slab",
-"gray_concrete_stairs",
-"gray_cushion",
-"gray_dye",
-"gray_glazed_terracotta",
-"gray_harness",
-"gray_shulker_box",
-"gray_stained_glass",
-"gray_stained_glass_pane",
-"gray_terracotta",
-"gray_wool",
-"gray_wool_slab",
-"gray_wool_stairs",
-"green_banner",
-"green_bed",
-"green_bundle",
-"green_candle",
-"green_carpet",
-"green_concrete",
-"green_concrete_powder",
-"green_concrete_slab",
-"green_concrete_stairs",
-"green_cushion",
-"green_dye",
-"green_glazed_terracotta",
-"green_harness",
-"green_shulker_box",
-"green_stained_glass",
-"green_stained_glass_pane",
-"green_terracotta",
-"green_wool",
-"green_wool_slab",
-"green_wool_stairs",
-"grindstone",
-"guardian_spawn_egg",
-"gunpowder",
-"guster_banner_pattern",
-"guster_pottery_sherd",
-"hanging_roots",
-"happy_ghast_spawn_egg",
-"hay_block",
-"heart_of_the_sea",
-"heart_pottery_sherd",
-"heartbreak_pottery_sherd",
-"heavy_core",
-"heavy_weighted_pressure_plate",
-"hoglin_spawn_egg",
-"honey_block",
-"honey_bottle",
-"honeycomb",
-"honeycomb_block",
-"hopper",
-"hopper_minecart",
-"horn_coral",
-"horn_coral_block",
-"horn_coral_fan",
-"horse_spawn_egg",
-"host_armor_trim_smithing_template",
-"howl_pottery_sherd",
-"husk_spawn_egg",
-"ice",
-"ice_ball",
-"ice_crystal",
-"icicle",
-"infested_chiseled_stone_bricks",
-"infested_cobblestone",
-"infested_cracked_stone_bricks",
-"infested_deepslate",
-"infested_mossy_stone_bricks",
-"infested_stone",
-"infested_stone_bricks",
-"ink_sac",
-"iron_axe",
-"iron_bars",
-"iron_block",
-"iron_boots",
-"iron_chain",
-"iron_chestplate",
-"iron_door",
-"iron_golem_spawn_egg",
-"iron_helmet",
-"iron_hoe",
-"iron_horse_armor",
-"iron_ingot",
-"iron_leggings",
-"iron_nautilus_armor",
-"iron_nugget",
-"iron_ore",
-"iron_pickaxe",
-"iron_shovel",
-"iron_spear",
-"iron_sword",
-"iron_trapdoor",
-"item_frame",
-"jack_o_lantern",
-"jigsaw",
-"jukebox",
-"jungle_boat",
-"jungle_button",
-"jungle_chest_boat",
-"jungle_door",
-"jungle_fence",
-"jungle_fence_gate",
-"jungle_hanging_sign",
-"jungle_leaves",
-"jungle_log",
-"jungle_planks",
-"jungle_pressure_plate",
-"jungle_pyramid_map",
-"jungle_sapling",
-"jungle_shelf",
-"jungle_sign",
-"jungle_slab",
-"jungle_stairs",
-"jungle_trapdoor",
-"jungle_wood",
-"kelp",
-"knowledge_book",
-"ladder",
-"lantern",
-"lapis_block",
-"lapis_lazuli",
-"lapis_ore",
-"large_amethyst_bud",
-"large_fern",
-"lava_bucket",
-"lead",
-"leaf_litter",
-"leather",
-"leather_boots",
-"leather_chestplate",
-"leather_helmet",
-"leather_horse_armor",
-"leather_leggings",
-"lectern",
-"lever",
-"light",
-"light_blue_banner",
-"light_blue_bed",
-"light_blue_bundle",
-"light_blue_candle",
-"light_blue_carpet",
-"light_blue_concrete",
-"light_blue_concrete_powder",
-"light_blue_concrete_slab",
-"light_blue_concrete_stairs",
-"light_blue_cushion",
-"light_blue_dye",
-"light_blue_glazed_terracotta",
-"light_blue_harness",
-"light_blue_shulker_box",
-"light_blue_stained_glass",
-"light_blue_stained_glass_pane",
-"light_blue_terracotta",
-"light_blue_wool",
-"light_blue_wool_slab",
-"light_blue_wool_stairs",
-"light_gray_banner",
-"light_gray_bed",
-"light_gray_bundle",
-"light_gray_candle",
-"light_gray_carpet",
-"light_gray_concrete",
-"light_gray_concrete_powder",
-"light_gray_concrete_slab",
-"light_gray_concrete_stairs",
-"light_gray_cushion",
-"light_gray_dye",
-"light_gray_glazed_terracotta",
-"light_gray_harness",
-"light_gray_shulker_box",
-"light_gray_stained_glass",
-"light_gray_stained_glass_pane",
-"light_gray_terracotta",
-"light_gray_wool",
-"light_gray_wool_slab",
-"light_gray_wool_stairs",
-"light_weighted_pressure_plate",
-"lightning_rod",
-"lilac",
-"lily_of_the_valley",
-"lily_pad",
-"lime_banner",
-"lime_bed",
-"lime_bundle",
-"lime_candle",
-"lime_carpet",
-"lime_concrete",
-"lime_concrete_powder",
-"lime_concrete_slab",
-"lime_concrete_stairs",
-"lime_cushion",
-"lime_dye",
-"lime_glazed_terracotta",
-"lime_harness",
-"lime_shulker_box",
-"lime_stained_glass",
-"lime_stained_glass_pane",
-"lime_terracotta",
-"lime_wool",
-"lime_wool_slab",
-"lime_wool_stairs",
-"lingering_potion",
-"llama_spawn_egg",
-"lodestone",
-"loom",
-"mace",
-"magenta_banner",
-"magenta_bed",
-"magenta_bundle",
-"magenta_candle",
-"magenta_carpet",
-"magenta_concrete",
-"magenta_concrete_powder",
-"magenta_concrete_slab",
-"magenta_concrete_stairs",
-"magenta_cushion",
-"magenta_dye",
-"magenta_glazed_terracotta",
-"magenta_harness",
-"magenta_shulker_box",
-"magenta_stained_glass",
-"magenta_stained_glass_pane",
-"magenta_terracotta",
-"magenta_wool",
-"magenta_wool_slab",
-"magenta_wool_stairs",
-"magma_block",
-"magma_cream",
-"magma_cube_spawn_egg",
-"mangrove_boat",
-"mangrove_button",
-"mangrove_chest_boat",
-"mangrove_door",
-"mangrove_fence",
-"mangrove_fence_gate",
-"mangrove_hanging_sign",
-"mangrove_leaves",
-"mangrove_log",
-"mangrove_planks",
-"mangrove_pressure_plate",
-"mangrove_propagule",
-"mangrove_roots",
-"mangrove_shelf",
-"mangrove_sign",
-"mangrove_slab",
-"mangrove_stairs",
-"mangrove_trapdoor",
-"mangrove_wood",
-"map",
-"medium_amethyst_bud",
-"melon",
-"melon_seeds",
-"melon_slice",
-"milk_bucket",
-"minecart",
-"miner_pottery_sherd",
-"mojang_banner_pattern",
-"mooshroom_spawn_egg",
-"moss_block",
-"moss_carpet",
-"mossy_cobblestone",
-"mossy_cobblestone_slab",
-"mossy_cobblestone_stairs",
-"mossy_cobblestone_wall",
-"mossy_stone_brick_slab",
-"mossy_stone_brick_stairs",
-"mossy_stone_brick_wall",
-"mossy_stone_bricks",
-"mourner_pottery_sherd",
-"mud",
-"mud_brick_slab",
-"mud_brick_stairs",
-"mud_brick_wall",
-"mud_bricks",
-"muddy_mangrove_roots",
-"mule_spawn_egg",
-"mushroom_stem",
-"mushroom_stew",
-"music_disc_11",
-"music_disc_13",
-"music_disc_5",
-"music_disc_blocks",
-"music_disc_bounce",
-"music_disc_cat",
-"music_disc_chirp",
-"music_disc_creator",
-"music_disc_creator_music_box",
-"music_disc_far",
-"music_disc_flurry",
-"music_disc_lava_chicken",
-"music_disc_mall",
-"music_disc_mellohi",
-"music_disc_otherside",
-"music_disc_pigstep",
-"music_disc_precipice",
-"music_disc_relic",
-"music_disc_stal",
-"music_disc_strad",
-"music_disc_tears",
-"music_disc_wait",
-"music_disc_ward",
-"mutton",
-"mycelium",
-"name_tag",
-"nautilus_shell",
-"nautilus_spawn_egg",
-"nether_brick",
-"nether_brick_fence",
-"nether_brick_slab",
-"nether_brick_stairs",
-"nether_brick_wall",
-"nether_bricks",
-"nether_gold_ore",
-"nether_quartz_ore",
-"nether_sprouts",
-"nether_star",
-"nether_wart",
-"nether_wart_block",
-"netherite_axe",
-"netherite_block",
-"netherite_boots",
-"netherite_chestplate",
-"netherite_helmet",
-"netherite_hoe",
-"netherite_horse_armor",
-"netherite_ingot",
-"netherite_leggings",
-"netherite_nautilus_armor",
-"netherite_pickaxe",
-"netherite_scrap",
-"netherite_shovel",
-"netherite_spear",
-"netherite_sword",
-"netherite_upgrade_smithing_template",
-"netherrack",
-"note_block",
-"oak_boat",
-"oak_button",
-"oak_chest_boat",
-"oak_door",
-"oak_fence",
-"oak_fence_gate",
-"oak_hanging_sign",
-"oak_leaves",
-"oak_log",
-"oak_planks",
-"oak_pressure_plate",
-"oak_sapling",
-"oak_shelf",
-"oak_sign",
-"oak_slab",
-"oak_stairs",
-"oak_trapdoor",
-"oak_wood",
-"observer",
-"obsidian",
-"ocean_monument_map",
-"ocelot_spawn_egg",
-"ochre_froglight",
-"ominous_bottle",
-"ominous_trial_key",
-"open_eyeblossom",
-"orange_banner",
-"orange_bed",
-"orange_bundle",
-"orange_candle",
-"orange_carpet",
-"orange_concrete",
-"orange_concrete_powder",
-"orange_concrete_slab",
-"orange_concrete_stairs",
-"orange_cushion",
-"orange_dye",
-"orange_glazed_terracotta",
-"orange_harness",
-"orange_poplar_leaves",
-"orange_shulker_box",
-"orange_stained_glass",
-"orange_stained_glass_pane",
-"orange_terracotta",
-"orange_tulip",
-"orange_wool",
-"orange_wool_slab",
-"orange_wool_stairs",
-"oxeye_daisy",
-"oxidized_chiseled_copper",
-"oxidized_copper",
-"oxidized_copper_bars",
-"oxidized_copper_bulb",
-"oxidized_copper_chain",
-"oxidized_copper_chest",
-"oxidized_copper_door",
-"oxidized_copper_golem_statue",
-"oxidized_copper_grate",
-"oxidized_copper_lantern",
-"oxidized_copper_trapdoor",
-"oxidized_cut_copper",
-"oxidized_cut_copper_slab",
-"oxidized_cut_copper_stairs",
-"oxidized_lightning_rod",
-"packed_ice",
-"packed_ice_brick_slab",
-"packed_ice_brick_stairs",
-"packed_ice_brick_wall",
-"packed_ice_bricks",
-"packed_mud",
-"painting",
-"pale_hanging_moss",
-"pale_moss_block",
-"pale_moss_carpet",
-"pale_oak_boat",
-"pale_oak_button",
-"pale_oak_chest_boat",
-"pale_oak_door",
-"pale_oak_fence",
-"pale_oak_fence_gate",
-"pale_oak_hanging_sign",
-"pale_oak_leaves",
-"pale_oak_log",
-"pale_oak_planks",
-"pale_oak_pressure_plate",
-"pale_oak_sapling",
-"pale_oak_shelf",
-"pale_oak_sign",
-"pale_oak_slab",
-"pale_oak_stairs",
-"pale_oak_trapdoor",
-"pale_oak_wood",
-"panda_spawn_egg",
-"paper",
-"parched_spawn_egg",
-"parrot_spawn_egg",
-"pearlescent_froglight",
-"peony",
-"petrified_oak_slab",
-"phantom_membrane",
-"phantom_spawn_egg",
-"pig_spawn_egg",
-"piglin_banner_pattern",
-"piglin_brute_spawn_egg",
-"piglin_head",
-"piglin_spawn_egg",
-"pillager_spawn_egg",
-"pink_banner",
-"pink_bed",
-"pink_bundle",
-"pink_candle",
-"pink_carpet",
-"pink_concrete",
-"pink_concrete_powder",
-"pink_concrete_slab",
-"pink_concrete_stairs",
-"pink_cushion",
-"pink_dye",
-"pink_glazed_terracotta",
-"pink_harness",
-"pink_petals",
-"pink_shulker_box",
-"pink_stained_glass",
-"pink_stained_glass_pane",
-"pink_terracotta",
-"pink_tulip",
-"pink_wool",
-"pink_wool_slab",
-"pink_wool_stairs",
-"piston",
-"pitcher_plant",
-"pitcher_pod",
-"plains_village_map",
-"player_head",
-"plenty_pottery_sherd",
-"podzol",
-"pointed_dripstone",
-"poisonous_potato",
-"polar_bear_spawn_egg",
-"polished_andesite",
-"polished_andesite_slab",
-"polished_andesite_stairs",
-"polished_basalt",
-"polished_blackstone",
-"polished_blackstone_brick_slab",
-"polished_blackstone_brick_stairs",
-"polished_blackstone_brick_wall",
-"polished_blackstone_bricks",
-"polished_blackstone_button",
-"polished_blackstone_pressure_plate",
-"polished_blackstone_slab",
-"polished_blackstone_stairs",
-"polished_blackstone_wall",
-"polished_calcite",
-"polished_calcite_brick_slab",
-"polished_calcite_brick_stairs",
-"polished_calcite_brick_wall",
-"polished_calcite_bricks",
-"polished_calcite_slab",
-"polished_calcite_stairs",
-"polished_calcite_wall",
-"polished_cinnabar",
-"polished_cinnabar_slab",
-"polished_cinnabar_stairs",
-"polished_cinnabar_wall",
-"polished_deepslate",
-"polished_deepslate_slab",
-"polished_deepslate_stairs",
-"polished_deepslate_wall",
-"polished_diorite",
-"polished_diorite_slab",
-"polished_diorite_stairs",
-"polished_granite",
-"polished_granite_slab",
-"polished_granite_stairs",
-"polished_sulfur",
-"polished_sulfur_slab",
-"polished_sulfur_stairs",
-"polished_sulfur_wall",
-"polished_tuff",
-"polished_tuff_slab",
-"polished_tuff_stairs",
-"polished_tuff_wall",
-"poplar_boat",
-"poplar_button",
-"poplar_chest_boat",
-"poplar_door",
-"poplar_fence",
-"poplar_fence_gate",
-"poplar_hanging_sign",
-"poplar_log",
-"poplar_planks",
-"poplar_pressure_plate",
-"poplar_sapling",
-"poplar_shelf",
-"poplar_sign",
-"poplar_slab",
-"poplar_stairs",
-"poplar_trapdoor",
-"poplar_wood",
-"popped_chorus_fruit",
-"poppy",
-"porkchop",
-"potato",
-"potent_sulfur",
-"potion",
-"powder_snow_bucket",
-"powered_rail",
-"prismarine",
-"prismarine_brick_slab",
-"prismarine_brick_stairs",
-"prismarine_bricks",
-"prismarine_crystals",
-"prismarine_shard",
-"prismarine_slab",
-"prismarine_stairs",
-"prismarine_wall",
-"prize_pottery_sherd",
-"pufferfish",
-"pufferfish_bucket",
-"pufferfish_spawn_egg",
-"pumpkin",
-"pumpkin_pie",
-"pumpkin_seeds",
-"purple_banner",
-"purple_bed",
-"purple_bundle",
-"purple_candle",
-"purple_carpet",
-"purple_concrete",
-"purple_concrete_powder",
-"purple_concrete_slab",
-"purple_concrete_stairs",
-"purple_cushion",
-"purple_dye",
-"purple_glazed_terracotta",
-"purple_harness",
-"purple_shulker_box",
-"purple_stained_glass",
-"purple_stained_glass_pane",
-"purple_terracotta",
-"purple_wool",
-"purple_wool_slab",
-"purple_wool_stairs",
-"purpur_block",
-"purpur_pillar",
-"purpur_slab",
-"purpur_stairs",
-"quartz",
-"quartz_block",
-"quartz_bricks",
-"quartz_pillar",
-"quartz_slab",
-"quartz_stairs",
-"rabbit",
-"rabbit_foot",
-"rabbit_hide",
-"rabbit_spawn_egg",
-"rabbit_stew",
-"rail",
-"raiser_armor_trim_smithing_template",
-"ravager_spawn_egg",
-"raw_copper",
-"raw_copper_block",
-"raw_gold",
-"raw_gold_block",
-"raw_iron",
-"raw_iron_block",
-"recovery_compass",
-"red_banner",
-"red_bed",
-"red_bundle",
-"red_candle",
-"red_carpet",
-"red_concrete",
-"red_concrete_powder",
-"red_concrete_slab",
-"red_concrete_stairs",
-"red_cushion",
-"red_dye",
-"red_glazed_terracotta",
-"red_harness",
-"red_mushroom",
-"red_mushroom_block",
-"red_nether_brick_slab",
-"red_nether_brick_stairs",
-"red_nether_brick_wall",
-"red_nether_bricks",
-"red_poplar_leaves",
-"red_sand",
-"red_sandstone",
-"red_sandstone_slab",
-"red_sandstone_stairs",
-"red_sandstone_wall",
-"red_shrub",
-"red_shulker_box",
-"red_stained_glass",
-"red_stained_glass_pane",
-"red_terracotta",
-"red_tulip",
-"red_wool",
-"red_wool_slab",
-"red_wool_stairs",
-"redstone",
-"redstone_block",
-"redstone_lamp",
-"redstone_ore",
-"redstone_torch",
-"reinforced_deepslate",
-"repeater",
-"repeating_command_block",
-"resin_block",
-"resin_brick",
-"resin_brick_slab",
-"resin_brick_stairs",
-"resin_brick_wall",
-"resin_bricks",
-"resin_clump",
-"respawn_anchor",
-"rib_armor_trim_smithing_template",
-"rooted_dirt",
-"rose_bush",
-"rotten_flesh",
-"saddle",
-"salmon",
-"salmon_bucket",
-"salmon_spawn_egg",
-"sand",
-"sandstone",
-"sandstone_slab",
-"sandstone_stairs",
-"sandstone_wall",
-"savanna_village_map",
-"scaffolding",
-"scrape_pottery_sherd",
-"sculk",
-"sculk_catalyst",
-"sculk_sensor",
-"sculk_shrieker",
-"sculk_vein",
-"sea_lantern",
-"sea_pickle",
-"seagrass",
-"sentry_armor_trim_smithing_template",
-"shaper_armor_trim_smithing_template",
-"sheaf_pottery_sherd",
-"shears",
-"sheep_spawn_egg",
-"shelf_mushroom",
-"shelter_pottery_sherd",
-"shield",
-"short_dry_grass",
-"short_grass",
-"shroomlight",
-"shulker_box",
-"shulker_shell",
-"shulker_spawn_egg",
-"silence_armor_trim_smithing_template",
-"silverfish_spawn_egg",
-"skeleton_horse_spawn_egg",
-"skeleton_skull",
-"skeleton_spawn_egg",
-"skull_banner_pattern",
-"skull_pottery_sherd",
-"slime_ball",
-"slime_block",
-"slime_spawn_egg",
-"small_amethyst_bud",
-"small_dripleaf",
-"smithing_table",
-"smoker",
-"smooth_basalt",
-"smooth_quartz",
-"smooth_quartz_slab",
-"smooth_quartz_stairs",
-"smooth_red_sandstone",
-"smooth_red_sandstone_slab",
-"smooth_red_sandstone_stairs",
-"smooth_sandstone",
-"smooth_sandstone_slab",
-"smooth_sandstone_stairs",
-"smooth_stone",
-"smooth_stone_slab",
-"sniffer_egg",
-"sniffer_spawn_egg",
-"snort_pottery_sherd",
-"snout_armor_trim_smithing_template",
-"snow",
-"snow_block",
-"snow_brick_slab",
-"snow_brick_stairs",
-"snow_brick_wall",
-"snow_bricks",
-"snow_golem_spawn_egg",
-"snowball",
-"snowy_village_map",
-"soul_campfire",
-"soul_lantern",
-"soul_sand",
-"soul_soil",
-"soul_torch",
-"spawner",
-"spectral_arrow",
-"spider_eye",
-"spider_spawn_egg",
-"spire_armor_trim_smithing_template",
-"splash_potion",
-"sponge",
-"spore_blossom",
-"spruce_boat",
-"spruce_button",
-"spruce_chest_boat",
-"spruce_door",
-"spruce_fence",
-"spruce_fence_gate",
-"spruce_hanging_sign",
-"spruce_leaves",
-"spruce_log",
-"spruce_planks",
-"spruce_pressure_plate",
-"spruce_sapling",
-"spruce_shelf",
-"spruce_sign",
-"spruce_slab",
-"spruce_stairs",
-"spruce_trapdoor",
-"spruce_wood",
-"spyglass",
-"squid_spawn_egg",
-"stick",
-"sticky_piston",
-"stone",
-"stone_axe",
-"stone_brick_slab",
-"stone_brick_stairs",
-"stone_brick_wall",
-"stone_bricks",
-"stone_button",
-"stone_hoe",
-"stone_pickaxe",
-"stone_pressure_plate",
-"stone_shovel",
-"stone_slab",
-"stone_spear",
-"stone_stairs",
-"stone_sword",
-"stonecutter",
-"straw_bed",
-"stray_spawn_egg",
-"strider_spawn_egg",
-"string",
-"stripped_acacia_log",
-"stripped_acacia_wood",
-"stripped_bamboo_block",
-"stripped_birch_log",
-"stripped_birch_wood",
-"stripped_cherry_log",
-"stripped_cherry_wood",
-"stripped_crimson_hyphae",
-"stripped_crimson_stem",
-"stripped_dark_oak_log",
-"stripped_dark_oak_wood",
-"stripped_jungle_log",
-"stripped_jungle_wood",
-"stripped_mangrove_log",
-"stripped_mangrove_wood",
-"stripped_oak_log",
-"stripped_oak_wood",
-"stripped_pale_oak_log",
-"stripped_pale_oak_wood",
-"stripped_poplar_log",
-"stripped_poplar_wood",
-"stripped_spruce_log",
-"stripped_spruce_wood",
-"stripped_warped_hyphae",
-"stripped_warped_stem",
-"structure_block",
-"structure_void",
-"sugar",
-"sugar_cane",
-"sulfur",
-"sulfur_brick_slab",
-"sulfur_brick_stairs",
-"sulfur_brick_wall",
-"sulfur_bricks",
-"sulfur_cube_bucket",
-"sulfur_cube_spawn_egg",
-"sulfur_slab",
-"sulfur_spike",
-"sulfur_stairs",
-"sulfur_wall",
-"sunflower",
-"suspicious_gravel",
-"suspicious_sand",
-"suspicious_stew",
-"swamp_hut_map",
-"sweet_berries",
-"tadpole_bucket",
-"tadpole_spawn_egg",
-"taiga_village_map",
-"tall_dry_grass",
-"tall_grass",
-"target",
-"terracotta",
-"test_block",
-"test_instance_block",
-"tide_armor_trim_smithing_template",
-"tinted_glass",
-"tipped_arrow",
-"tnt",
-"tnt_minecart",
-"torch",
-"torchflower",
-"torchflower_seeds",
-"totem_of_undying",
-"trader_llama_spawn_egg",
-"trapped_chest",
-"trial_key",
-"trial_spawner",
-"trident",
-"tripwire_hook",
-"tropical_fish",
-"tropical_fish_bucket",
-"tropical_fish_spawn_egg",
-"tube_coral",
-"tube_coral_block",
-"tube_coral_fan",
-"tuff",
-"tuff_brick_slab",
-"tuff_brick_stairs",
-"tuff_brick_wall",
-"tuff_bricks",
-"tuff_slab",
-"tuff_stairs",
-"tuff_wall",
-"turtle_egg",
-"turtle_helmet",
-"turtle_scute",
-"turtle_spawn_egg",
-"twisting_vines",
-"vault",
-"verdant_froglight",
-"vex_armor_trim_smithing_template",
-"vex_spawn_egg",
-"villager_spawn_egg",
-"vindicator_spawn_egg",
-"vine",
-"wandering_trader_spawn_egg",
-"ward_armor_trim_smithing_template",
-"warden_spawn_egg",
-"warm_ocean_ruins_map",
-"warped_button",
-"warped_door",
-"warped_fence",
-"warped_fence_gate",
-"warped_fungus",
-"warped_fungus_on_a_stick",
-"warped_hanging_sign",
-"warped_hyphae",
-"warped_nylium",
-"warped_planks",
-"warped_pressure_plate",
-"warped_roots",
-"warped_shelf",
-"warped_sign",
-"warped_slab",
-"warped_stairs",
-"warped_stem",
-"warped_trapdoor",
-"warped_wart_block",
-"water_bucket",
-"waxed_chiseled_copper",
-"waxed_copper_bars",
-"waxed_copper_block",
-"waxed_copper_bulb",
-"waxed_copper_chain",
-"waxed_copper_chest",
-"waxed_copper_door",
-"waxed_copper_golem_statue",
-"waxed_copper_grate",
-"waxed_copper_lantern",
-"waxed_copper_trapdoor",
-"waxed_cut_copper",
-"waxed_cut_copper_slab",
-"waxed_cut_copper_stairs",
-"waxed_exposed_chiseled_copper",
-"waxed_exposed_copper",
-"waxed_exposed_copper_bars",
-"waxed_exposed_copper_bulb",
-"waxed_exposed_copper_chain",
-"waxed_exposed_copper_chest",
-"waxed_exposed_copper_door",
-"waxed_exposed_copper_golem_statue",
-"waxed_exposed_copper_grate",
-"waxed_exposed_copper_lantern",
-"waxed_exposed_copper_trapdoor",
-"waxed_exposed_cut_copper",
-"waxed_exposed_cut_copper_slab",
-"waxed_exposed_cut_copper_stairs",
-"waxed_exposed_lightning_rod",
-"waxed_lightning_rod",
-"waxed_oxidized_chiseled_copper",
-"waxed_oxidized_copper",
-"waxed_oxidized_copper_bars",
-"waxed_oxidized_copper_bulb",
-"waxed_oxidized_copper_chain",
-"waxed_oxidized_copper_chest",
-"waxed_oxidized_copper_door",
-"waxed_oxidized_copper_golem_statue",
-"waxed_oxidized_copper_grate",
-"waxed_oxidized_copper_lantern",
-"waxed_oxidized_copper_trapdoor",
-"waxed_oxidized_cut_copper",
-"waxed_oxidized_cut_copper_slab",
-"waxed_oxidized_cut_copper_stairs",
-"waxed_oxidized_lightning_rod",
-"waxed_weathered_chiseled_copper",
-"waxed_weathered_copper",
-"waxed_weathered_copper_bars",
-"waxed_weathered_copper_bulb",
-"waxed_weathered_copper_chain",
-"waxed_weathered_copper_chest",
-"waxed_weathered_copper_door",
-"waxed_weathered_copper_golem_statue",
-"waxed_weathered_copper_grate",
-"waxed_weathered_copper_lantern",
-"waxed_weathered_copper_trapdoor",
-"waxed_weathered_cut_copper",
-"waxed_weathered_cut_copper_slab",
-"waxed_weathered_cut_copper_stairs",
-"waxed_weathered_lightning_rod",
-"wayfinder_armor_trim_smithing_template",
-"weathered_chiseled_copper",
-"weathered_copper",
-"weathered_copper_bars",
-"weathered_copper_bulb",
-"weathered_copper_chain",
-"weathered_copper_chest",
-"weathered_copper_door",
-"weathered_copper_golem_statue",
-"weathered_copper_grate",
-"weathered_copper_lantern",
-"weathered_copper_trapdoor",
-"weathered_cut_copper",
-"weathered_cut_copper_slab",
-"weathered_cut_copper_stairs",
-"weathered_lightning_rod",
-"weeping_vines",
-"wet_sponge",
-"wheat",
-"wheat_seeds",
-"white_banner",
-"white_bed",
-"white_bundle",
-"white_candle",
-"white_carpet",
-"white_concrete",
-"white_concrete_powder",
-"white_concrete_slab",
-"white_concrete_stairs",
-"white_cushion",
-"white_dye",
-"white_glazed_terracotta",
-"white_harness",
-"white_shulker_box",
-"white_stained_glass",
-"white_stained_glass_pane",
-"white_terracotta",
-"white_tulip",
-"white_wool",
-"white_wool_slab",
-"white_wool_stairs",
-"wild_armor_trim_smithing_template",
-"wildflowers",
-"wind_charge",
-"witch_spawn_egg",
-"wither_rose",
-"wither_skeleton_skull",
-"wither_skeleton_spawn_egg",
-"wither_spawn_egg",
-"wolf_armor",
-"wolf_spawn_egg",
-"wooden_axe",
-"wooden_hoe",
-"wooden_pickaxe",
-"wooden_shovel",
-"wooden_spear",
-"wooden_sword",
-"woodland_mansion_map",
-"writable_book",
-"written_book",
-"yellow_banner",
-"yellow_bed",
-"yellow_bundle",
-"yellow_candle",
-"yellow_carpet",
-"yellow_concrete",
-"yellow_concrete_powder",
-"yellow_concrete_slab",
-"yellow_concrete_stairs",
-"yellow_cushion",
-"yellow_dye",
-"yellow_glazed_terracotta",
-"yellow_harness",
-"yellow_poplar_leaves",
-"yellow_shulker_box",
-"yellow_stained_glass",
-"yellow_stained_glass_pane",
-"yellow_terracotta",
-"yellow_wool",
-"yellow_wool_slab",
-"yellow_wool_stairs",
-"zoglin_spawn_egg",
-"zombie_head",
-"zombie_horse_spawn_egg",
-"zombie_nautilus_spawn_egg",
-"zombie_spawn_egg",
-"zombie_villager_spawn_egg",
-"zombified_piglin_spawn_egg"
+{
+"items": {
+"abandoned_camp_map": [
+"26.3",
+"Abandoned Camp Map"
+],
+"acacia_boat": [
+"26.1",
+"Acacia Boat"
+],
+"acacia_button": [
+"26.1",
+"Acacia Button"
+],
+"acacia_chest_boat": [
+"26.1",
+"Acacia Boat with Chest"
+],
+"acacia_door": [
+"26.1",
+"Acacia Door"
+],
+"acacia_fence": [
+"26.1",
+"Acacia Fence"
+],
+"acacia_fence_gate": [
+"26.1",
+"Acacia Fence Gate"
+],
+"acacia_hanging_sign": [
+"26.1",
+"Acacia Hanging Sign"
+],
+"acacia_leaves": [
+"26.1",
+"Acacia Leaves"
+],
+"acacia_log": [
+"26.1",
+"Acacia Log"
+],
+"acacia_planks": [
+"26.1",
+"Acacia Planks"
+],
+"acacia_pressure_plate": [
+"26.1",
+"Acacia Pressure Plate"
+],
+"acacia_sapling": [
+"26.1",
+"Acacia Sapling"
+],
+"acacia_shelf": [
+"26.1",
+"Acacia Shelf"
+],
+"acacia_sign": [
+"26.1",
+"Acacia Sign"
+],
+"acacia_slab": [
+"26.1",
+"Acacia Slab"
+],
+"acacia_stairs": [
+"26.1",
+"Acacia Stairs"
+],
+"acacia_trapdoor": [
+"26.1",
+"Acacia Trapdoor"
+],
+"acacia_wood": [
+"26.1",
+"Acacia Wood"
+],
+"activator_rail": [
+"26.1",
+"Activator Rail"
+],
+"air": [
+"26.1",
+"Air"
+],
+"allay_spawn_egg": [
+"26.1",
+"Allay Spawn Egg"
+],
+"allium": [
+"26.1",
+"Allium"
+],
+"amethyst_block": [
+"26.1",
+"Block of Amethyst"
+],
+"amethyst_cluster": [
+"26.1",
+"Amethyst Cluster"
+],
+"amethyst_shard": [
+"26.1",
+"Amethyst Shard"
+],
+"ancient_debris": [
+"26.1",
+"Ancient Debris"
+],
+"andesite": [
+"26.1",
+"Andesite"
+],
+"andesite_slab": [
+"26.1",
+"Andesite Slab"
+],
+"andesite_stairs": [
+"26.1",
+"Andesite Stairs"
+],
+"andesite_wall": [
+"26.1",
+"Andesite Wall"
+],
+"angler_pottery_sherd": [
+"26.1",
+"Angler Pottery Sherd"
+],
+"anvil": [
+"26.1",
+"Anvil"
+],
+"apple": [
+"26.1",
+"Apple"
+],
+"archer_pottery_sherd": [
+"26.1",
+"Archer Pottery Sherd"
+],
+"armadillo_scute": [
+"26.1",
+"Armadillo Scute"
+],
+"armadillo_spawn_egg": [
+"26.1",
+"Armadillo Spawn Egg"
+],
+"armor_stand": [
+"26.1",
+"Armor Stand"
+],
+"arms_up_pottery_sherd": [
+"26.1",
+"Arms Up Pottery Sherd"
+],
+"arrow": [
+"26.1",
+"Arrow"
+],
+"axolotl_bucket": [
+"26.1",
+"Bucket of Axolotl"
+],
+"axolotl_spawn_egg": [
+"26.1",
+"Axolotl Spawn Egg"
+],
+"azalea": [
+"26.1",
+"Azalea"
+],
+"azalea_leaves": [
+"26.1",
+"Azalea Leaves"
+],
+"azure_bluet": [
+"26.1",
+"Azure Bluet"
+],
+"baked_potato": [
+"26.1",
+"Baked Potato"
+],
+"bamboo": [
+"26.1",
+"Bamboo"
+],
+"bamboo_block": [
+"26.1",
+"Block of Bamboo"
+],
+"bamboo_button": [
+"26.1",
+"Bamboo Button"
+],
+"bamboo_chest_raft": [
+"26.1",
+"Bamboo Raft with Chest"
+],
+"bamboo_door": [
+"26.1",
+"Bamboo Door"
+],
+"bamboo_fence": [
+"26.1",
+"Bamboo Fence"
+],
+"bamboo_fence_gate": [
+"26.1",
+"Bamboo Fence Gate"
+],
+"bamboo_hanging_sign": [
+"26.1",
+"Bamboo Hanging Sign"
+],
+"bamboo_mosaic": [
+"26.1",
+"Bamboo Mosaic"
+],
+"bamboo_mosaic_slab": [
+"26.1",
+"Bamboo Mosaic Slab"
+],
+"bamboo_mosaic_stairs": [
+"26.1",
+"Bamboo Mosaic Stairs"
+],
+"bamboo_planks": [
+"26.1",
+"Bamboo Planks"
+],
+"bamboo_pressure_plate": [
+"26.1",
+"Bamboo Pressure Plate"
+],
+"bamboo_raft": [
+"26.1",
+"Bamboo Raft"
+],
+"bamboo_shelf": [
+"26.1",
+"Bamboo Shelf"
+],
+"bamboo_sign": [
+"26.1",
+"Bamboo Sign"
+],
+"bamboo_slab": [
+"26.1",
+"Bamboo Slab"
+],
+"bamboo_stairs": [
+"26.1",
+"Bamboo Stairs"
+],
+"bamboo_trapdoor": [
+"26.1",
+"Bamboo Trapdoor"
+],
+"barrel": [
+"26.1",
+"Barrel"
+],
+"barrier": [
+"26.1",
+"Barrier"
+],
+"basalt": [
+"26.1",
+"Basalt"
+],
+"bat_spawn_egg": [
+"26.1",
+"Bat Spawn Egg"
+],
+"beacon": [
+"26.1",
+"Beacon"
+],
+"bedrock": [
+"26.1",
+"Bedrock"
+],
+"bee_nest": [
+"26.1",
+"Bee Nest"
+],
+"bee_spawn_egg": [
+"26.1",
+"Bee Spawn Egg"
+],
+"beef": [
+"26.1",
+"Raw Beef"
+],
+"beehive": [
+"26.1",
+"Beehive"
+],
+"beetroot": [
+"26.1",
+"Beetroot"
+],
+"beetroot_seeds": [
+"26.1",
+"Beetroot Seeds"
+],
+"beetroot_soup": [
+"26.1",
+"Beetroot Soup"
+],
+"bell": [
+"26.1",
+"Bell"
+],
+"big_dripleaf": [
+"26.1",
+"Big Dripleaf"
+],
+"birch_boat": [
+"26.1",
+"Birch Boat"
+],
+"birch_button": [
+"26.1",
+"Birch Button"
+],
+"birch_chest_boat": [
+"26.1",
+"Birch Boat with Chest"
+],
+"birch_door": [
+"26.1",
+"Birch Door"
+],
+"birch_fence": [
+"26.1",
+"Birch Fence"
+],
+"birch_fence_gate": [
+"26.1",
+"Birch Fence Gate"
+],
+"birch_hanging_sign": [
+"26.1",
+"Birch Hanging Sign"
+],
+"birch_leaves": [
+"26.1",
+"Birch Leaves"
+],
+"birch_log": [
+"26.1",
+"Birch Log"
+],
+"birch_planks": [
+"26.1",
+"Birch Planks"
+],
+"birch_pressure_plate": [
+"26.1",
+"Birch Pressure Plate"
+],
+"birch_sapling": [
+"26.1",
+"Birch Sapling"
+],
+"birch_shelf": [
+"26.1",
+"Birch Shelf"
+],
+"birch_sign": [
+"26.1",
+"Birch Sign"
+],
+"birch_slab": [
+"26.1",
+"Birch Slab"
+],
+"birch_stairs": [
+"26.1",
+"Birch Stairs"
+],
+"birch_trapdoor": [
+"26.1",
+"Birch Trapdoor"
+],
+"birch_wood": [
+"26.1",
+"Birch Wood"
+],
+"black_banner": [
+"26.1",
+"Black Banner"
+],
+"black_bed": [
+"26.1",
+"Black Bed"
+],
+"black_bundle": [
+"26.1",
+"Black Bundle"
+],
+"black_candle": [
+"26.1",
+"Black Candle"
+],
+"black_carpet": [
+"26.1",
+"Black Carpet"
+],
+"black_concrete": [
+"26.1",
+"Black Concrete"
+],
+"black_concrete_powder": [
+"26.1",
+"Black Concrete Powder"
+],
+"black_concrete_slab": [
+"26.3",
+"Black Concrete Slab"
+],
+"black_concrete_stairs": [
+"26.3",
+"Black Concrete Stairs"
+],
+"black_cushion": [
+"26.3",
+"Black Cushion"
+],
+"black_dye": [
+"26.1",
+"Black Dye"
+],
+"black_glazed_terracotta": [
+"26.1",
+"Black Glazed Terracotta"
+],
+"black_harness": [
+"26.1",
+"Black Harness"
+],
+"black_shulker_box": [
+"26.1",
+"Black Shulker Box"
+],
+"black_stained_glass": [
+"26.1",
+"Black Stained Glass"
+],
+"black_stained_glass_pane": [
+"26.1",
+"Black Stained Glass Pane"
+],
+"black_terracotta": [
+"26.1",
+"Black Terracotta"
+],
+"black_wool": [
+"26.1",
+"Black Wool"
+],
+"black_wool_slab": [
+"26.3",
+"Black Wool Slab"
+],
+"black_wool_stairs": [
+"26.3",
+"Black Wool Stairs"
+],
+"blackstone": [
+"26.1",
+"Blackstone"
+],
+"blackstone_slab": [
+"26.1",
+"Blackstone Slab"
+],
+"blackstone_stairs": [
+"26.1",
+"Blackstone Stairs"
+],
+"blackstone_wall": [
+"26.1",
+"Blackstone Wall"
+],
+"blade_pottery_sherd": [
+"26.1",
+"Blade Pottery Sherd"
+],
+"blast_furnace": [
+"26.1",
+"Blast Furnace"
+],
+"blaze_powder": [
+"26.1",
+"Blaze Powder"
+],
+"blaze_rod": [
+"26.1",
+"Blaze Rod"
+],
+"blaze_spawn_egg": [
+"26.1",
+"Blaze Spawn Egg"
+],
+"blue_banner": [
+"26.1",
+"Blue Banner"
+],
+"blue_bed": [
+"26.1",
+"Blue Bed"
+],
+"blue_bundle": [
+"26.1",
+"Blue Bundle"
+],
+"blue_candle": [
+"26.1",
+"Blue Candle"
+],
+"blue_carpet": [
+"26.1",
+"Blue Carpet"
+],
+"blue_concrete": [
+"26.1",
+"Blue Concrete"
+],
+"blue_concrete_powder": [
+"26.1",
+"Blue Concrete Powder"
+],
+"blue_concrete_slab": [
+"26.3",
+"Blue Concrete Slab"
+],
+"blue_concrete_stairs": [
+"26.3",
+"Blue Concrete Stairs"
+],
+"blue_cushion": [
+"26.3",
+"Blue Cushion"
+],
+"blue_dye": [
+"26.1",
+"Blue Dye"
+],
+"blue_egg": [
+"26.1",
+"Blue Egg"
+],
+"blue_glazed_terracotta": [
+"26.1",
+"Blue Glazed Terracotta"
+],
+"blue_harness": [
+"26.1",
+"Blue Harness"
+],
+"blue_ice": [
+"26.1",
+"Blue Ice"
+],
+"blue_orchid": [
+"26.1",
+"Blue Orchid"
+],
+"blue_shulker_box": [
+"26.1",
+"Blue Shulker Box"
+],
+"blue_stained_glass": [
+"26.1",
+"Blue Stained Glass"
+],
+"blue_stained_glass_pane": [
+"26.1",
+"Blue Stained Glass Pane"
+],
+"blue_terracotta": [
+"26.1",
+"Blue Terracotta"
+],
+"blue_wool": [
+"26.1",
+"Blue Wool"
+],
+"blue_wool_slab": [
+"26.3",
+"Blue Wool Slab"
+],
+"blue_wool_stairs": [
+"26.3",
+"Blue Wool Stairs"
+],
+"bogged_spawn_egg": [
+"26.1",
+"Bogged Spawn Egg"
+],
+"bolt_armor_trim_smithing_template": [
+"26.1",
+"Bolt Armor Trim Smithing Template"
+],
+"bone": [
+"26.1",
+"Bone"
+],
+"bone_block": [
+"26.1",
+"Bone Block"
+],
+"bone_meal": [
+"26.1",
+"Bone Meal"
+],
+"book": [
+"26.1",
+"Book"
+],
+"bookshelf": [
+"26.1",
+"Bookshelf"
+],
+"bordure_indented_banner_pattern": [
+"26.1",
+"Bordure Indented Banner Pattern"
+],
+"bow": [
+"26.1",
+"Bow"
+],
+"bowl": [
+"26.1",
+"Bowl"
+],
+"brain_coral": [
+"26.1",
+"Brain Coral"
+],
+"brain_coral_block": [
+"26.1",
+"Brain Coral Block"
+],
+"brain_coral_fan": [
+"26.1",
+"Brain Coral Fan"
+],
+"bread": [
+"26.1",
+"Bread"
+],
+"breeze_rod": [
+"26.1",
+"Breeze Rod"
+],
+"breeze_spawn_egg": [
+"26.1",
+"Breeze Spawn Egg"
+],
+"brewer_pottery_sherd": [
+"26.1",
+"Brewer Pottery Sherd"
+],
+"brewing_stand": [
+"26.1",
+"Brewing Stand"
+],
+"brick": [
+"26.1",
+"Brick"
+],
+"brick_slab": [
+"26.1",
+"Brick Slab"
+],
+"brick_stairs": [
+"26.1",
+"Brick Stairs"
+],
+"brick_wall": [
+"26.1",
+"Brick Wall"
+],
+"bricks": [
+"26.1",
+"Bricks"
+],
+"brittle_ice": [
+"26.4",
+"Brittle Ice"
+],
+"brown_banner": [
+"26.1",
+"Brown Banner"
+],
+"brown_bed": [
+"26.1",
+"Brown Bed"
+],
+"brown_bundle": [
+"26.1",
+"Brown Bundle"
+],
+"brown_candle": [
+"26.1",
+"Brown Candle"
+],
+"brown_carpet": [
+"26.1",
+"Brown Carpet"
+],
+"brown_concrete": [
+"26.1",
+"Brown Concrete"
+],
+"brown_concrete_powder": [
+"26.1",
+"Brown Concrete Powder"
+],
+"brown_concrete_slab": [
+"26.3",
+"Brown Concrete Slab"
+],
+"brown_concrete_stairs": [
+"26.3",
+"Brown Concrete Stairs"
+],
+"brown_cushion": [
+"26.3",
+"Brown Cushion"
+],
+"brown_dye": [
+"26.1",
+"Brown Dye"
+],
+"brown_egg": [
+"26.1",
+"Brown Egg"
+],
+"brown_glazed_terracotta": [
+"26.1",
+"Brown Glazed Terracotta"
+],
+"brown_harness": [
+"26.1",
+"Brown Harness"
+],
+"brown_mushroom": [
+"26.1",
+"Brown Mushroom"
+],
+"brown_mushroom_block": [
+"26.1",
+"Brown Mushroom Block"
+],
+"brown_shulker_box": [
+"26.1",
+"Brown Shulker Box"
+],
+"brown_stained_glass": [
+"26.1",
+"Brown Stained Glass"
+],
+"brown_stained_glass_pane": [
+"26.1",
+"Brown Stained Glass Pane"
+],
+"brown_terracotta": [
+"26.1",
+"Brown Terracotta"
+],
+"brown_wool": [
+"26.1",
+"Brown Wool"
+],
+"brown_wool_slab": [
+"26.3",
+"Brown Wool Slab"
+],
+"brown_wool_stairs": [
+"26.3",
+"Brown Wool Stairs"
+],
+"brush": [
+"26.1",
+"Brush"
+],
+"bubble_coral": [
+"26.1",
+"Bubble Coral"
+],
+"bubble_coral_block": [
+"26.1",
+"Bubble Coral Block"
+],
+"bubble_coral_fan": [
+"26.1",
+"Bubble Coral Fan"
+],
+"bucket": [
+"26.1",
+"Bucket"
+],
+"budding_amethyst": [
+"26.1",
+"Budding Amethyst"
+],
+"bundle": [
+"26.1",
+"Bundle"
+],
+"buried_ancient_city_map": [
+"26.3",
+"Buried Ancient City Map"
+],
+"buried_mineshaft_map": [
+"26.3",
+"Buried Mineshaft Map"
+],
+"buried_treasure_map": [
+"26.3",
+"Buried Treasure Map"
+],
+"buried_trial_chambers_map": [
+"26.3",
+"Buried Trial Chambers Map"
+],
+"burn_pottery_sherd": [
+"26.1",
+"Burn Pottery Sherd"
+],
+"bush": [
+"26.1",
+"Bush"
+],
+"cactus": [
+"26.1",
+"Cactus"
+],
+"cactus_flower": [
+"26.1",
+"Cactus Flower"
+],
+"cake": [
+"26.1",
+"Cake"
+],
+"calcite": [
+"26.1",
+"Calcite"
+],
+"calcite_pillar": [
+"26.4",
+"Calcite Pillar"
+],
+"calcite_slab": [
+"26.4",
+"Calcite Slab"
+],
+"calcite_stairs": [
+"26.4",
+"Calcite Stairs"
+],
+"calcite_wall": [
+"26.4",
+"Calcite Wall"
+],
+"calibrated_sculk_sensor": [
+"26.1",
+"Calibrated Sculk Sensor"
+],
+"camel_husk_spawn_egg": [
+"26.1",
+"Camel Husk Spawn Egg"
+],
+"camel_spawn_egg": [
+"26.1",
+"Camel Spawn Egg"
+],
+"campfire": [
+"26.1",
+"Campfire"
+],
+"candle": [
+"26.1",
+"Candle"
+],
+"carrot": [
+"26.1",
+"Carrot"
+],
+"carrot_on_a_stick": [
+"26.1",
+"Carrot on a Stick"
+],
+"cartography_table": [
+"26.1",
+"Cartography Table"
+],
+"carved_pumpkin": [
+"26.1",
+"Carved Pumpkin"
+],
+"cat_spawn_egg": [
+"26.1",
+"Cat Spawn Egg"
+],
+"cauldron": [
+"26.1",
+"Cauldron"
+],
+"cave_spider_spawn_egg": [
+"26.1",
+"Cave Spider Spawn Egg"
+],
+"chain_command_block": [
+"26.1",
+"Chain Command Block"
+],
+"chainmail_boots": [
+"26.1",
+"Chainmail Boots"
+],
+"chainmail_chestplate": [
+"26.1",
+"Chainmail Chestplate"
+],
+"chainmail_helmet": [
+"26.1",
+"Chainmail Helmet"
+],
+"chainmail_leggings": [
+"26.1",
+"Chainmail Leggings"
+],
+"charcoal": [
+"26.1",
+"Charcoal"
+],
+"cherry_boat": [
+"26.1",
+"Cherry Boat"
+],
+"cherry_button": [
+"26.1",
+"Cherry Button"
+],
+"cherry_chest_boat": [
+"26.1",
+"Cherry Boat with Chest"
+],
+"cherry_door": [
+"26.1",
+"Cherry Door"
+],
+"cherry_fence": [
+"26.1",
+"Cherry Fence"
+],
+"cherry_fence_gate": [
+"26.1",
+"Cherry Fence Gate"
+],
+"cherry_hanging_sign": [
+"26.1",
+"Cherry Hanging Sign"
+],
+"cherry_leaves": [
+"26.1",
+"Cherry Leaves"
+],
+"cherry_log": [
+"26.1",
+"Cherry Log"
+],
+"cherry_planks": [
+"26.1",
+"Cherry Planks"
+],
+"cherry_pressure_plate": [
+"26.1",
+"Cherry Pressure Plate"
+],
+"cherry_sapling": [
+"26.1",
+"Cherry Sapling"
+],
+"cherry_shelf": [
+"26.1",
+"Cherry Shelf"
+],
+"cherry_sign": [
+"26.1",
+"Cherry Sign"
+],
+"cherry_slab": [
+"26.1",
+"Cherry Slab"
+],
+"cherry_stairs": [
+"26.1",
+"Cherry Stairs"
+],
+"cherry_trapdoor": [
+"26.1",
+"Cherry Trapdoor"
+],
+"cherry_wood": [
+"26.1",
+"Cherry Wood"
+],
+"chest": [
+"26.1",
+"Chest"
+],
+"chest_minecart": [
+"26.1",
+"Minecart with Chest"
+],
+"chicken": [
+"26.1",
+"Raw Chicken"
+],
+"chicken_spawn_egg": [
+"26.1",
+"Chicken Spawn Egg"
+],
+"chipped_anvil": [
+"26.1",
+"Chipped Anvil"
+],
+"chiseled_bookshelf": [
+"26.1",
+"Chiseled Bookshelf"
+],
+"chiseled_cinnabar": [
+"26.2",
+"Chiseled Cinnabar"
+],
+"chiseled_copper": [
+"26.1",
+"Chiseled Copper"
+],
+"chiseled_deepslate": [
+"26.1",
+"Chiseled Deepslate"
+],
+"chiseled_nether_bricks": [
+"26.1",
+"Chiseled Nether Bricks"
+],
+"chiseled_packed_ice": [
+"26.4",
+"Chiseled Packed Ice"
+],
+"chiseled_polished_blackstone": [
+"26.1",
+"Chiseled Polished Blackstone"
+],
+"chiseled_quartz_block": [
+"26.1",
+"Chiseled Quartz Block"
+],
+"chiseled_red_sandstone": [
+"26.1",
+"Chiseled Red Sandstone"
+],
+"chiseled_resin_bricks": [
+"26.1",
+"Chiseled Resin Bricks"
+],
+"chiseled_sandstone": [
+"26.1",
+"Chiseled Sandstone"
+],
+"chiseled_soulshale": [
+"26.4",
+"Chiseled Soulshale"
+],
+"chiseled_stone_bricks": [
+"26.1",
+"Chiseled Stone Bricks"
+],
+"chiseled_sulfur": [
+"26.2",
+"Chiseled Sulfur"
+],
+"chiseled_tuff": [
+"26.1",
+"Chiseled Tuff"
+],
+"chiseled_tuff_bricks": [
+"26.1",
+"Chiseled Tuff Bricks"
+],
+"chorus_flower": [
+"26.1",
+"Chorus Flower"
+],
+"chorus_fruit": [
+"26.1",
+"Chorus Fruit"
+],
+"chorus_plant": [
+"26.1",
+"Chorus Plant"
+],
+"cinnabar": [
+"26.2",
+"Cinnabar"
+],
+"cinnabar_brick_slab": [
+"26.2",
+"Cinnabar Brick Slab"
+],
+"cinnabar_brick_stairs": [
+"26.2",
+"Cinnabar Brick Stairs"
+],
+"cinnabar_brick_wall": [
+"26.2",
+"Cinnabar Brick Wall"
+],
+"cinnabar_bricks": [
+"26.2",
+"Cinnabar Bricks"
+],
+"cinnabar_slab": [
+"26.2",
+"Cinnabar Slab"
+],
+"cinnabar_stairs": [
+"26.2",
+"Cinnabar Stairs"
+],
+"cinnabar_wall": [
+"26.2",
+"Cinnabar Wall"
+],
+"clay": [
+"26.1",
+"Clay"
+],
+"clay_ball": [
+"26.1",
+"Clay Ball"
+],
+"clock": [
+"26.1",
+"Clock"
+],
+"closed_eyeblossom": [
+"26.1",
+"Closed Eyeblossom"
+],
+"coal": [
+"26.1",
+"Coal"
+],
+"coal_block": [
+"26.1",
+"Block of Coal"
+],
+"coal_ore": [
+"26.1",
+"Coal Ore"
+],
+"coarse_dirt": [
+"26.1",
+"Coarse Dirt"
+],
+"coast_armor_trim_smithing_template": [
+"26.1",
+"Coast Armor Trim Smithing Template"
+],
+"cobbled_deepslate": [
+"26.1",
+"Cobbled Deepslate"
+],
+"cobbled_deepslate_slab": [
+"26.1",
+"Cobbled Deepslate Slab"
+],
+"cobbled_deepslate_stairs": [
+"26.1",
+"Cobbled Deepslate Stairs"
+],
+"cobbled_deepslate_wall": [
+"26.1",
+"Cobbled Deepslate Wall"
+],
+"cobblestone": [
+"26.1",
+"Cobblestone"
+],
+"cobblestone_slab": [
+"26.1",
+"Cobblestone Slab"
+],
+"cobblestone_stairs": [
+"26.1",
+"Cobblestone Stairs"
+],
+"cobblestone_wall": [
+"26.1",
+"Cobblestone Wall"
+],
+"cobweb": [
+"26.1",
+"Cobweb"
+],
+"cocoa_beans": [
+"26.1",
+"Cocoa Beans"
+],
+"cod": [
+"26.1",
+"Raw Cod"
+],
+"cod_bucket": [
+"26.1",
+"Bucket of Cod"
+],
+"cod_spawn_egg": [
+"26.1",
+"Cod Spawn Egg"
+],
+"command_block": [
+"26.1",
+"Command Block"
+],
+"command_block_minecart": [
+"26.1",
+"Minecart with Command Block"
+],
+"comparator": [
+"26.1",
+"Redstone Comparator"
+],
+"compass": [
+"26.1",
+"Compass"
+],
+"composter": [
+"26.1",
+"Composter"
+],
+"conduit": [
+"26.1",
+"Conduit"
+],
+"cooked_beef": [
+"26.1",
+"Steak"
+],
+"cooked_chicken": [
+"26.1",
+"Cooked Chicken"
+],
+"cooked_cod": [
+"26.1",
+"Cooked Cod"
+],
+"cooked_mutton": [
+"26.1",
+"Cooked Mutton"
+],
+"cooked_porkchop": [
+"26.1",
+"Cooked Porkchop"
+],
+"cooked_rabbit": [
+"26.1",
+"Cooked Rabbit"
+],
+"cooked_salmon": [
+"26.1",
+"Cooked Salmon"
+],
+"cookie": [
+"26.1",
+"Cookie"
+],
+"copper_axe": [
+"26.1",
+"Copper Axe"
+],
+"copper_bars": [
+"26.1",
+"Copper Bars"
+],
+"copper_block": [
+"26.1",
+"Block of Copper"
+],
+"copper_boots": [
+"26.1",
+"Copper Boots"
+],
+"copper_bulb": [
+"26.1",
+"Copper Bulb"
+],
+"copper_chain": [
+"26.1",
+"Copper Chain"
+],
+"copper_chest": [
+"26.1",
+"Copper Chest"
+],
+"copper_chestplate": [
+"26.1",
+"Copper Chestplate"
+],
+"copper_door": [
+"26.1",
+"Copper Door"
+],
+"copper_golem_spawn_egg": [
+"26.1",
+"Copper Golem Spawn Egg"
+],
+"copper_golem_statue": [
+"26.1",
+"Copper Golem Statue"
+],
+"copper_grate": [
+"26.1",
+"Copper Grate"
+],
+"copper_helmet": [
+"26.1",
+"Copper Helmet"
+],
+"copper_hoe": [
+"26.1",
+"Copper Hoe"
+],
+"copper_horse_armor": [
+"26.1",
+"Copper Horse Armor"
+],
+"copper_ingot": [
+"26.1",
+"Copper Ingot"
+],
+"copper_lantern": [
+"26.1",
+"Copper Lantern"
+],
+"copper_leggings": [
+"26.1",
+"Copper Leggings"
+],
+"copper_nautilus_armor": [
+"26.1",
+"Copper Nautilus Armor"
+],
+"copper_nugget": [
+"26.1",
+"Copper Nugget"
+],
+"copper_ore": [
+"26.1",
+"Copper Ore"
+],
+"copper_pickaxe": [
+"26.1",
+"Copper Pickaxe"
+],
+"copper_shovel": [
+"26.1",
+"Copper Shovel"
+],
+"copper_spear": [
+"26.1",
+"Copper Spear"
+],
+"copper_sword": [
+"26.1",
+"Copper Sword"
+],
+"copper_torch": [
+"26.1",
+"Copper Torch"
+],
+"copper_trapdoor": [
+"26.1",
+"Copper Trapdoor"
+],
+"cornflower": [
+"26.1",
+"Cornflower"
+],
+"cow_spawn_egg": [
+"26.1",
+"Cow Spawn Egg"
+],
+"cracked_deepslate_bricks": [
+"26.1",
+"Cracked Deepslate Bricks"
+],
+"cracked_deepslate_tiles": [
+"26.1",
+"Cracked Deepslate Tiles"
+],
+"cracked_nether_bricks": [
+"26.1",
+"Cracked Nether Bricks"
+],
+"cracked_polished_blackstone_bricks": [
+"26.1",
+"Cracked Polished Blackstone Bricks"
+],
+"cracked_stone_bricks": [
+"26.1",
+"Cracked Stone Bricks"
+],
+"crafter": [
+"26.1",
+"Crafter"
+],
+"crafting_table": [
+"26.1",
+"Crafting Table"
+],
+"creaking_heart": [
+"26.1",
+"Creaking Heart"
+],
+"creaking_spawn_egg": [
+"26.1",
+"Creaking Spawn Egg"
+],
+"creeper_banner_pattern": [
+"26.1",
+"Creeper Banner Pattern"
+],
+"creeper_head": [
+"26.1",
+"Creeper Head"
+],
+"creeper_spawn_egg": [
+"26.1",
+"Creeper Spawn Egg"
+],
+"crimson_button": [
+"26.1",
+"Crimson Button"
+],
+"crimson_door": [
+"26.1",
+"Crimson Door"
+],
+"crimson_fence": [
+"26.1",
+"Crimson Fence"
+],
+"crimson_fence_gate": [
+"26.1",
+"Crimson Fence Gate"
+],
+"crimson_fungus": [
+"26.1",
+"Crimson Fungus"
+],
+"crimson_hanging_sign": [
+"26.1",
+"Crimson Hanging Sign"
+],
+"crimson_hyphae": [
+"26.1",
+"Crimson Hyphae"
+],
+"crimson_nylium": [
+"26.1",
+"Crimson Nylium"
+],
+"crimson_planks": [
+"26.1",
+"Crimson Planks"
+],
+"crimson_pressure_plate": [
+"26.1",
+"Crimson Pressure Plate"
+],
+"crimson_roots": [
+"26.1",
+"Crimson Roots"
+],
+"crimson_shelf": [
+"26.1",
+"Crimson Shelf"
+],
+"crimson_sign": [
+"26.1",
+"Crimson Sign"
+],
+"crimson_slab": [
+"26.1",
+"Crimson Slab"
+],
+"crimson_stairs": [
+"26.1",
+"Crimson Stairs"
+],
+"crimson_stem": [
+"26.1",
+"Crimson Stem"
+],
+"crimson_trapdoor": [
+"26.1",
+"Crimson Trapdoor"
+],
+"crossbow": [
+"26.1",
+"Crossbow"
+],
+"crying_obsidian": [
+"26.1",
+"Crying Obsidian"
+],
+"cut_copper": [
+"26.1",
+"Cut Copper"
+],
+"cut_copper_slab": [
+"26.1",
+"Cut Copper Slab"
+],
+"cut_copper_stairs": [
+"26.1",
+"Cut Copper Stairs"
+],
+"cut_red_sandstone": [
+"26.1",
+"Cut Red Sandstone"
+],
+"cut_red_sandstone_slab": [
+"26.1",
+"Cut Red Sandstone Slab"
+],
+"cut_sandstone": [
+"26.1",
+"Cut Sandstone"
+],
+"cut_sandstone_slab": [
+"26.1",
+"Cut Sandstone Slab"
+],
+"cyan_banner": [
+"26.1",
+"Cyan Banner"
+],
+"cyan_bed": [
+"26.1",
+"Cyan Bed"
+],
+"cyan_bundle": [
+"26.1",
+"Cyan Bundle"
+],
+"cyan_candle": [
+"26.1",
+"Cyan Candle"
+],
+"cyan_carpet": [
+"26.1",
+"Cyan Carpet"
+],
+"cyan_concrete": [
+"26.1",
+"Cyan Concrete"
+],
+"cyan_concrete_powder": [
+"26.1",
+"Cyan Concrete Powder"
+],
+"cyan_concrete_slab": [
+"26.3",
+"Cyan Concrete Slab"
+],
+"cyan_concrete_stairs": [
+"26.3",
+"Cyan Concrete Stairs"
+],
+"cyan_cushion": [
+"26.3",
+"Cyan Cushion"
+],
+"cyan_dye": [
+"26.1",
+"Cyan Dye"
+],
+"cyan_glazed_terracotta": [
+"26.1",
+"Cyan Glazed Terracotta"
+],
+"cyan_harness": [
+"26.1",
+"Cyan Harness"
+],
+"cyan_shulker_box": [
+"26.1",
+"Cyan Shulker Box"
+],
+"cyan_stained_glass": [
+"26.1",
+"Cyan Stained Glass"
+],
+"cyan_stained_glass_pane": [
+"26.1",
+"Cyan Stained Glass Pane"
+],
+"cyan_terracotta": [
+"26.1",
+"Cyan Terracotta"
+],
+"cyan_wool": [
+"26.1",
+"Cyan Wool"
+],
+"cyan_wool_slab": [
+"26.3",
+"Cyan Wool Slab"
+],
+"cyan_wool_stairs": [
+"26.3",
+"Cyan Wool Stairs"
+],
+"damaged_anvil": [
+"26.1",
+"Damaged Anvil"
+],
+"dandelion": [
+"26.1",
+"Dandelion"
+],
+"danger_pottery_sherd": [
+"26.1",
+"Danger Pottery Sherd"
+],
+"dark_oak_boat": [
+"26.1",
+"Dark Oak Boat"
+],
+"dark_oak_button": [
+"26.1",
+"Dark Oak Button"
+],
+"dark_oak_chest_boat": [
+"26.1",
+"Dark Oak Boat with Chest"
+],
+"dark_oak_door": [
+"26.1",
+"Dark Oak Door"
+],
+"dark_oak_fence": [
+"26.1",
+"Dark Oak Fence"
+],
+"dark_oak_fence_gate": [
+"26.1",
+"Dark Oak Fence Gate"
+],
+"dark_oak_hanging_sign": [
+"26.1",
+"Dark Oak Hanging Sign"
+],
+"dark_oak_leaves": [
+"26.1",
+"Dark Oak Leaves"
+],
+"dark_oak_log": [
+"26.1",
+"Dark Oak Log"
+],
+"dark_oak_planks": [
+"26.1",
+"Dark Oak Planks"
+],
+"dark_oak_pressure_plate": [
+"26.1",
+"Dark Oak Pressure Plate"
+],
+"dark_oak_sapling": [
+"26.1",
+"Dark Oak Sapling"
+],
+"dark_oak_shelf": [
+"26.1",
+"Dark Oak Shelf"
+],
+"dark_oak_sign": [
+"26.1",
+"Dark Oak Sign"
+],
+"dark_oak_slab": [
+"26.1",
+"Dark Oak Slab"
+],
+"dark_oak_stairs": [
+"26.1",
+"Dark Oak Stairs"
+],
+"dark_oak_trapdoor": [
+"26.1",
+"Dark Oak Trapdoor"
+],
+"dark_oak_wood": [
+"26.1",
+"Dark Oak Wood"
+],
+"dark_prismarine": [
+"26.1",
+"Dark Prismarine"
+],
+"dark_prismarine_slab": [
+"26.1",
+"Dark Prismarine Slab"
+],
+"dark_prismarine_stairs": [
+"26.1",
+"Dark Prismarine Stairs"
+],
+"daylight_detector": [
+"26.1",
+"Daylight Detector"
+],
+"dead_brain_coral": [
+"26.1",
+"Dead Brain Coral"
+],
+"dead_brain_coral_block": [
+"26.1",
+"Dead Brain Coral Block"
+],
+"dead_brain_coral_fan": [
+"26.1",
+"Dead Brain Coral Fan"
+],
+"dead_bubble_coral": [
+"26.1",
+"Dead Bubble Coral"
+],
+"dead_bubble_coral_block": [
+"26.1",
+"Dead Bubble Coral Block"
+],
+"dead_bubble_coral_fan": [
+"26.1",
+"Dead Bubble Coral Fan"
+],
+"dead_bush": [
+"26.1",
+"Dead Bush"
+],
+"dead_fire_coral": [
+"26.1",
+"Dead Fire Coral"
+],
+"dead_fire_coral_block": [
+"26.1",
+"Dead Fire Coral Block"
+],
+"dead_fire_coral_fan": [
+"26.1",
+"Dead Fire Coral Fan"
+],
+"dead_horn_coral": [
+"26.1",
+"Dead Horn Coral"
+],
+"dead_horn_coral_block": [
+"26.1",
+"Dead Horn Coral Block"
+],
+"dead_horn_coral_fan": [
+"26.1",
+"Dead Horn Coral Fan"
+],
+"dead_tube_coral": [
+"26.1",
+"Dead Tube Coral"
+],
+"dead_tube_coral_block": [
+"26.1",
+"Dead Tube Coral Block"
+],
+"dead_tube_coral_fan": [
+"26.1",
+"Dead Tube Coral Fan"
+],
+"debug_stick": [
+"26.1",
+"Debug Stick"
+],
+"decorated_pot": [
+"26.1",
+"Decorated Pot"
+],
+"deepslate": [
+"26.1",
+"Deepslate"
+],
+"deepslate_brick_slab": [
+"26.1",
+"Deepslate Brick Slab"
+],
+"deepslate_brick_stairs": [
+"26.1",
+"Deepslate Brick Stairs"
+],
+"deepslate_brick_wall": [
+"26.1",
+"Deepslate Brick Wall"
+],
+"deepslate_bricks": [
+"26.1",
+"Deepslate Bricks"
+],
+"deepslate_coal_ore": [
+"26.1",
+"Deepslate Coal Ore"
+],
+"deepslate_copper_ore": [
+"26.1",
+"Deepslate Copper Ore"
+],
+"deepslate_diamond_ore": [
+"26.1",
+"Deepslate Diamond Ore"
+],
+"deepslate_emerald_ore": [
+"26.1",
+"Deepslate Emerald Ore"
+],
+"deepslate_gold_ore": [
+"26.1",
+"Deepslate Gold Ore"
+],
+"deepslate_iron_ore": [
+"26.1",
+"Deepslate Iron Ore"
+],
+"deepslate_lapis_ore": [
+"26.1",
+"Deepslate Lapis Lazuli Ore"
+],
+"deepslate_redstone_ore": [
+"26.1",
+"Deepslate Redstone Ore"
+],
+"deepslate_tile_slab": [
+"26.1",
+"Deepslate Tile Slab"
+],
+"deepslate_tile_stairs": [
+"26.1",
+"Deepslate Tile Stairs"
+],
+"deepslate_tile_wall": [
+"26.1",
+"Deepslate Tile Wall"
+],
+"deepslate_tiles": [
+"26.1",
+"Deepslate Tiles"
+],
+"desert_pyramid_map": [
+"26.3",
+"Desert Pyramid Map"
+],
+"desert_village_map": [
+"26.3",
+"Desert Village Map"
+],
+"detector_rail": [
+"26.1",
+"Detector Rail"
+],
+"diamond": [
+"26.1",
+"Diamond"
+],
+"diamond_axe": [
+"26.1",
+"Diamond Axe"
+],
+"diamond_block": [
+"26.1",
+"Block of Diamond"
+],
+"diamond_boots": [
+"26.1",
+"Diamond Boots"
+],
+"diamond_chestplate": [
+"26.1",
+"Diamond Chestplate"
+],
+"diamond_helmet": [
+"26.1",
+"Diamond Helmet"
+],
+"diamond_hoe": [
+"26.1",
+"Diamond Hoe"
+],
+"diamond_horse_armor": [
+"26.1",
+"Diamond Horse Armor"
+],
+"diamond_leggings": [
+"26.1",
+"Diamond Leggings"
+],
+"diamond_nautilus_armor": [
+"26.1",
+"Diamond Nautilus Armor"
+],
+"diamond_ore": [
+"26.1",
+"Diamond Ore"
+],
+"diamond_pickaxe": [
+"26.1",
+"Diamond Pickaxe"
+],
+"diamond_shovel": [
+"26.1",
+"Diamond Shovel"
+],
+"diamond_spear": [
+"26.1",
+"Diamond Spear"
+],
+"diamond_sword": [
+"26.1",
+"Diamond Sword"
+],
+"diorite": [
+"26.1",
+"Diorite"
+],
+"diorite_slab": [
+"26.1",
+"Diorite Slab"
+],
+"diorite_stairs": [
+"26.1",
+"Diorite Stairs"
+],
+"diorite_wall": [
+"26.1",
+"Diorite Wall"
+],
+"dirt": [
+"26.1",
+"Dirt"
+],
+"dirt_path": [
+"26.1",
+"Dirt Path"
+],
+"disc_fragment_5": [
+"26.1",
+"Disc Fragment"
+],
+"dispenser": [
+"26.1",
+"Dispenser"
+],
+"dolphin_spawn_egg": [
+"26.1",
+"Dolphin Spawn Egg"
+],
+"donkey_spawn_egg": [
+"26.1",
+"Donkey Spawn Egg"
+],
+"dragon_breath": [
+"26.1",
+"Dragon's Breath"
+],
+"dragon_egg": [
+"26.1",
+"Dragon Egg"
+],
+"dragon_head": [
+"26.1",
+"Dragon Head"
+],
+"dried_ghast": [
+"26.1",
+"Dried Ghast"
+],
+"dried_kelp": [
+"26.1",
+"Dried Kelp"
+],
+"dried_kelp_block": [
+"26.1",
+"Dried Kelp Block"
+],
+"dripstone_block": [
+"26.1",
+"Dripstone Block"
+],
+"dropper": [
+"26.1",
+"Dropper"
+],
+"drowned_spawn_egg": [
+"26.1",
+"Drowned Spawn Egg"
+],
+"dune_armor_trim_smithing_template": [
+"26.1",
+"Dune Armor Trim Smithing Template"
+],
+"echo_shard": [
+"26.1",
+"Echo Shard"
+],
+"egg": [
+"26.1",
+"Egg"
+],
+"elder_guardian_spawn_egg": [
+"26.1",
+"Elder Guardian Spawn Egg"
+],
+"elytra": [
+"26.1",
+"Elytra"
+],
+"emerald": [
+"26.1",
+"Emerald"
+],
+"emerald_block": [
+"26.1",
+"Block of Emerald"
+],
+"emerald_ore": [
+"26.1",
+"Emerald Ore"
+],
+"enchanted_book": [
+"26.1",
+"Enchanted Book"
+],
+"enchanted_golden_apple": [
+"26.1",
+"Enchanted Golden Apple"
+],
+"enchanting_table": [
+"26.1",
+"Enchanting Table"
+],
+"end_crystal": [
+"26.1",
+"End Crystal"
+],
+"end_portal_frame": [
+"26.1",
+"End Portal Frame"
+],
+"end_rod": [
+"26.1",
+"End Rod"
+],
+"end_stone": [
+"26.1",
+"End Stone"
+],
+"end_stone_brick_slab": [
+"26.1",
+"End Stone Brick Slab"
+],
+"end_stone_brick_stairs": [
+"26.1",
+"End Stone Brick Stairs"
+],
+"end_stone_brick_wall": [
+"26.1",
+"End Stone Brick Wall"
+],
+"end_stone_bricks": [
+"26.1",
+"End Stone Bricks"
+],
+"ender_chest": [
+"26.1",
+"Ender Chest"
+],
+"ender_dragon_spawn_egg": [
+"26.1",
+"Ender Dragon Spawn Egg"
+],
+"ender_eye": [
+"26.1",
+"Eye of Ender"
+],
+"ender_pearl": [
+"26.1",
+"Ender Pearl"
+],
+"enderman_spawn_egg": [
+"26.1",
+"Enderman Spawn Egg"
+],
+"endermite_spawn_egg": [
+"26.1",
+"Endermite Spawn Egg"
+],
+"evoker_spawn_egg": [
+"26.1",
+"Evoker Spawn Egg"
+],
+"experience_bottle": [
+"26.1",
+"Bottle o' Enchanting"
+],
+"explorer_pottery_sherd": [
+"26.1",
+"Explorer Pottery Sherd"
+],
+"exposed_chiseled_copper": [
+"26.1",
+"Exposed Chiseled Copper"
+],
+"exposed_copper": [
+"26.1",
+"Exposed Copper"
+],
+"exposed_copper_bars": [
+"26.1",
+"Exposed Copper Bars"
+],
+"exposed_copper_bulb": [
+"26.1",
+"Exposed Copper Bulb"
+],
+"exposed_copper_chain": [
+"26.1",
+"Exposed Copper Chain"
+],
+"exposed_copper_chest": [
+"26.1",
+"Exposed Copper Chest"
+],
+"exposed_copper_door": [
+"26.1",
+"Exposed Copper Door"
+],
+"exposed_copper_golem_statue": [
+"26.1",
+"Exposed Copper Golem Statue"
+],
+"exposed_copper_grate": [
+"26.1",
+"Exposed Copper Grate"
+],
+"exposed_copper_lantern": [
+"26.1",
+"Exposed Copper Lantern"
+],
+"exposed_copper_trapdoor": [
+"26.1",
+"Exposed Copper Trapdoor"
+],
+"exposed_cut_copper": [
+"26.1",
+"Exposed Cut Copper"
+],
+"exposed_cut_copper_slab": [
+"26.1",
+"Exposed Cut Copper Slab"
+],
+"exposed_cut_copper_stairs": [
+"26.1",
+"Exposed Cut Copper Stairs"
+],
+"exposed_lightning_rod": [
+"26.1",
+"Exposed Lightning Rod"
+],
+"eye_armor_trim_smithing_template": [
+"26.1",
+"Eye Armor Trim Smithing Template"
+],
+"farmland": [
+"26.1",
+"Farmland"
+],
+"feather": [
+"26.1",
+"Feather"
+],
+"fermented_spider_eye": [
+"26.1",
+"Fermented Spider Eye"
+],
+"fern": [
+"26.1",
+"Fern"
+],
+"field_masoned_banner_pattern": [
+"26.1",
+"Field Masoned Banner Pattern"
+],
+"filled_map": [
+"26.1",
+"Map"
+],
+"fire_charge": [
+"26.1",
+"Fire Charge"
+],
+"fire_coral": [
+"26.1",
+"Fire Coral"
+],
+"fire_coral_block": [
+"26.1",
+"Fire Coral Block"
+],
+"fire_coral_fan": [
+"26.1",
+"Fire Coral Fan"
+],
+"firefly_bush": [
+"26.1",
+"Firefly Bush"
+],
+"firework_rocket": [
+"26.1",
+"Firework Rocket"
+],
+"firework_star": [
+"26.1",
+"Firework Star"
+],
+"fishing_rod": [
+"26.1",
+"Fishing Rod"
+],
+"fletching_table": [
+"26.1",
+"Fletching Table"
+],
+"flint": [
+"26.1",
+"Flint"
+],
+"flint_and_steel": [
+"26.1",
+"Flint and Steel"
+],
+"flow_armor_trim_smithing_template": [
+"26.1",
+"Flow Armor Trim Smithing Template"
+],
+"flow_banner_pattern": [
+"26.1",
+"Flow Banner Pattern"
+],
+"flow_pottery_sherd": [
+"26.1",
+"Flow Pottery Sherd"
+],
+"flower_banner_pattern": [
+"26.1",
+"Flower Banner Pattern"
+],
+"flower_pot": [
+"26.1",
+"Flower Pot"
+],
+"flowering_azalea": [
+"26.1",
+"Flowering Azalea"
+],
+"flowering_azalea_leaves": [
+"26.1",
+"Flowering Azalea Leaves"
+],
+"fox_spawn_egg": [
+"26.1",
+"Fox Spawn Egg"
+],
+"friend_pottery_sherd": [
+"26.1",
+"Friend Pottery Sherd"
+],
+"frog_spawn_egg": [
+"26.1",
+"Frog Spawn Egg"
+],
+"frogspawn": [
+"26.1",
+"Frogspawn"
+],
+"frostbite_spawn_egg": [
+"26.4",
+"Frostbite Spawn Egg"
+],
+"furnace": [
+"26.1",
+"Furnace"
+],
+"furnace_minecart": [
+"26.1",
+"Minecart with Furnace"
+],
+"ghast_spawn_egg": [
+"26.1",
+"Ghast Spawn Egg"
+],
+"ghast_tear": [
+"26.1",
+"Ghast Tear"
+],
+"gilded_blackstone": [
+"26.1",
+"Gilded Blackstone"
+],
+"glass": [
+"26.1",
+"Glass"
+],
+"glass_bottle": [
+"26.1",
+"Glass Bottle"
+],
+"glass_pane": [
+"26.1",
+"Glass Pane"
+],
+"glistering_melon_slice": [
+"26.1",
+"Glistering Melon Slice"
+],
+"globe_banner_pattern": [
+"26.1",
+"Globe Banner Pattern"
+],
+"glow_berries": [
+"26.1",
+"Glow Berries"
+],
+"glow_ink_sac": [
+"26.1",
+"Glow Ink Sac"
+],
+"glow_item_frame": [
+"26.1",
+"Glow Item Frame"
+],
+"glow_lichen": [
+"26.1",
+"Glow Lichen"
+],
+"glow_squid_spawn_egg": [
+"26.1",
+"Glow Squid Spawn Egg"
+],
+"glowstone": [
+"26.1",
+"Glowstone"
+],
+"glowstone_dust": [
+"26.1",
+"Glowstone Dust"
+],
+"goat_horn": [
+"26.1",
+"Goat Horn"
+],
+"goat_spawn_egg": [
+"26.1",
+"Goat Spawn Egg"
+],
+"gold_block": [
+"26.1",
+"Block of Gold"
+],
+"gold_ingot": [
+"26.1",
+"Gold Ingot"
+],
+"gold_nugget": [
+"26.1",
+"Gold Nugget"
+],
+"gold_ore": [
+"26.1",
+"Gold Ore"
+],
+"golden_apple": [
+"26.1",
+"Golden Apple"
+],
+"golden_axe": [
+"26.1",
+"Golden Axe"
+],
+"golden_boots": [
+"26.1",
+"Golden Boots"
+],
+"golden_carrot": [
+"26.1",
+"Golden Carrot"
+],
+"golden_chestplate": [
+"26.1",
+"Golden Chestplate"
+],
+"golden_dandelion": [
+"26.1",
+"Golden Dandelion"
+],
+"golden_helmet": [
+"26.1",
+"Golden Helmet"
+],
+"golden_hoe": [
+"26.1",
+"Golden Hoe"
+],
+"golden_horse_armor": [
+"26.1",
+"Golden Horse Armor"
+],
+"golden_leggings": [
+"26.1",
+"Golden Leggings"
+],
+"golden_nautilus_armor": [
+"26.1",
+"Golden Nautilus Armor"
+],
+"golden_pickaxe": [
+"26.1",
+"Golden Pickaxe"
+],
+"golden_shovel": [
+"26.1",
+"Golden Shovel"
+],
+"golden_spear": [
+"26.1",
+"Golden Spear"
+],
+"golden_sword": [
+"26.1",
+"Golden Sword"
+],
+"granite": [
+"26.1",
+"Granite"
+],
+"granite_slab": [
+"26.1",
+"Granite Slab"
+],
+"granite_stairs": [
+"26.1",
+"Granite Stairs"
+],
+"granite_wall": [
+"26.1",
+"Granite Wall"
+],
+"grass_block": [
+"26.1",
+"Grass Block"
+],
+"gravel": [
+"26.1",
+"Gravel"
+],
+"gray_banner": [
+"26.1",
+"Gray Banner"
+],
+"gray_bed": [
+"26.1",
+"Gray Bed"
+],
+"gray_bundle": [
+"26.1",
+"Gray Bundle"
+],
+"gray_candle": [
+"26.1",
+"Gray Candle"
+],
+"gray_carpet": [
+"26.1",
+"Gray Carpet"
+],
+"gray_concrete": [
+"26.1",
+"Gray Concrete"
+],
+"gray_concrete_powder": [
+"26.1",
+"Gray Concrete Powder"
+],
+"gray_concrete_slab": [
+"26.3",
+"Gray Concrete Slab"
+],
+"gray_concrete_stairs": [
+"26.3",
+"Gray Concrete Stairs"
+],
+"gray_cushion": [
+"26.3",
+"Gray Cushion"
+],
+"gray_dye": [
+"26.1",
+"Gray Dye"
+],
+"gray_glazed_terracotta": [
+"26.1",
+"Gray Glazed Terracotta"
+],
+"gray_harness": [
+"26.1",
+"Gray Harness"
+],
+"gray_shulker_box": [
+"26.1",
+"Gray Shulker Box"
+],
+"gray_stained_glass": [
+"26.1",
+"Gray Stained Glass"
+],
+"gray_stained_glass_pane": [
+"26.1",
+"Gray Stained Glass Pane"
+],
+"gray_terracotta": [
+"26.1",
+"Gray Terracotta"
+],
+"gray_wool": [
+"26.1",
+"Gray Wool"
+],
+"gray_wool_slab": [
+"26.3",
+"Gray Wool Slab"
+],
+"gray_wool_stairs": [
+"26.3",
+"Gray Wool Stairs"
+],
+"green_banner": [
+"26.1",
+"Green Banner"
+],
+"green_bed": [
+"26.1",
+"Green Bed"
+],
+"green_bundle": [
+"26.1",
+"Green Bundle"
+],
+"green_candle": [
+"26.1",
+"Green Candle"
+],
+"green_carpet": [
+"26.1",
+"Green Carpet"
+],
+"green_concrete": [
+"26.1",
+"Green Concrete"
+],
+"green_concrete_powder": [
+"26.1",
+"Green Concrete Powder"
+],
+"green_concrete_slab": [
+"26.3",
+"Green Concrete Slab"
+],
+"green_concrete_stairs": [
+"26.3",
+"Green Concrete Stairs"
+],
+"green_cushion": [
+"26.3",
+"Green Cushion"
+],
+"green_dye": [
+"26.1",
+"Green Dye"
+],
+"green_glazed_terracotta": [
+"26.1",
+"Green Glazed Terracotta"
+],
+"green_harness": [
+"26.1",
+"Green Harness"
+],
+"green_shulker_box": [
+"26.1",
+"Green Shulker Box"
+],
+"green_stained_glass": [
+"26.1",
+"Green Stained Glass"
+],
+"green_stained_glass_pane": [
+"26.1",
+"Green Stained Glass Pane"
+],
+"green_terracotta": [
+"26.1",
+"Green Terracotta"
+],
+"green_wool": [
+"26.1",
+"Green Wool"
+],
+"green_wool_slab": [
+"26.3",
+"Green Wool Slab"
+],
+"green_wool_stairs": [
+"26.3",
+"Green Wool Stairs"
+],
+"grindstone": [
+"26.1",
+"Grindstone"
+],
+"guardian_spawn_egg": [
+"26.1",
+"Guardian Spawn Egg"
+],
+"gunpowder": [
+"26.1",
+"Gunpowder"
+],
+"guster_banner_pattern": [
+"26.1",
+"Guster Banner Pattern"
+],
+"guster_pottery_sherd": [
+"26.1",
+"Guster Pottery Sherd"
+],
+"hanging_roots": [
+"26.1",
+"Hanging Roots"
+],
+"happy_ghast_spawn_egg": [
+"26.1",
+"Happy Ghast Spawn Egg"
+],
+"hay_block": [
+"26.1",
+"Hay Bale"
+],
+"heart_of_the_sea": [
+"26.1",
+"Heart of the Sea"
+],
+"heart_pottery_sherd": [
+"26.1",
+"Heart Pottery Sherd"
+],
+"heartbreak_pottery_sherd": [
+"26.1",
+"Heartbreak Pottery Sherd"
+],
+"heavy_core": [
+"26.1",
+"Heavy Core"
+],
+"heavy_weighted_pressure_plate": [
+"26.1",
+"Heavy Weighted Pressure Plate"
+],
+"hoglin_spawn_egg": [
+"26.1",
+"Hoglin Spawn Egg"
+],
+"honey_block": [
+"26.1",
+"Honey Block"
+],
+"honey_bottle": [
+"26.1",
+"Honey Bottle"
+],
+"honeycomb": [
+"26.1",
+"Honeycomb"
+],
+"honeycomb_block": [
+"26.1",
+"Honeycomb Block"
+],
+"hopper": [
+"26.1",
+"Hopper"
+],
+"hopper_minecart": [
+"26.1",
+"Minecart with Hopper"
+],
+"horn_coral": [
+"26.1",
+"Horn Coral"
+],
+"horn_coral_block": [
+"26.1",
+"Horn Coral Block"
+],
+"horn_coral_fan": [
+"26.1",
+"Horn Coral Fan"
+],
+"horse_spawn_egg": [
+"26.1",
+"Horse Spawn Egg"
+],
+"host_armor_trim_smithing_template": [
+"26.1",
+"Host Armor Trim Smithing Template"
+],
+"howl_pottery_sherd": [
+"26.1",
+"Howl Pottery Sherd"
+],
+"husk_spawn_egg": [
+"26.1",
+"Husk Spawn Egg"
+],
+"ice": [
+"26.1",
+"Ice"
+],
+"ice_ball": [
+"26.4",
+"Ice Ball"
+],
+"ice_crystal": [
+"26.4",
+"Ice Crystal"
+],
+"icicle": [
+"26.4",
+"Icicle"
+],
+"infested_chiseled_stone_bricks": [
+"26.1",
+"Infested Chiseled Stone Bricks"
+],
+"infested_cobblestone": [
+"26.1",
+"Infested Cobblestone"
+],
+"infested_cracked_stone_bricks": [
+"26.1",
+"Infested Cracked Stone Bricks"
+],
+"infested_deepslate": [
+"26.1",
+"Infested Deepslate"
+],
+"infested_mossy_stone_bricks": [
+"26.1",
+"Infested Mossy Stone Bricks"
+],
+"infested_stone": [
+"26.1",
+"Infested Stone"
+],
+"infested_stone_bricks": [
+"26.1",
+"Infested Stone Bricks"
+],
+"ink_sac": [
+"26.1",
+"Ink Sac"
+],
+"iron_axe": [
+"26.1",
+"Iron Axe"
+],
+"iron_bars": [
+"26.1",
+"Iron Bars"
+],
+"iron_block": [
+"26.1",
+"Block of Iron"
+],
+"iron_boots": [
+"26.1",
+"Iron Boots"
+],
+"iron_chain": [
+"26.1",
+"Iron Chain"
+],
+"iron_chestplate": [
+"26.1",
+"Iron Chestplate"
+],
+"iron_door": [
+"26.1",
+"Iron Door"
+],
+"iron_golem_spawn_egg": [
+"26.1",
+"Iron Golem Spawn Egg"
+],
+"iron_helmet": [
+"26.1",
+"Iron Helmet"
+],
+"iron_hoe": [
+"26.1",
+"Iron Hoe"
+],
+"iron_horse_armor": [
+"26.1",
+"Iron Horse Armor"
+],
+"iron_ingot": [
+"26.1",
+"Iron Ingot"
+],
+"iron_leggings": [
+"26.1",
+"Iron Leggings"
+],
+"iron_nautilus_armor": [
+"26.1",
+"Iron Nautilus Armor"
+],
+"iron_nugget": [
+"26.1",
+"Iron Nugget"
+],
+"iron_ore": [
+"26.1",
+"Iron Ore"
+],
+"iron_pickaxe": [
+"26.1",
+"Iron Pickaxe"
+],
+"iron_shovel": [
+"26.1",
+"Iron Shovel"
+],
+"iron_spear": [
+"26.1",
+"Iron Spear"
+],
+"iron_sword": [
+"26.1",
+"Iron Sword"
+],
+"iron_trapdoor": [
+"26.1",
+"Iron Trapdoor"
+],
+"item_frame": [
+"26.1",
+"Item Frame"
+],
+"jack_o_lantern": [
+"26.1",
+"Jack o'Lantern"
+],
+"jigsaw": [
+"26.1",
+"Jigsaw Block"
+],
+"jukebox": [
+"26.1",
+"Jukebox"
+],
+"jungle_boat": [
+"26.1",
+"Jungle Boat"
+],
+"jungle_button": [
+"26.1",
+"Jungle Button"
+],
+"jungle_chest_boat": [
+"26.1",
+"Jungle Boat with Chest"
+],
+"jungle_door": [
+"26.1",
+"Jungle Door"
+],
+"jungle_fence": [
+"26.1",
+"Jungle Fence"
+],
+"jungle_fence_gate": [
+"26.1",
+"Jungle Fence Gate"
+],
+"jungle_hanging_sign": [
+"26.1",
+"Jungle Hanging Sign"
+],
+"jungle_leaves": [
+"26.1",
+"Jungle Leaves"
+],
+"jungle_log": [
+"26.1",
+"Jungle Log"
+],
+"jungle_planks": [
+"26.1",
+"Jungle Planks"
+],
+"jungle_pressure_plate": [
+"26.1",
+"Jungle Pressure Plate"
+],
+"jungle_pyramid_map": [
+"26.3",
+"Jungle Pyramid Map"
+],
+"jungle_sapling": [
+"26.1",
+"Jungle Sapling"
+],
+"jungle_shelf": [
+"26.1",
+"Jungle Shelf"
+],
+"jungle_sign": [
+"26.1",
+"Jungle Sign"
+],
+"jungle_slab": [
+"26.1",
+"Jungle Slab"
+],
+"jungle_stairs": [
+"26.1",
+"Jungle Stairs"
+],
+"jungle_trapdoor": [
+"26.1",
+"Jungle Trapdoor"
+],
+"jungle_wood": [
+"26.1",
+"Jungle Wood"
+],
+"kelp": [
+"26.1",
+"Kelp"
+],
+"knowledge_book": [
+"26.1",
+"Knowledge Book"
+],
+"ladder": [
+"26.1",
+"Ladder"
+],
+"lantern": [
+"26.1",
+"Lantern"
+],
+"lapis_block": [
+"26.1",
+"Block of Lapis Lazuli"
+],
+"lapis_lazuli": [
+"26.1",
+"Lapis Lazuli"
+],
+"lapis_ore": [
+"26.1",
+"Lapis Lazuli Ore"
+],
+"large_amethyst_bud": [
+"26.1",
+"Large Amethyst Bud"
+],
+"large_fern": [
+"26.1",
+"Large Fern"
+],
+"lava_bucket": [
+"26.1",
+"Lava Bucket"
+],
+"lead": [
+"26.1",
+"Lead"
+],
+"leaf_litter": [
+"26.1",
+"Leaf Litter"
+],
+"leather": [
+"26.1",
+"Leather"
+],
+"leather_boots": [
+"26.1",
+"Leather Boots"
+],
+"leather_chestplate": [
+"26.1",
+"Leather Tunic"
+],
+"leather_helmet": [
+"26.1",
+"Leather Cap"
+],
+"leather_horse_armor": [
+"26.1",
+"Leather Horse Armor"
+],
+"leather_leggings": [
+"26.1",
+"Leather Pants"
+],
+"lectern": [
+"26.1",
+"Lectern"
+],
+"lever": [
+"26.1",
+"Lever"
+],
+"light": [
+"26.1",
+"Light"
+],
+"light_blue_banner": [
+"26.1",
+"Light Blue Banner"
+],
+"light_blue_bed": [
+"26.1",
+"Light Blue Bed"
+],
+"light_blue_bundle": [
+"26.1",
+"Light Blue Bundle"
+],
+"light_blue_candle": [
+"26.1",
+"Light Blue Candle"
+],
+"light_blue_carpet": [
+"26.1",
+"Light Blue Carpet"
+],
+"light_blue_concrete": [
+"26.1",
+"Light Blue Concrete"
+],
+"light_blue_concrete_powder": [
+"26.1",
+"Light Blue Concrete Powder"
+],
+"light_blue_concrete_slab": [
+"26.3",
+"Light Blue Concrete Slab"
+],
+"light_blue_concrete_stairs": [
+"26.3",
+"Light Blue Concrete Stairs"
+],
+"light_blue_cushion": [
+"26.3",
+"Light Blue Cushion"
+],
+"light_blue_dye": [
+"26.1",
+"Light Blue Dye"
+],
+"light_blue_glazed_terracotta": [
+"26.1",
+"Light Blue Glazed Terracotta"
+],
+"light_blue_harness": [
+"26.1",
+"Light Blue Harness"
+],
+"light_blue_shulker_box": [
+"26.1",
+"Light Blue Shulker Box"
+],
+"light_blue_stained_glass": [
+"26.1",
+"Light Blue Stained Glass"
+],
+"light_blue_stained_glass_pane": [
+"26.1",
+"Light Blue Stained Glass Pane"
+],
+"light_blue_terracotta": [
+"26.1",
+"Light Blue Terracotta"
+],
+"light_blue_wool": [
+"26.1",
+"Light Blue Wool"
+],
+"light_blue_wool_slab": [
+"26.3",
+"Light Blue Wool Slab"
+],
+"light_blue_wool_stairs": [
+"26.3",
+"Light Blue Wool Stairs"
+],
+"light_gray_banner": [
+"26.1",
+"Light Gray Banner"
+],
+"light_gray_bed": [
+"26.1",
+"Light Gray Bed"
+],
+"light_gray_bundle": [
+"26.1",
+"Light Gray Bundle"
+],
+"light_gray_candle": [
+"26.1",
+"Light Gray Candle"
+],
+"light_gray_carpet": [
+"26.1",
+"Light Gray Carpet"
+],
+"light_gray_concrete": [
+"26.1",
+"Light Gray Concrete"
+],
+"light_gray_concrete_powder": [
+"26.1",
+"Light Gray Concrete Powder"
+],
+"light_gray_concrete_slab": [
+"26.3",
+"Light Gray Concrete Slab"
+],
+"light_gray_concrete_stairs": [
+"26.3",
+"Light Gray Concrete Stairs"
+],
+"light_gray_cushion": [
+"26.3",
+"Light Gray Cushion"
+],
+"light_gray_dye": [
+"26.1",
+"Light Gray Dye"
+],
+"light_gray_glazed_terracotta": [
+"26.1",
+"Light Gray Glazed Terracotta"
+],
+"light_gray_harness": [
+"26.1",
+"Light Gray Harness"
+],
+"light_gray_shulker_box": [
+"26.1",
+"Light Gray Shulker Box"
+],
+"light_gray_stained_glass": [
+"26.1",
+"Light Gray Stained Glass"
+],
+"light_gray_stained_glass_pane": [
+"26.1",
+"Light Gray Stained Glass Pane"
+],
+"light_gray_terracotta": [
+"26.1",
+"Light Gray Terracotta"
+],
+"light_gray_wool": [
+"26.1",
+"Light Gray Wool"
+],
+"light_gray_wool_slab": [
+"26.3",
+"Light Gray Wool Slab"
+],
+"light_gray_wool_stairs": [
+"26.3",
+"Light Gray Wool Stairs"
+],
+"light_weighted_pressure_plate": [
+"26.1",
+"Light Weighted Pressure Plate"
+],
+"lightning_rod": [
+"26.1",
+"Lightning Rod"
+],
+"lilac": [
+"26.1",
+"Lilac"
+],
+"lily_of_the_valley": [
+"26.1",
+"Lily of the Valley"
+],
+"lily_pad": [
+"26.1",
+"Lily Pad"
+],
+"lime_banner": [
+"26.1",
+"Lime Banner"
+],
+"lime_bed": [
+"26.1",
+"Lime Bed"
+],
+"lime_bundle": [
+"26.1",
+"Lime Bundle"
+],
+"lime_candle": [
+"26.1",
+"Lime Candle"
+],
+"lime_carpet": [
+"26.1",
+"Lime Carpet"
+],
+"lime_concrete": [
+"26.1",
+"Lime Concrete"
+],
+"lime_concrete_powder": [
+"26.1",
+"Lime Concrete Powder"
+],
+"lime_concrete_slab": [
+"26.3",
+"Lime Concrete Slab"
+],
+"lime_concrete_stairs": [
+"26.3",
+"Lime Concrete Stairs"
+],
+"lime_cushion": [
+"26.3",
+"Lime Cushion"
+],
+"lime_dye": [
+"26.1",
+"Lime Dye"
+],
+"lime_glazed_terracotta": [
+"26.1",
+"Lime Glazed Terracotta"
+],
+"lime_harness": [
+"26.1",
+"Lime Harness"
+],
+"lime_shulker_box": [
+"26.1",
+"Lime Shulker Box"
+],
+"lime_stained_glass": [
+"26.1",
+"Lime Stained Glass"
+],
+"lime_stained_glass_pane": [
+"26.1",
+"Lime Stained Glass Pane"
+],
+"lime_terracotta": [
+"26.1",
+"Lime Terracotta"
+],
+"lime_wool": [
+"26.1",
+"Lime Wool"
+],
+"lime_wool_slab": [
+"26.3",
+"Lime Wool Slab"
+],
+"lime_wool_stairs": [
+"26.3",
+"Lime Wool Stairs"
+],
+"lingering_potion": [
+"26.1",
+"Lingering Potion"
+],
+"llama_spawn_egg": [
+"26.1",
+"Llama Spawn Egg"
+],
+"lodestone": [
+"26.1",
+"Lodestone"
+],
+"loom": [
+"26.1",
+"Loom"
+],
+"mace": [
+"26.1",
+"Mace"
+],
+"magenta_banner": [
+"26.1",
+"Magenta Banner"
+],
+"magenta_bed": [
+"26.1",
+"Magenta Bed"
+],
+"magenta_bundle": [
+"26.1",
+"Magenta Bundle"
+],
+"magenta_candle": [
+"26.1",
+"Magenta Candle"
+],
+"magenta_carpet": [
+"26.1",
+"Magenta Carpet"
+],
+"magenta_concrete": [
+"26.1",
+"Magenta Concrete"
+],
+"magenta_concrete_powder": [
+"26.1",
+"Magenta Concrete Powder"
+],
+"magenta_concrete_slab": [
+"26.3",
+"Magenta Concrete Slab"
+],
+"magenta_concrete_stairs": [
+"26.3",
+"Magenta Concrete Stairs"
+],
+"magenta_cushion": [
+"26.3",
+"Magenta Cushion"
+],
+"magenta_dye": [
+"26.1",
+"Magenta Dye"
+],
+"magenta_glazed_terracotta": [
+"26.1",
+"Magenta Glazed Terracotta"
+],
+"magenta_harness": [
+"26.1",
+"Magenta Harness"
+],
+"magenta_shulker_box": [
+"26.1",
+"Magenta Shulker Box"
+],
+"magenta_stained_glass": [
+"26.1",
+"Magenta Stained Glass"
+],
+"magenta_stained_glass_pane": [
+"26.1",
+"Magenta Stained Glass Pane"
+],
+"magenta_terracotta": [
+"26.1",
+"Magenta Terracotta"
+],
+"magenta_wool": [
+"26.1",
+"Magenta Wool"
+],
+"magenta_wool_slab": [
+"26.3",
+"Magenta Wool Slab"
+],
+"magenta_wool_stairs": [
+"26.3",
+"Magenta Wool Stairs"
+],
+"magma_block": [
+"26.1",
+"Magma Block"
+],
+"magma_cream": [
+"26.1",
+"Magma Cream"
+],
+"magma_cube_spawn_egg": [
+"26.1",
+"Magma Cube Spawn Egg"
+],
+"mangrove_boat": [
+"26.1",
+"Mangrove Boat"
+],
+"mangrove_button": [
+"26.1",
+"Mangrove Button"
+],
+"mangrove_chest_boat": [
+"26.1",
+"Mangrove Boat with Chest"
+],
+"mangrove_door": [
+"26.1",
+"Mangrove Door"
+],
+"mangrove_fence": [
+"26.1",
+"Mangrove Fence"
+],
+"mangrove_fence_gate": [
+"26.1",
+"Mangrove Fence Gate"
+],
+"mangrove_hanging_sign": [
+"26.1",
+"Mangrove Hanging Sign"
+],
+"mangrove_leaves": [
+"26.1",
+"Mangrove Leaves"
+],
+"mangrove_log": [
+"26.1",
+"Mangrove Log"
+],
+"mangrove_planks": [
+"26.1",
+"Mangrove Planks"
+],
+"mangrove_pressure_plate": [
+"26.1",
+"Mangrove Pressure Plate"
+],
+"mangrove_propagule": [
+"26.1",
+"Mangrove Propagule"
+],
+"mangrove_roots": [
+"26.1",
+"Mangrove Roots"
+],
+"mangrove_shelf": [
+"26.1",
+"Mangrove Shelf"
+],
+"mangrove_sign": [
+"26.1",
+"Mangrove Sign"
+],
+"mangrove_slab": [
+"26.1",
+"Mangrove Slab"
+],
+"mangrove_stairs": [
+"26.1",
+"Mangrove Stairs"
+],
+"mangrove_trapdoor": [
+"26.1",
+"Mangrove Trapdoor"
+],
+"mangrove_wood": [
+"26.1",
+"Mangrove Wood"
+],
+"map": [
+"26.1",
+"Empty Map"
+],
+"medium_amethyst_bud": [
+"26.1",
+"Medium Amethyst Bud"
+],
+"melon": [
+"26.1",
+"Melon"
+],
+"melon_seeds": [
+"26.1",
+"Melon Seeds"
+],
+"melon_slice": [
+"26.1",
+"Melon Slice"
+],
+"milk_bucket": [
+"26.1",
+"Milk Bucket"
+],
+"minecart": [
+"26.1",
+"Minecart"
+],
+"miner_pottery_sherd": [
+"26.1",
+"Miner Pottery Sherd"
+],
+"mojang_banner_pattern": [
+"26.1",
+"Mojang Banner Pattern"
+],
+"mooshroom_spawn_egg": [
+"26.1",
+"Mooshroom Spawn Egg"
+],
+"moss_block": [
+"26.1",
+"Moss Block"
+],
+"moss_carpet": [
+"26.1",
+"Moss Carpet"
+],
+"mossy_cobblestone": [
+"26.1",
+"Mossy Cobblestone"
+],
+"mossy_cobblestone_slab": [
+"26.1",
+"Mossy Cobblestone Slab"
+],
+"mossy_cobblestone_stairs": [
+"26.1",
+"Mossy Cobblestone Stairs"
+],
+"mossy_cobblestone_wall": [
+"26.1",
+"Mossy Cobblestone Wall"
+],
+"mossy_stone_brick_slab": [
+"26.1",
+"Mossy Stone Brick Slab"
+],
+"mossy_stone_brick_stairs": [
+"26.1",
+"Mossy Stone Brick Stairs"
+],
+"mossy_stone_brick_wall": [
+"26.1",
+"Mossy Stone Brick Wall"
+],
+"mossy_stone_bricks": [
+"26.1",
+"Mossy Stone Bricks"
+],
+"mourner_pottery_sherd": [
+"26.1",
+"Mourner Pottery Sherd"
+],
+"mud": [
+"26.1",
+"Mud"
+],
+"mud_brick_slab": [
+"26.1",
+"Mud Brick Slab"
+],
+"mud_brick_stairs": [
+"26.1",
+"Mud Brick Stairs"
+],
+"mud_brick_wall": [
+"26.1",
+"Mud Brick Wall"
+],
+"mud_bricks": [
+"26.1",
+"Mud Bricks"
+],
+"muddy_mangrove_roots": [
+"26.1",
+"Muddy Mangrove Roots"
+],
+"mule_spawn_egg": [
+"26.1",
+"Mule Spawn Egg"
+],
+"mushroom_stem": [
+"26.1",
+"Mushroom Stem"
+],
+"mushroom_stew": [
+"26.1",
+"Mushroom Stew"
+],
+"music_disc_11": [
+"26.1",
+"Music Disc 11"
+],
+"music_disc_13": [
+"26.1",
+"Music Disc 13"
+],
+"music_disc_5": [
+"26.1",
+"Music Disc 5"
+],
+"music_disc_blocks": [
+"26.1",
+"Music Disc Blocks"
+],
+"music_disc_bounce": [
+"26.2",
+"Music Disc Bounce"
+],
+"music_disc_cat": [
+"26.1",
+"Music Disc Cat"
+],
+"music_disc_chirp": [
+"26.1",
+"Music Disc Chirp"
+],
+"music_disc_creator": [
+"26.1",
+"Music Disc Creator"
+],
+"music_disc_creator_music_box": [
+"26.1",
+"Music Disc Creator Music Box"
+],
+"music_disc_far": [
+"26.1",
+"Music Disc Far"
+],
+"music_disc_flurry": [
+"26.4",
+"Music Disc Flurry"
+],
+"music_disc_lava_chicken": [
+"26.1",
+"Music Disc Lava Chicken"
+],
+"music_disc_mall": [
+"26.1",
+"Music Disc Mall"
+],
+"music_disc_mellohi": [
+"26.1",
+"Music Disc Mellohi"
+],
+"music_disc_otherside": [
+"26.1",
+"Music Disc Otherside"
+],
+"music_disc_pigstep": [
+"26.1",
+"Music Disc Pigstep"
+],
+"music_disc_precipice": [
+"26.1",
+"Music Disc Precipice"
+],
+"music_disc_relic": [
+"26.1",
+"Music Disc Relic"
+],
+"music_disc_stal": [
+"26.1",
+"Music Disc Stal"
+],
+"music_disc_strad": [
+"26.1",
+"Music Disc Strad"
+],
+"music_disc_tears": [
+"26.1",
+"Music Disc Tears"
+],
+"music_disc_wait": [
+"26.1",
+"Music Disc Wait"
+],
+"music_disc_ward": [
+"26.1",
+"Music Disc Ward"
+],
+"mutton": [
+"26.1",
+"Raw Mutton"
+],
+"mycelium": [
+"26.1",
+"Mycelium"
+],
+"name_tag": [
+"26.1",
+"Name Tag"
+],
+"nautilus_shell": [
+"26.1",
+"Nautilus Shell"
+],
+"nautilus_spawn_egg": [
+"26.1",
+"Nautilus Spawn Egg"
+],
+"nether_brick": [
+"26.1",
+"Nether Brick"
+],
+"nether_brick_fence": [
+"26.1",
+"Nether Brick Fence"
+],
+"nether_brick_slab": [
+"26.1",
+"Nether Brick Slab"
+],
+"nether_brick_stairs": [
+"26.1",
+"Nether Brick Stairs"
+],
+"nether_brick_wall": [
+"26.1",
+"Nether Brick Wall"
+],
+"nether_bricks": [
+"26.1",
+"Nether Bricks"
+],
+"nether_gold_ore": [
+"26.1",
+"Nether Gold Ore"
+],
+"nether_quartz_ore": [
+"26.1",
+"Nether Quartz Ore"
+],
+"nether_sprouts": [
+"26.1",
+"Nether Sprouts"
+],
+"nether_star": [
+"26.1",
+"Nether Star"
+],
+"nether_wart": [
+"26.1",
+"Nether Wart"
+],
+"nether_wart_block": [
+"26.1",
+"Nether Wart Block"
+],
+"netherite_axe": [
+"26.1",
+"Netherite Axe"
+],
+"netherite_block": [
+"26.1",
+"Block of Netherite"
+],
+"netherite_boots": [
+"26.1",
+"Netherite Boots"
+],
+"netherite_chestplate": [
+"26.1",
+"Netherite Chestplate"
+],
+"netherite_helmet": [
+"26.1",
+"Netherite Helmet"
+],
+"netherite_hoe": [
+"26.1",
+"Netherite Hoe"
+],
+"netherite_horse_armor": [
+"26.1",
+"Netherite Horse Armor"
+],
+"netherite_ingot": [
+"26.1",
+"Netherite Ingot"
+],
+"netherite_leggings": [
+"26.1",
+"Netherite Leggings"
+],
+"netherite_nautilus_armor": [
+"26.1",
+"Netherite Nautilus Armor"
+],
+"netherite_pickaxe": [
+"26.1",
+"Netherite Pickaxe"
+],
+"netherite_scrap": [
+"26.1",
+"Netherite Scrap"
+],
+"netherite_shovel": [
+"26.1",
+"Netherite Shovel"
+],
+"netherite_spear": [
+"26.1",
+"Netherite Spear"
+],
+"netherite_sword": [
+"26.1",
+"Netherite Sword"
+],
+"netherite_upgrade_smithing_template": [
+"26.1",
+"Netherite Upgrade Smithing Template"
+],
+"netherrack": [
+"26.1",
+"Netherrack"
+],
+"note_block": [
+"26.1",
+"Note Block"
+],
+"oak_boat": [
+"26.1",
+"Oak Boat"
+],
+"oak_button": [
+"26.1",
+"Oak Button"
+],
+"oak_chest_boat": [
+"26.1",
+"Oak Boat with Chest"
+],
+"oak_door": [
+"26.1",
+"Oak Door"
+],
+"oak_fence": [
+"26.1",
+"Oak Fence"
+],
+"oak_fence_gate": [
+"26.1",
+"Oak Fence Gate"
+],
+"oak_hanging_sign": [
+"26.1",
+"Oak Hanging Sign"
+],
+"oak_leaves": [
+"26.1",
+"Oak Leaves"
+],
+"oak_log": [
+"26.1",
+"Oak Log"
+],
+"oak_planks": [
+"26.1",
+"Oak Planks"
+],
+"oak_pressure_plate": [
+"26.1",
+"Oak Pressure Plate"
+],
+"oak_sapling": [
+"26.1",
+"Oak Sapling"
+],
+"oak_shelf": [
+"26.1",
+"Oak Shelf"
+],
+"oak_sign": [
+"26.1",
+"Oak Sign"
+],
+"oak_slab": [
+"26.1",
+"Oak Slab"
+],
+"oak_stairs": [
+"26.1",
+"Oak Stairs"
+],
+"oak_trapdoor": [
+"26.1",
+"Oak Trapdoor"
+],
+"oak_wood": [
+"26.1",
+"Oak Wood"
+],
+"observer": [
+"26.1",
+"Observer"
+],
+"obsidian": [
+"26.1",
+"Obsidian"
+],
+"ocean_monument_map": [
+"26.3",
+"Ocean Monument Map"
+],
+"ocelot_spawn_egg": [
+"26.1",
+"Ocelot Spawn Egg"
+],
+"ochre_froglight": [
+"26.1",
+"Ochre Froglight"
+],
+"ominous_bottle": [
+"26.1",
+"Ominous Bottle"
+],
+"ominous_trial_key": [
+"26.1",
+"Ominous Trial Key"
+],
+"open_eyeblossom": [
+"26.1",
+"Open Eyeblossom"
+],
+"orange_banner": [
+"26.1",
+"Orange Banner"
+],
+"orange_bed": [
+"26.1",
+"Orange Bed"
+],
+"orange_bundle": [
+"26.1",
+"Orange Bundle"
+],
+"orange_candle": [
+"26.1",
+"Orange Candle"
+],
+"orange_carpet": [
+"26.1",
+"Orange Carpet"
+],
+"orange_concrete": [
+"26.1",
+"Orange Concrete"
+],
+"orange_concrete_powder": [
+"26.1",
+"Orange Concrete Powder"
+],
+"orange_concrete_slab": [
+"26.3",
+"Orange Concrete Slab"
+],
+"orange_concrete_stairs": [
+"26.3",
+"Orange Concrete Stairs"
+],
+"orange_cushion": [
+"26.3",
+"Orange Cushion"
+],
+"orange_dye": [
+"26.1",
+"Orange Dye"
+],
+"orange_glazed_terracotta": [
+"26.1",
+"Orange Glazed Terracotta"
+],
+"orange_harness": [
+"26.1",
+"Orange Harness"
+],
+"orange_poplar_leaves": [
+"26.3",
+"Orange Poplar Leaves"
+],
+"orange_shulker_box": [
+"26.1",
+"Orange Shulker Box"
+],
+"orange_stained_glass": [
+"26.1",
+"Orange Stained Glass"
+],
+"orange_stained_glass_pane": [
+"26.1",
+"Orange Stained Glass Pane"
+],
+"orange_terracotta": [
+"26.1",
+"Orange Terracotta"
+],
+"orange_tulip": [
+"26.1",
+"Orange Tulip"
+],
+"orange_wool": [
+"26.1",
+"Orange Wool"
+],
+"orange_wool_slab": [
+"26.3",
+"Orange Wool Slab"
+],
+"orange_wool_stairs": [
+"26.3",
+"Orange Wool Stairs"
+],
+"oxeye_daisy": [
+"26.1",
+"Oxeye Daisy"
+],
+"oxidized_chiseled_copper": [
+"26.1",
+"Oxidized Chiseled Copper"
+],
+"oxidized_copper": [
+"26.1",
+"Oxidized Copper"
+],
+"oxidized_copper_bars": [
+"26.1",
+"Oxidized Copper Bars"
+],
+"oxidized_copper_bulb": [
+"26.1",
+"Oxidized Copper Bulb"
+],
+"oxidized_copper_chain": [
+"26.1",
+"Oxidized Copper Chain"
+],
+"oxidized_copper_chest": [
+"26.1",
+"Oxidized Copper Chest"
+],
+"oxidized_copper_door": [
+"26.1",
+"Oxidized Copper Door"
+],
+"oxidized_copper_golem_statue": [
+"26.1",
+"Oxidized Copper Golem Statue"
+],
+"oxidized_copper_grate": [
+"26.1",
+"Oxidized Copper Grate"
+],
+"oxidized_copper_lantern": [
+"26.1",
+"Oxidized Copper Lantern"
+],
+"oxidized_copper_trapdoor": [
+"26.1",
+"Oxidized Copper Trapdoor"
+],
+"oxidized_cut_copper": [
+"26.1",
+"Oxidized Cut Copper"
+],
+"oxidized_cut_copper_slab": [
+"26.1",
+"Oxidized Cut Copper Slab"
+],
+"oxidized_cut_copper_stairs": [
+"26.1",
+"Oxidized Cut Copper Stairs"
+],
+"oxidized_lightning_rod": [
+"26.1",
+"Oxidized Lightning Rod"
+],
+"packed_ice": [
+"26.1",
+"Packed Ice"
+],
+"packed_ice_brick_slab": [
+"26.4",
+"Packed Ice Brick Slab"
+],
+"packed_ice_brick_stairs": [
+"26.4",
+"Packed Ice Brick Stairs"
+],
+"packed_ice_brick_wall": [
+"26.4",
+"Packed Ice Brick Wall"
+],
+"packed_ice_bricks": [
+"26.4",
+"Packed Ice Bricks"
+],
+"packed_mud": [
+"26.1",
+"Packed Mud"
+],
+"painting": [
+"26.1",
+"Painting"
+],
+"pale_hanging_moss": [
+"26.1",
+"Pale Hanging Moss"
+],
+"pale_moss_block": [
+"26.1",
+"Pale Moss Block"
+],
+"pale_moss_carpet": [
+"26.1",
+"Pale Moss Carpet"
+],
+"pale_oak_boat": [
+"26.1",
+"Pale Oak Boat"
+],
+"pale_oak_button": [
+"26.1",
+"Pale Oak Button"
+],
+"pale_oak_chest_boat": [
+"26.1",
+"Pale Oak Boat with Chest"
+],
+"pale_oak_door": [
+"26.1",
+"Pale Oak Door"
+],
+"pale_oak_fence": [
+"26.1",
+"Pale Oak Fence"
+],
+"pale_oak_fence_gate": [
+"26.1",
+"Pale Oak Fence Gate"
+],
+"pale_oak_hanging_sign": [
+"26.1",
+"Pale Oak Hanging Sign"
+],
+"pale_oak_leaves": [
+"26.1",
+"Pale Oak Leaves"
+],
+"pale_oak_log": [
+"26.1",
+"Pale Oak Log"
+],
+"pale_oak_planks": [
+"26.1",
+"Pale Oak Planks"
+],
+"pale_oak_pressure_plate": [
+"26.1",
+"Pale Oak Pressure Plate"
+],
+"pale_oak_sapling": [
+"26.1",
+"Pale Oak Sapling"
+],
+"pale_oak_shelf": [
+"26.1",
+"Pale Oak Shelf"
+],
+"pale_oak_sign": [
+"26.1",
+"Pale Oak Sign"
+],
+"pale_oak_slab": [
+"26.1",
+"Pale Oak Slab"
+],
+"pale_oak_stairs": [
+"26.1",
+"Pale Oak Stairs"
+],
+"pale_oak_trapdoor": [
+"26.1",
+"Pale Oak Trapdoor"
+],
+"pale_oak_wood": [
+"26.1",
+"Pale Oak Wood"
+],
+"panda_spawn_egg": [
+"26.1",
+"Panda Spawn Egg"
+],
+"paper": [
+"26.1",
+"Paper"
+],
+"parched_spawn_egg": [
+"26.1",
+"Parched Spawn Egg"
+],
+"parrot_spawn_egg": [
+"26.1",
+"Parrot Spawn Egg"
+],
+"pearlescent_froglight": [
+"26.1",
+"Pearlescent Froglight"
+],
+"peony": [
+"26.1",
+"Peony"
+],
+"petrified_oak_slab": [
+"26.1",
+"Petrified Oak Slab"
+],
+"phantom_membrane": [
+"26.1",
+"Phantom Membrane"
+],
+"phantom_spawn_egg": [
+"26.1",
+"Phantom Spawn Egg"
+],
+"pig_spawn_egg": [
+"26.1",
+"Pig Spawn Egg"
+],
+"piglin_banner_pattern": [
+"26.1",
+"Piglin Banner Pattern"
+],
+"piglin_brute_spawn_egg": [
+"26.1",
+"Piglin Brute Spawn Egg"
+],
+"piglin_head": [
+"26.1",
+"Piglin Head"
+],
+"piglin_spawn_egg": [
+"26.1",
+"Piglin Spawn Egg"
+],
+"pillager_spawn_egg": [
+"26.1",
+"Pillager Spawn Egg"
+],
+"pink_banner": [
+"26.1",
+"Pink Banner"
+],
+"pink_bed": [
+"26.1",
+"Pink Bed"
+],
+"pink_bundle": [
+"26.1",
+"Pink Bundle"
+],
+"pink_candle": [
+"26.1",
+"Pink Candle"
+],
+"pink_carpet": [
+"26.1",
+"Pink Carpet"
+],
+"pink_concrete": [
+"26.1",
+"Pink Concrete"
+],
+"pink_concrete_powder": [
+"26.1",
+"Pink Concrete Powder"
+],
+"pink_concrete_slab": [
+"26.3",
+"Pink Concrete Slab"
+],
+"pink_concrete_stairs": [
+"26.3",
+"Pink Concrete Stairs"
+],
+"pink_cushion": [
+"26.3",
+"Pink Cushion"
+],
+"pink_dye": [
+"26.1",
+"Pink Dye"
+],
+"pink_glazed_terracotta": [
+"26.1",
+"Pink Glazed Terracotta"
+],
+"pink_harness": [
+"26.1",
+"Pink Harness"
+],
+"pink_petals": [
+"26.1",
+"Pink Petals"
+],
+"pink_shulker_box": [
+"26.1",
+"Pink Shulker Box"
+],
+"pink_stained_glass": [
+"26.1",
+"Pink Stained Glass"
+],
+"pink_stained_glass_pane": [
+"26.1",
+"Pink Stained Glass Pane"
+],
+"pink_terracotta": [
+"26.1",
+"Pink Terracotta"
+],
+"pink_tulip": [
+"26.1",
+"Pink Tulip"
+],
+"pink_wool": [
+"26.1",
+"Pink Wool"
+],
+"pink_wool_slab": [
+"26.3",
+"Pink Wool Slab"
+],
+"pink_wool_stairs": [
+"26.3",
+"Pink Wool Stairs"
+],
+"piston": [
+"26.1",
+"Piston"
+],
+"pitcher_plant": [
+"26.1",
+"Pitcher Plant"
+],
+"pitcher_pod": [
+"26.1",
+"Pitcher Pod"
+],
+"plains_village_map": [
+"26.3",
+"Plains Village Map"
+],
+"player_head": [
+"26.1",
+"Player Head"
+],
+"plenty_pottery_sherd": [
+"26.1",
+"Plenty Pottery Sherd"
+],
+"podzol": [
+"26.1",
+"Podzol"
+],
+"pointed_dripstone": [
+"26.1",
+"Pointed Dripstone"
+],
+"poisonous_potato": [
+"26.1",
+"Poisonous Potato"
+],
+"polar_bear_spawn_egg": [
+"26.1",
+"Polar Bear Spawn Egg"
+],
+"polished_andesite": [
+"26.1",
+"Polished Andesite"
+],
+"polished_andesite_slab": [
+"26.1",
+"Polished Andesite Slab"
+],
+"polished_andesite_stairs": [
+"26.1",
+"Polished Andesite Stairs"
+],
+"polished_basalt": [
+"26.1",
+"Polished Basalt"
+],
+"polished_blackstone": [
+"26.1",
+"Polished Blackstone"
+],
+"polished_blackstone_brick_slab": [
+"26.1",
+"Polished Blackstone Brick Slab"
+],
+"polished_blackstone_brick_stairs": [
+"26.1",
+"Polished Blackstone Brick Stairs"
+],
+"polished_blackstone_brick_wall": [
+"26.1",
+"Polished Blackstone Brick Wall"
+],
+"polished_blackstone_bricks": [
+"26.1",
+"Polished Blackstone Bricks"
+],
+"polished_blackstone_button": [
+"26.1",
+"Polished Blackstone Button"
+],
+"polished_blackstone_pressure_plate": [
+"26.1",
+"Polished Blackstone Pressure Plate"
+],
+"polished_blackstone_slab": [
+"26.1",
+"Polished Blackstone Slab"
+],
+"polished_blackstone_stairs": [
+"26.1",
+"Polished Blackstone Stairs"
+],
+"polished_blackstone_wall": [
+"26.1",
+"Polished Blackstone Wall"
+],
+"polished_calcite": [
+"26.4",
+"Polished Calcite"
+],
+"polished_calcite_brick_slab": [
+"26.4",
+"Polished Calcite Brick Slab"
+],
+"polished_calcite_brick_stairs": [
+"26.4",
+"Polished Calcite Brick Stairs"
+],
+"polished_calcite_brick_wall": [
+"26.4",
+"Polished Calcite Brick Wall"
+],
+"polished_calcite_bricks": [
+"26.4",
+"Polished Calcite Bricks"
+],
+"polished_calcite_slab": [
+"26.4",
+"Polished Calcite Slab"
+],
+"polished_calcite_stairs": [
+"26.4",
+"Polished Calcite Stairs"
+],
+"polished_calcite_wall": [
+"26.4",
+"Polished Calcite Wall"
+],
+"polished_cinnabar": [
+"26.2",
+"Polished Cinnabar"
+],
+"polished_cinnabar_slab": [
+"26.2",
+"Polished Cinnabar Slab"
+],
+"polished_cinnabar_stairs": [
+"26.2",
+"Polished Cinnabar Stairs"
+],
+"polished_cinnabar_wall": [
+"26.2",
+"Polished Cinnabar Wall"
+],
+"polished_deepslate": [
+"26.1",
+"Polished Deepslate"
+],
+"polished_deepslate_slab": [
+"26.1",
+"Polished Deepslate Slab"
+],
+"polished_deepslate_stairs": [
+"26.1",
+"Polished Deepslate Stairs"
+],
+"polished_deepslate_wall": [
+"26.1",
+"Polished Deepslate Wall"
+],
+"polished_diorite": [
+"26.1",
+"Polished Diorite"
+],
+"polished_diorite_slab": [
+"26.1",
+"Polished Diorite Slab"
+],
+"polished_diorite_stairs": [
+"26.1",
+"Polished Diorite Stairs"
+],
+"polished_granite": [
+"26.1",
+"Polished Granite"
+],
+"polished_granite_slab": [
+"26.1",
+"Polished Granite Slab"
+],
+"polished_granite_stairs": [
+"26.1",
+"Polished Granite Stairs"
+],
+"polished_sulfur": [
+"26.2",
+"Polished Sulfur"
+],
+"polished_sulfur_slab": [
+"26.2",
+"Polished Sulfur Slab"
+],
+"polished_sulfur_stairs": [
+"26.2",
+"Polished Sulfur Stairs"
+],
+"polished_sulfur_wall": [
+"26.2",
+"Polished Sulfur Wall"
+],
+"polished_tuff": [
+"26.1",
+"Polished Tuff"
+],
+"polished_tuff_slab": [
+"26.1",
+"Polished Tuff Slab"
+],
+"polished_tuff_stairs": [
+"26.1",
+"Polished Tuff Stairs"
+],
+"polished_tuff_wall": [
+"26.1",
+"Polished Tuff Wall"
+],
+"poplar_boat": [
+"26.3",
+"Poplar Boat"
+],
+"poplar_button": [
+"26.3",
+"Poplar Button"
+],
+"poplar_chest_boat": [
+"26.3",
+"Poplar Boat with Chest"
+],
+"poplar_door": [
+"26.3",
+"Poplar Door"
+],
+"poplar_fence": [
+"26.3",
+"Poplar Fence"
+],
+"poplar_fence_gate": [
+"26.3",
+"Poplar Fence Gate"
+],
+"poplar_hanging_sign": [
+"26.3",
+"Poplar Hanging Sign"
+],
+"poplar_log": [
+"26.3",
+"Poplar Log"
+],
+"poplar_planks": [
+"26.3",
+"Poplar Planks"
+],
+"poplar_pressure_plate": [
+"26.3",
+"Poplar Pressure Plate"
+],
+"poplar_sapling": [
+"26.3",
+"Poplar Sapling"
+],
+"poplar_shelf": [
+"26.3",
+"Poplar Shelf"
+],
+"poplar_sign": [
+"26.3",
+"Poplar Sign"
+],
+"poplar_slab": [
+"26.3",
+"Poplar Slab"
+],
+"poplar_stairs": [
+"26.3",
+"Poplar Stairs"
+],
+"poplar_trapdoor": [
+"26.3",
+"Poplar Trapdoor"
+],
+"poplar_wood": [
+"26.3",
+"Poplar Wood"
+],
+"popped_chorus_fruit": [
+"26.1",
+"Popped Chorus Fruit"
+],
+"poppy": [
+"26.1",
+"Poppy"
+],
+"porkchop": [
+"26.1",
+"Raw Porkchop"
+],
+"potato": [
+"26.1",
+"Potato"
+],
+"potent_sulfur": [
+"26.2",
+"Potent Sulfur"
+],
+"potion": [
+"26.1",
+"Potion"
+],
+"powder_snow_bucket": [
+"26.1",
+"Powder Snow Bucket"
+],
+"powered_rail": [
+"26.1",
+"Powered Rail"
+],
+"prismarine": [
+"26.1",
+"Prismarine"
+],
+"prismarine_brick_slab": [
+"26.1",
+"Prismarine Brick Slab"
+],
+"prismarine_brick_stairs": [
+"26.1",
+"Prismarine Brick Stairs"
+],
+"prismarine_bricks": [
+"26.1",
+"Prismarine Bricks"
+],
+"prismarine_crystals": [
+"26.1",
+"Prismarine Crystals"
+],
+"prismarine_shard": [
+"26.1",
+"Prismarine Shard"
+],
+"prismarine_slab": [
+"26.1",
+"Prismarine Slab"
+],
+"prismarine_stairs": [
+"26.1",
+"Prismarine Stairs"
+],
+"prismarine_wall": [
+"26.1",
+"Prismarine Wall"
+],
+"prize_pottery_sherd": [
+"26.1",
+"Prize Pottery Sherd"
+],
+"pufferfish": [
+"26.1",
+"Pufferfish"
+],
+"pufferfish_bucket": [
+"26.1",
+"Bucket of Pufferfish"
+],
+"pufferfish_spawn_egg": [
+"26.1",
+"Pufferfish Spawn Egg"
+],
+"pumpkin": [
+"26.1",
+"Pumpkin"
+],
+"pumpkin_pie": [
+"26.1",
+"Pumpkin Pie"
+],
+"pumpkin_seeds": [
+"26.1",
+"Pumpkin Seeds"
+],
+"purple_banner": [
+"26.1",
+"Purple Banner"
+],
+"purple_bed": [
+"26.1",
+"Purple Bed"
+],
+"purple_bundle": [
+"26.1",
+"Purple Bundle"
+],
+"purple_candle": [
+"26.1",
+"Purple Candle"
+],
+"purple_carpet": [
+"26.1",
+"Purple Carpet"
+],
+"purple_concrete": [
+"26.1",
+"Purple Concrete"
+],
+"purple_concrete_powder": [
+"26.1",
+"Purple Concrete Powder"
+],
+"purple_concrete_slab": [
+"26.3",
+"Purple Concrete Slab"
+],
+"purple_concrete_stairs": [
+"26.3",
+"Purple Concrete Stairs"
+],
+"purple_cushion": [
+"26.3",
+"Purple Cushion"
+],
+"purple_dye": [
+"26.1",
+"Purple Dye"
+],
+"purple_glazed_terracotta": [
+"26.1",
+"Purple Glazed Terracotta"
+],
+"purple_harness": [
+"26.1",
+"Purple Harness"
+],
+"purple_shulker_box": [
+"26.1",
+"Purple Shulker Box"
+],
+"purple_stained_glass": [
+"26.1",
+"Purple Stained Glass"
+],
+"purple_stained_glass_pane": [
+"26.1",
+"Purple Stained Glass Pane"
+],
+"purple_terracotta": [
+"26.1",
+"Purple Terracotta"
+],
+"purple_wool": [
+"26.1",
+"Purple Wool"
+],
+"purple_wool_slab": [
+"26.3",
+"Purple Wool Slab"
+],
+"purple_wool_stairs": [
+"26.3",
+"Purple Wool Stairs"
+],
+"purpur_block": [
+"26.1",
+"Purpur Block"
+],
+"purpur_pillar": [
+"26.1",
+"Purpur Pillar"
+],
+"purpur_slab": [
+"26.1",
+"Purpur Slab"
+],
+"purpur_stairs": [
+"26.1",
+"Purpur Stairs"
+],
+"quartz": [
+"26.1",
+"Nether Quartz"
+],
+"quartz_block": [
+"26.1",
+"Block of Quartz"
+],
+"quartz_bricks": [
+"26.1",
+"Quartz Bricks"
+],
+"quartz_pillar": [
+"26.1",
+"Quartz Pillar"
+],
+"quartz_slab": [
+"26.1",
+"Quartz Slab"
+],
+"quartz_stairs": [
+"26.1",
+"Quartz Stairs"
+],
+"rabbit": [
+"26.1",
+"Raw Rabbit"
+],
+"rabbit_foot": [
+"26.1",
+"Rabbit's Foot"
+],
+"rabbit_hide": [
+"26.1",
+"Rabbit Hide"
+],
+"rabbit_spawn_egg": [
+"26.1",
+"Rabbit Spawn Egg"
+],
+"rabbit_stew": [
+"26.1",
+"Rabbit Stew"
+],
+"rail": [
+"26.1",
+"Rail"
+],
+"raiser_armor_trim_smithing_template": [
+"26.1",
+"Raiser Armor Trim Smithing Template"
+],
+"ravager_spawn_egg": [
+"26.1",
+"Ravager Spawn Egg"
+],
+"raw_copper": [
+"26.1",
+"Raw Copper"
+],
+"raw_copper_block": [
+"26.1",
+"Block of Raw Copper"
+],
+"raw_gold": [
+"26.1",
+"Raw Gold"
+],
+"raw_gold_block": [
+"26.1",
+"Block of Raw Gold"
+],
+"raw_iron": [
+"26.1",
+"Raw Iron"
+],
+"raw_iron_block": [
+"26.1",
+"Block of Raw Iron"
+],
+"recovery_compass": [
+"26.1",
+"Recovery Compass"
+],
+"red_banner": [
+"26.1",
+"Red Banner"
+],
+"red_bed": [
+"26.1",
+"Red Bed"
+],
+"red_bundle": [
+"26.1",
+"Red Bundle"
+],
+"red_candle": [
+"26.1",
+"Red Candle"
+],
+"red_carpet": [
+"26.1",
+"Red Carpet"
+],
+"red_concrete": [
+"26.1",
+"Red Concrete"
+],
+"red_concrete_powder": [
+"26.1",
+"Red Concrete Powder"
+],
+"red_concrete_slab": [
+"26.3",
+"Red Concrete Slab"
+],
+"red_concrete_stairs": [
+"26.3",
+"Red Concrete Stairs"
+],
+"red_cushion": [
+"26.3",
+"Red Cushion"
+],
+"red_dye": [
+"26.1",
+"Red Dye"
+],
+"red_glazed_terracotta": [
+"26.1",
+"Red Glazed Terracotta"
+],
+"red_harness": [
+"26.1",
+"Red Harness"
+],
+"red_mushroom": [
+"26.1",
+"Red Mushroom"
+],
+"red_mushroom_block": [
+"26.1",
+"Red Mushroom Block"
+],
+"red_nether_brick_slab": [
+"26.1",
+"Red Nether Brick Slab"
+],
+"red_nether_brick_stairs": [
+"26.1",
+"Red Nether Brick Stairs"
+],
+"red_nether_brick_wall": [
+"26.1",
+"Red Nether Brick Wall"
+],
+"red_nether_bricks": [
+"26.1",
+"Red Nether Bricks"
+],
+"red_poplar_leaves": [
+"26.3",
+"Red Poplar Leaves"
+],
+"red_sand": [
+"26.1",
+"Red Sand"
+],
+"red_sandstone": [
+"26.1",
+"Red Sandstone"
+],
+"red_sandstone_slab": [
+"26.1",
+"Red Sandstone Slab"
+],
+"red_sandstone_stairs": [
+"26.1",
+"Red Sandstone Stairs"
+],
+"red_sandstone_wall": [
+"26.1",
+"Red Sandstone Wall"
+],
+"red_shrub": [
+"26.3",
+"Red Shrub"
+],
+"red_shulker_box": [
+"26.1",
+"Red Shulker Box"
+],
+"red_stained_glass": [
+"26.1",
+"Red Stained Glass"
+],
+"red_stained_glass_pane": [
+"26.1",
+"Red Stained Glass Pane"
+],
+"red_terracotta": [
+"26.1",
+"Red Terracotta"
+],
+"red_tulip": [
+"26.1",
+"Red Tulip"
+],
+"red_wool": [
+"26.1",
+"Red Wool"
+],
+"red_wool_slab": [
+"26.3",
+"Red Wool Slab"
+],
+"red_wool_stairs": [
+"26.3",
+"Red Wool Stairs"
+],
+"redstone": [
+"26.1",
+"Redstone Dust"
+],
+"redstone_block": [
+"26.1",
+"Block of Redstone"
+],
+"redstone_lamp": [
+"26.1",
+"Redstone Lamp"
+],
+"redstone_ore": [
+"26.1",
+"Redstone Ore"
+],
+"redstone_torch": [
+"26.1",
+"Redstone Torch"
+],
+"reinforced_deepslate": [
+"26.1",
+"Reinforced Deepslate"
+],
+"repeater": [
+"26.1",
+"Redstone Repeater"
+],
+"repeating_command_block": [
+"26.1",
+"Repeating Command Block"
+],
+"resin_block": [
+"26.1",
+"Block of Resin"
+],
+"resin_brick": [
+"26.1",
+"Resin Brick"
+],
+"resin_brick_slab": [
+"26.1",
+"Resin Brick Slab"
+],
+"resin_brick_stairs": [
+"26.1",
+"Resin Brick Stairs"
+],
+"resin_brick_wall": [
+"26.1",
+"Resin Brick Wall"
+],
+"resin_bricks": [
+"26.1",
+"Resin Bricks"
+],
+"resin_clump": [
+"26.1",
+"Resin Clump"
+],
+"respawn_anchor": [
+"26.1",
+"Respawn Anchor"
+],
+"rib_armor_trim_smithing_template": [
+"26.1",
+"Rib Armor Trim Smithing Template"
+],
+"rooted_dirt": [
+"26.1",
+"Rooted Dirt"
+],
+"rose_bush": [
+"26.1",
+"Rose Bush"
+],
+"rotten_flesh": [
+"26.1",
+"Rotten Flesh"
+],
+"saddle": [
+"26.1",
+"Saddle"
+],
+"salmon": [
+"26.1",
+"Raw Salmon"
+],
+"salmon_bucket": [
+"26.1",
+"Bucket of Salmon"
+],
+"salmon_spawn_egg": [
+"26.1",
+"Salmon Spawn Egg"
+],
+"sand": [
+"26.1",
+"Sand"
+],
+"sandstone": [
+"26.1",
+"Sandstone"
+],
+"sandstone_slab": [
+"26.1",
+"Sandstone Slab"
+],
+"sandstone_stairs": [
+"26.1",
+"Sandstone Stairs"
+],
+"sandstone_wall": [
+"26.1",
+"Sandstone Wall"
+],
+"savanna_village_map": [
+"26.3",
+"Savanna Village Map"
+],
+"scaffolding": [
+"26.1",
+"Scaffolding"
+],
+"scrape_pottery_sherd": [
+"26.1",
+"Scrape Pottery Sherd"
+],
+"sculk": [
+"26.1",
+"Sculk"
+],
+"sculk_catalyst": [
+"26.1",
+"Sculk Catalyst"
+],
+"sculk_sensor": [
+"26.1",
+"Sculk Sensor"
+],
+"sculk_shrieker": [
+"26.1",
+"Sculk Shrieker"
+],
+"sculk_vein": [
+"26.1",
+"Sculk Vein"
+],
+"sea_lantern": [
+"26.1",
+"Sea Lantern"
+],
+"sea_pickle": [
+"26.1",
+"Sea Pickle"
+],
+"seagrass": [
+"26.1",
+"Seagrass"
+],
+"sentry_armor_trim_smithing_template": [
+"26.1",
+"Sentry Armor Trim Smithing Template"
+],
+"shaper_armor_trim_smithing_template": [
+"26.1",
+"Shaper Armor Trim Smithing Template"
+],
+"sheaf_pottery_sherd": [
+"26.1",
+"Sheaf Pottery Sherd"
+],
+"shears": [
+"26.1",
+"Shears"
+],
+"sheep_spawn_egg": [
+"26.1",
+"Sheep Spawn Egg"
+],
+"shelf_mushroom": [
+"26.3",
+"Shelf Mushroom"
+],
+"shelter_pottery_sherd": [
+"26.1",
+"Shelter Pottery Sherd"
+],
+"shield": [
+"26.1",
+"Shield"
+],
+"short_dry_grass": [
+"26.1",
+"Short Dry Grass"
+],
+"short_grass": [
+"26.1",
+"Short Grass"
+],
+"shroomlight": [
+"26.1",
+"Shroomlight"
+],
+"shulker_box": [
+"26.1",
+"Shulker Box"
+],
+"shulker_shell": [
+"26.1",
+"Shulker Shell"
+],
+"shulker_spawn_egg": [
+"26.1",
+"Shulker Spawn Egg"
+],
+"silence_armor_trim_smithing_template": [
+"26.1",
+"Silence Armor Trim Smithing Template"
+],
+"silverfish_spawn_egg": [
+"26.1",
+"Silverfish Spawn Egg"
+],
+"skeleton_horse_spawn_egg": [
+"26.1",
+"Skeleton Horse Spawn Egg"
+],
+"skeleton_skull": [
+"26.1",
+"Skeleton Skull"
+],
+"skeleton_spawn_egg": [
+"26.1",
+"Skeleton Spawn Egg"
+],
+"skull_banner_pattern": [
+"26.1",
+"Skull Banner Pattern"
+],
+"skull_pottery_sherd": [
+"26.1",
+"Skull Pottery Sherd"
+],
+"slime_ball": [
+"26.1",
+"Slimeball"
+],
+"slime_block": [
+"26.1",
+"Slime Block"
+],
+"slime_spawn_egg": [
+"26.1",
+"Slime Spawn Egg"
+],
+"small_amethyst_bud": [
+"26.1",
+"Small Amethyst Bud"
+],
+"small_dripleaf": [
+"26.1",
+"Small Dripleaf"
+],
+"smithing_table": [
+"26.1",
+"Smithing Table"
+],
+"smoker": [
+"26.1",
+"Smoker"
+],
+"smooth_basalt": [
+"26.1",
+"Smooth Basalt"
+],
+"smooth_quartz": [
+"26.1",
+"Smooth Quartz Block"
+],
+"smooth_quartz_slab": [
+"26.1",
+"Smooth Quartz Slab"
+],
+"smooth_quartz_stairs": [
+"26.1",
+"Smooth Quartz Stairs"
+],
+"smooth_red_sandstone": [
+"26.1",
+"Smooth Red Sandstone"
+],
+"smooth_red_sandstone_slab": [
+"26.1",
+"Smooth Red Sandstone Slab"
+],
+"smooth_red_sandstone_stairs": [
+"26.1",
+"Smooth Red Sandstone Stairs"
+],
+"smooth_sandstone": [
+"26.1",
+"Smooth Sandstone"
+],
+"smooth_sandstone_slab": [
+"26.1",
+"Smooth Sandstone Slab"
+],
+"smooth_sandstone_stairs": [
+"26.1",
+"Smooth Sandstone Stairs"
+],
+"smooth_stone": [
+"26.1",
+"Smooth Stone"
+],
+"smooth_stone_slab": [
+"26.1",
+"Smooth Stone Slab"
+],
+"sniffer_egg": [
+"26.1",
+"Sniffer Egg"
+],
+"sniffer_spawn_egg": [
+"26.1",
+"Sniffer Spawn Egg"
+],
+"snort_pottery_sherd": [
+"26.1",
+"Snort Pottery Sherd"
+],
+"snout_armor_trim_smithing_template": [
+"26.1",
+"Snout Armor Trim Smithing Template"
+],
+"snow": [
+"26.1",
+"Snow"
+],
+"snow_block": [
+"26.1",
+"Snow Block"
+],
+"snow_brick_slab": [
+"26.4",
+"Snow Brick Slab"
+],
+"snow_brick_stairs": [
+"26.4",
+"Snow Brick Stairs"
+],
+"snow_brick_wall": [
+"26.4",
+"Snow Brick Wall"
+],
+"snow_bricks": [
+"26.4",
+"Snow Bricks"
+],
+"snow_golem_spawn_egg": [
+"26.1",
+"Snow Golem Spawn Egg"
+],
+"snowball": [
+"26.1",
+"Snowball"
+],
+"snowy_village_map": [
+"26.3",
+"Snowy Village Map"
+],
+"soul_campfire": [
+"26.1",
+"Soul Campfire"
+],
+"soul_lantern": [
+"26.1",
+"Soul Lantern"
+],
+"soul_sand": [
+"26.1",
+"Soul Sand"
+],
+"soul_soil": [
+"26.1",
+"Soul Soil"
+],
+"soul_torch": [
+"26.1",
+"Soul Torch"
+],
+"spawner": [
+"26.1",
+"Monster Spawner"
+],
+"spectral_arrow": [
+"26.1",
+"Spectral Arrow"
+],
+"spider_eye": [
+"26.1",
+"Spider Eye"
+],
+"spider_spawn_egg": [
+"26.1",
+"Spider Spawn Egg"
+],
+"spire_armor_trim_smithing_template": [
+"26.1",
+"Spire Armor Trim Smithing Template"
+],
+"splash_potion": [
+"26.1",
+"Splash Potion"
+],
+"sponge": [
+"26.1",
+"Sponge"
+],
+"spore_blossom": [
+"26.1",
+"Spore Blossom"
+],
+"spruce_boat": [
+"26.1",
+"Spruce Boat"
+],
+"spruce_button": [
+"26.1",
+"Spruce Button"
+],
+"spruce_chest_boat": [
+"26.1",
+"Spruce Boat with Chest"
+],
+"spruce_door": [
+"26.1",
+"Spruce Door"
+],
+"spruce_fence": [
+"26.1",
+"Spruce Fence"
+],
+"spruce_fence_gate": [
+"26.1",
+"Spruce Fence Gate"
+],
+"spruce_hanging_sign": [
+"26.1",
+"Spruce Hanging Sign"
+],
+"spruce_leaves": [
+"26.1",
+"Spruce Leaves"
+],
+"spruce_log": [
+"26.1",
+"Spruce Log"
+],
+"spruce_planks": [
+"26.1",
+"Spruce Planks"
+],
+"spruce_pressure_plate": [
+"26.1",
+"Spruce Pressure Plate"
+],
+"spruce_sapling": [
+"26.1",
+"Spruce Sapling"
+],
+"spruce_shelf": [
+"26.1",
+"Spruce Shelf"
+],
+"spruce_sign": [
+"26.1",
+"Spruce Sign"
+],
+"spruce_slab": [
+"26.1",
+"Spruce Slab"
+],
+"spruce_stairs": [
+"26.1",
+"Spruce Stairs"
+],
+"spruce_trapdoor": [
+"26.1",
+"Spruce Trapdoor"
+],
+"spruce_wood": [
+"26.1",
+"Spruce Wood"
+],
+"spyglass": [
+"26.1",
+"Spyglass"
+],
+"squid_spawn_egg": [
+"26.1",
+"Squid Spawn Egg"
+],
+"stick": [
+"26.1",
+"Stick"
+],
+"sticky_piston": [
+"26.1",
+"Sticky Piston"
+],
+"stone": [
+"26.1",
+"Stone"
+],
+"stone_axe": [
+"26.1",
+"Stone Axe"
+],
+"stone_brick_slab": [
+"26.1",
+"Stone Brick Slab"
+],
+"stone_brick_stairs": [
+"26.1",
+"Stone Brick Stairs"
+],
+"stone_brick_wall": [
+"26.1",
+"Stone Brick Wall"
+],
+"stone_bricks": [
+"26.1",
+"Stone Bricks"
+],
+"stone_button": [
+"26.1",
+"Stone Button"
+],
+"stone_hoe": [
+"26.1",
+"Stone Hoe"
+],
+"stone_pickaxe": [
+"26.1",
+"Stone Pickaxe"
+],
+"stone_pressure_plate": [
+"26.1",
+"Stone Pressure Plate"
+],
+"stone_shovel": [
+"26.1",
+"Stone Shovel"
+],
+"stone_slab": [
+"26.1",
+"Stone Slab"
+],
+"stone_spear": [
+"26.1",
+"Stone Spear"
+],
+"stone_stairs": [
+"26.1",
+"Stone Stairs"
+],
+"stone_sword": [
+"26.1",
+"Stone Sword"
+],
+"stonecutter": [
+"26.1",
+"Stonecutter"
+],
+"straw_bed": [
+"26.3",
+"Straw Bed"
+],
+"stray_spawn_egg": [
+"26.1",
+"Stray Spawn Egg"
+],
+"strider_spawn_egg": [
+"26.1",
+"Strider Spawn Egg"
+],
+"string": [
+"26.1",
+"String"
+],
+"stripped_acacia_log": [
+"26.1",
+"Stripped Acacia Log"
+],
+"stripped_acacia_wood": [
+"26.1",
+"Stripped Acacia Wood"
+],
+"stripped_bamboo_block": [
+"26.1",
+"Block of Stripped Bamboo"
+],
+"stripped_birch_log": [
+"26.1",
+"Stripped Birch Log"
+],
+"stripped_birch_wood": [
+"26.1",
+"Stripped Birch Wood"
+],
+"stripped_cherry_log": [
+"26.1",
+"Stripped Cherry Log"
+],
+"stripped_cherry_wood": [
+"26.1",
+"Stripped Cherry Wood"
+],
+"stripped_crimson_hyphae": [
+"26.1",
+"Stripped Crimson Hyphae"
+],
+"stripped_crimson_stem": [
+"26.1",
+"Stripped Crimson Stem"
+],
+"stripped_dark_oak_log": [
+"26.1",
+"Stripped Dark Oak Log"
+],
+"stripped_dark_oak_wood": [
+"26.1",
+"Stripped Dark Oak Wood"
+],
+"stripped_jungle_log": [
+"26.1",
+"Stripped Jungle Log"
+],
+"stripped_jungle_wood": [
+"26.1",
+"Stripped Jungle Wood"
+],
+"stripped_mangrove_log": [
+"26.1",
+"Stripped Mangrove Log"
+],
+"stripped_mangrove_wood": [
+"26.1",
+"Stripped Mangrove Wood"
+],
+"stripped_oak_log": [
+"26.1",
+"Stripped Oak Log"
+],
+"stripped_oak_wood": [
+"26.1",
+"Stripped Oak Wood"
+],
+"stripped_pale_oak_log": [
+"26.1",
+"Stripped Pale Oak Log"
+],
+"stripped_pale_oak_wood": [
+"26.1",
+"Stripped Pale Oak Wood"
+],
+"stripped_poplar_log": [
+"26.3",
+"Stripped Poplar Log"
+],
+"stripped_poplar_wood": [
+"26.3",
+"Stripped Poplar Wood"
+],
+"stripped_spruce_log": [
+"26.1",
+"Stripped Spruce Log"
+],
+"stripped_spruce_wood": [
+"26.1",
+"Stripped Spruce Wood"
+],
+"stripped_warped_hyphae": [
+"26.1",
+"Stripped Warped Hyphae"
+],
+"stripped_warped_stem": [
+"26.1",
+"Stripped Warped Stem"
+],
+"structure_block": [
+"26.1",
+"Structure Block"
+],
+"structure_void": [
+"26.1",
+"Structure Void"
+],
+"sugar": [
+"26.1",
+"Sugar"
+],
+"sugar_cane": [
+"26.1",
+"Sugar Cane"
+],
+"sulfur": [
+"26.2",
+"Sulfur"
+],
+"sulfur_brick_slab": [
+"26.2",
+"Sulfur Brick Slab"
+],
+"sulfur_brick_stairs": [
+"26.2",
+"Sulfur Brick Stairs"
+],
+"sulfur_brick_wall": [
+"26.2",
+"Sulfur Brick Wall"
+],
+"sulfur_bricks": [
+"26.2",
+"Sulfur Bricks"
+],
+"sulfur_cube_bucket": [
+"26.2",
+"Bucket of Sulfur Cube"
+],
+"sulfur_cube_spawn_egg": [
+"26.2",
+"Sulfur Cube Spawn Egg"
+],
+"sulfur_slab": [
+"26.2",
+"Sulfur Slab"
+],
+"sulfur_spike": [
+"26.2",
+"Sulfur Spike"
+],
+"sulfur_stairs": [
+"26.2",
+"Sulfur Stairs"
+],
+"sulfur_wall": [
+"26.2",
+"Sulfur Wall"
+],
+"sunflower": [
+"26.1",
+"Sunflower"
+],
+"suspicious_gravel": [
+"26.1",
+"Suspicious Gravel"
+],
+"suspicious_sand": [
+"26.1",
+"Suspicious Sand"
+],
+"suspicious_stew": [
+"26.1",
+"Suspicious Stew"
+],
+"swamp_hut_map": [
+"26.3",
+"Swamp Hut Map"
+],
+"sweet_berries": [
+"26.1",
+"Sweet Berries"
+],
+"tadpole_bucket": [
+"26.1",
+"Bucket of Tadpole"
+],
+"tadpole_spawn_egg": [
+"26.1",
+"Tadpole Spawn Egg"
+],
+"taiga_village_map": [
+"26.3",
+"Taiga Village Map"
+],
+"tall_dry_grass": [
+"26.1",
+"Tall Dry Grass"
+],
+"tall_grass": [
+"26.1",
+"Tall Grass"
+],
+"target": [
+"26.1",
+"Target"
+],
+"terracotta": [
+"26.1",
+"Terracotta"
+],
+"test_block": [
+"26.1",
+"Test Block"
+],
+"test_instance_block": [
+"26.1",
+"Test Instance Block"
+],
+"tide_armor_trim_smithing_template": [
+"26.1",
+"Tide Armor Trim Smithing Template"
+],
+"tinted_glass": [
+"26.1",
+"Tinted Glass"
+],
+"tipped_arrow": [
+"26.1",
+"Tipped Arrow"
+],
+"tnt": [
+"26.1",
+"TNT"
+],
+"tnt_minecart": [
+"26.1",
+"Minecart with TNT"
+],
+"torch": [
+"26.1",
+"Torch"
+],
+"torchflower": [
+"26.1",
+"Torchflower"
+],
+"torchflower_seeds": [
+"26.1",
+"Torchflower Seeds"
+],
+"totem_of_undying": [
+"26.1",
+"Totem of Undying"
+],
+"trader_llama_spawn_egg": [
+"26.1",
+"Trader Llama Spawn Egg"
+],
+"trapped_chest": [
+"26.1",
+"Trapped Chest"
+],
+"trial_key": [
+"26.1",
+"Trial Key"
+],
+"trial_spawner": [
+"26.1",
+"Trial Spawner"
+],
+"trident": [
+"26.1",
+"Trident"
+],
+"tripwire_hook": [
+"26.1",
+"Tripwire Hook"
+],
+"tropical_fish": [
+"26.1",
+"Tropical Fish"
+],
+"tropical_fish_bucket": [
+"26.1",
+"Bucket of Tropical Fish"
+],
+"tropical_fish_spawn_egg": [
+"26.1",
+"Tropical Fish Spawn Egg"
+],
+"tube_coral": [
+"26.1",
+"Tube Coral"
+],
+"tube_coral_block": [
+"26.1",
+"Tube Coral Block"
+],
+"tube_coral_fan": [
+"26.1",
+"Tube Coral Fan"
+],
+"tuff": [
+"26.1",
+"Tuff"
+],
+"tuff_brick_slab": [
+"26.1",
+"Tuff Brick Slab"
+],
+"tuff_brick_stairs": [
+"26.1",
+"Tuff Brick Stairs"
+],
+"tuff_brick_wall": [
+"26.1",
+"Tuff Brick Wall"
+],
+"tuff_bricks": [
+"26.1",
+"Tuff Bricks"
+],
+"tuff_slab": [
+"26.1",
+"Tuff Slab"
+],
+"tuff_stairs": [
+"26.1",
+"Tuff Stairs"
+],
+"tuff_wall": [
+"26.1",
+"Tuff Wall"
+],
+"turtle_egg": [
+"26.1",
+"Turtle Egg"
+],
+"turtle_helmet": [
+"26.1",
+"Turtle Shell"
+],
+"turtle_scute": [
+"26.1",
+"Turtle Scute"
+],
+"turtle_spawn_egg": [
+"26.1",
+"Turtle Spawn Egg"
+],
+"twisting_vines": [
+"26.1",
+"Twisting Vines"
+],
+"vault": [
+"26.1",
+"Vault"
+],
+"verdant_froglight": [
+"26.1",
+"Verdant Froglight"
+],
+"vex_armor_trim_smithing_template": [
+"26.1",
+"Vex Armor Trim Smithing Template"
+],
+"vex_spawn_egg": [
+"26.1",
+"Vex Spawn Egg"
+],
+"villager_spawn_egg": [
+"26.1",
+"Villager Spawn Egg"
+],
+"vindicator_spawn_egg": [
+"26.1",
+"Vindicator Spawn Egg"
+],
+"vine": [
+"26.1",
+"Vines"
+],
+"wandering_trader_spawn_egg": [
+"26.1",
+"Wandering Trader Spawn Egg"
+],
+"ward_armor_trim_smithing_template": [
+"26.1",
+"Ward Armor Trim Smithing Template"
+],
+"warden_spawn_egg": [
+"26.1",
+"Warden Spawn Egg"
+],
+"warm_ocean_ruins_map": [
+"26.3",
+"Warm Ocean Ruins Map"
+],
+"warped_button": [
+"26.1",
+"Warped Button"
+],
+"warped_door": [
+"26.1",
+"Warped Door"
+],
+"warped_fence": [
+"26.1",
+"Warped Fence"
+],
+"warped_fence_gate": [
+"26.1",
+"Warped Fence Gate"
+],
+"warped_fungus": [
+"26.1",
+"Warped Fungus"
+],
+"warped_fungus_on_a_stick": [
+"26.1",
+"Warped Fungus on a Stick"
+],
+"warped_hanging_sign": [
+"26.1",
+"Warped Hanging Sign"
+],
+"warped_hyphae": [
+"26.1",
+"Warped Hyphae"
+],
+"warped_nylium": [
+"26.1",
+"Warped Nylium"
+],
+"warped_planks": [
+"26.1",
+"Warped Planks"
+],
+"warped_pressure_plate": [
+"26.1",
+"Warped Pressure Plate"
+],
+"warped_roots": [
+"26.1",
+"Warped Roots"
+],
+"warped_shelf": [
+"26.1",
+"Warped Shelf"
+],
+"warped_sign": [
+"26.1",
+"Warped Sign"
+],
+"warped_slab": [
+"26.1",
+"Warped Slab"
+],
+"warped_stairs": [
+"26.1",
+"Warped Stairs"
+],
+"warped_stem": [
+"26.1",
+"Warped Stem"
+],
+"warped_trapdoor": [
+"26.1",
+"Warped Trapdoor"
+],
+"warped_wart_block": [
+"26.1",
+"Warped Wart Block"
+],
+"water_bucket": [
+"26.1",
+"Water Bucket"
+],
+"waxed_chiseled_copper": [
+"26.1",
+"Waxed Chiseled Copper"
+],
+"waxed_copper_bars": [
+"26.1",
+"Waxed Copper Bars"
+],
+"waxed_copper_block": [
+"26.1",
+"Waxed Block of Copper"
+],
+"waxed_copper_bulb": [
+"26.1",
+"Waxed Copper Bulb"
+],
+"waxed_copper_chain": [
+"26.1",
+"Waxed Copper Chain"
+],
+"waxed_copper_chest": [
+"26.1",
+"Waxed Copper Chest"
+],
+"waxed_copper_door": [
+"26.1",
+"Waxed Copper Door"
+],
+"waxed_copper_golem_statue": [
+"26.1",
+"Waxed Copper Golem Statue"
+],
+"waxed_copper_grate": [
+"26.1",
+"Waxed Copper Grate"
+],
+"waxed_copper_lantern": [
+"26.1",
+"Waxed Copper Lantern"
+],
+"waxed_copper_trapdoor": [
+"26.1",
+"Waxed Copper Trapdoor"
+],
+"waxed_cut_copper": [
+"26.1",
+"Waxed Cut Copper"
+],
+"waxed_cut_copper_slab": [
+"26.1",
+"Waxed Cut Copper Slab"
+],
+"waxed_cut_copper_stairs": [
+"26.1",
+"Waxed Cut Copper Stairs"
+],
+"waxed_exposed_chiseled_copper": [
+"26.1",
+"Waxed Exposed Chiseled Copper"
+],
+"waxed_exposed_copper": [
+"26.1",
+"Waxed Exposed Copper"
+],
+"waxed_exposed_copper_bars": [
+"26.1",
+"Waxed Exposed Copper Bars"
+],
+"waxed_exposed_copper_bulb": [
+"26.1",
+"Waxed Exposed Copper Bulb"
+],
+"waxed_exposed_copper_chain": [
+"26.1",
+"Waxed Exposed Copper Chain"
+],
+"waxed_exposed_copper_chest": [
+"26.1",
+"Waxed Exposed Copper Chest"
+],
+"waxed_exposed_copper_door": [
+"26.1",
+"Waxed Exposed Copper Door"
+],
+"waxed_exposed_copper_golem_statue": [
+"26.1",
+"Waxed Exposed Copper Golem Statue"
+],
+"waxed_exposed_copper_grate": [
+"26.1",
+"Waxed Exposed Copper Grate"
+],
+"waxed_exposed_copper_lantern": [
+"26.1",
+"Waxed Exposed Copper Lantern"
+],
+"waxed_exposed_copper_trapdoor": [
+"26.1",
+"Waxed Exposed Copper Trapdoor"
+],
+"waxed_exposed_cut_copper": [
+"26.1",
+"Waxed Exposed Cut Copper"
+],
+"waxed_exposed_cut_copper_slab": [
+"26.1",
+"Waxed Exposed Cut Copper Slab"
+],
+"waxed_exposed_cut_copper_stairs": [
+"26.1",
+"Waxed Exposed Cut Copper Stairs"
+],
+"waxed_exposed_lightning_rod": [
+"26.1",
+"Waxed Exposed Lightning Rod"
+],
+"waxed_lightning_rod": [
+"26.1",
+"Waxed Lightning Rod"
+],
+"waxed_oxidized_chiseled_copper": [
+"26.1",
+"Waxed Oxidized Chiseled Copper"
+],
+"waxed_oxidized_copper": [
+"26.1",
+"Waxed Oxidized Copper"
+],
+"waxed_oxidized_copper_bars": [
+"26.1",
+"Waxed Oxidized Copper Bars"
+],
+"waxed_oxidized_copper_bulb": [
+"26.1",
+"Waxed Oxidized Copper Bulb"
+],
+"waxed_oxidized_copper_chain": [
+"26.1",
+"Waxed Oxidized Copper Chain"
+],
+"waxed_oxidized_copper_chest": [
+"26.1",
+"Waxed Oxidized Copper Chest"
+],
+"waxed_oxidized_copper_door": [
+"26.1",
+"Waxed Oxidized Copper Door"
+],
+"waxed_oxidized_copper_golem_statue": [
+"26.1",
+"Waxed Oxidized Copper Golem Statue"
+],
+"waxed_oxidized_copper_grate": [
+"26.1",
+"Waxed Oxidized Copper Grate"
+],
+"waxed_oxidized_copper_lantern": [
+"26.1",
+"Waxed Oxidized Copper Lantern"
+],
+"waxed_oxidized_copper_trapdoor": [
+"26.1",
+"Waxed Oxidized Copper Trapdoor"
+],
+"waxed_oxidized_cut_copper": [
+"26.1",
+"Waxed Oxidized Cut Copper"
+],
+"waxed_oxidized_cut_copper_slab": [
+"26.1",
+"Waxed Oxidized Cut Copper Slab"
+],
+"waxed_oxidized_cut_copper_stairs": [
+"26.1",
+"Waxed Oxidized Cut Copper Stairs"
+],
+"waxed_oxidized_lightning_rod": [
+"26.1",
+"Waxed Oxidized Lightning Rod"
+],
+"waxed_weathered_chiseled_copper": [
+"26.1",
+"Waxed Weathered Chiseled Copper"
+],
+"waxed_weathered_copper": [
+"26.1",
+"Waxed Weathered Copper"
+],
+"waxed_weathered_copper_bars": [
+"26.1",
+"Waxed Weathered Copper Bars"
+],
+"waxed_weathered_copper_bulb": [
+"26.1",
+"Waxed Weathered Copper Bulb"
+],
+"waxed_weathered_copper_chain": [
+"26.1",
+"Waxed Weathered Copper Chain"
+],
+"waxed_weathered_copper_chest": [
+"26.1",
+"Waxed Weathered Copper Chest"
+],
+"waxed_weathered_copper_door": [
+"26.1",
+"Waxed Weathered Copper Door"
+],
+"waxed_weathered_copper_golem_statue": [
+"26.1",
+"Waxed Weathered Copper Golem Statue"
+],
+"waxed_weathered_copper_grate": [
+"26.1",
+"Waxed Weathered Copper Grate"
+],
+"waxed_weathered_copper_lantern": [
+"26.1",
+"Waxed Weathered Copper Lantern"
+],
+"waxed_weathered_copper_trapdoor": [
+"26.1",
+"Waxed Weathered Copper Trapdoor"
+],
+"waxed_weathered_cut_copper": [
+"26.1",
+"Waxed Weathered Cut Copper"
+],
+"waxed_weathered_cut_copper_slab": [
+"26.1",
+"Waxed Weathered Cut Copper Slab"
+],
+"waxed_weathered_cut_copper_stairs": [
+"26.1",
+"Waxed Weathered Cut Copper Stairs"
+],
+"waxed_weathered_lightning_rod": [
+"26.1",
+"Waxed Weathered Lightning Rod"
+],
+"wayfinder_armor_trim_smithing_template": [
+"26.1",
+"Wayfinder Armor Trim Smithing Template"
+],
+"weathered_chiseled_copper": [
+"26.1",
+"Weathered Chiseled Copper"
+],
+"weathered_copper": [
+"26.1",
+"Weathered Copper"
+],
+"weathered_copper_bars": [
+"26.1",
+"Weathered Copper Bars"
+],
+"weathered_copper_bulb": [
+"26.1",
+"Weathered Copper Bulb"
+],
+"weathered_copper_chain": [
+"26.1",
+"Weathered Copper Chain"
+],
+"weathered_copper_chest": [
+"26.1",
+"Weathered Copper Chest"
+],
+"weathered_copper_door": [
+"26.1",
+"Weathered Copper Door"
+],
+"weathered_copper_golem_statue": [
+"26.1",
+"Weathered Copper Golem Statue"
+],
+"weathered_copper_grate": [
+"26.1",
+"Weathered Copper Grate"
+],
+"weathered_copper_lantern": [
+"26.1",
+"Weathered Copper Lantern"
+],
+"weathered_copper_trapdoor": [
+"26.1",
+"Weathered Copper Trapdoor"
+],
+"weathered_cut_copper": [
+"26.1",
+"Weathered Cut Copper"
+],
+"weathered_cut_copper_slab": [
+"26.1",
+"Weathered Cut Copper Slab"
+],
+"weathered_cut_copper_stairs": [
+"26.1",
+"Weathered Cut Copper Stairs"
+],
+"weathered_lightning_rod": [
+"26.1",
+"Weathered Lightning Rod"
+],
+"weeping_vines": [
+"26.1",
+"Weeping Vines"
+],
+"wet_sponge": [
+"26.1",
+"Wet Sponge"
+],
+"wheat": [
+"26.1",
+"Wheat"
+],
+"wheat_seeds": [
+"26.1",
+"Wheat Seeds"
+],
+"white_banner": [
+"26.1",
+"White Banner"
+],
+"white_bed": [
+"26.1",
+"White Bed"
+],
+"white_bundle": [
+"26.1",
+"White Bundle"
+],
+"white_candle": [
+"26.1",
+"White Candle"
+],
+"white_carpet": [
+"26.1",
+"White Carpet"
+],
+"white_concrete": [
+"26.1",
+"White Concrete"
+],
+"white_concrete_powder": [
+"26.1",
+"White Concrete Powder"
+],
+"white_concrete_slab": [
+"26.3",
+"White Concrete Slab"
+],
+"white_concrete_stairs": [
+"26.3",
+"White Concrete Stairs"
+],
+"white_cushion": [
+"26.3",
+"White Cushion"
+],
+"white_dye": [
+"26.1",
+"White Dye"
+],
+"white_glazed_terracotta": [
+"26.1",
+"White Glazed Terracotta"
+],
+"white_harness": [
+"26.1",
+"White Harness"
+],
+"white_shulker_box": [
+"26.1",
+"White Shulker Box"
+],
+"white_stained_glass": [
+"26.1",
+"White Stained Glass"
+],
+"white_stained_glass_pane": [
+"26.1",
+"White Stained Glass Pane"
+],
+"white_terracotta": [
+"26.1",
+"White Terracotta"
+],
+"white_tulip": [
+"26.1",
+"White Tulip"
+],
+"white_wool": [
+"26.1",
+"White Wool"
+],
+"white_wool_slab": [
+"26.3",
+"White Wool Slab"
+],
+"white_wool_stairs": [
+"26.3",
+"White Wool Stairs"
+],
+"wild_armor_trim_smithing_template": [
+"26.1",
+"Wild Armor Trim Smithing Template"
+],
+"wildflowers": [
+"26.1",
+"Wildflowers"
+],
+"wind_charge": [
+"26.1",
+"Wind Charge"
+],
+"witch_spawn_egg": [
+"26.1",
+"Witch Spawn Egg"
+],
+"wither_rose": [
+"26.1",
+"Wither Rose"
+],
+"wither_skeleton_skull": [
+"26.1",
+"Wither Skeleton Skull"
+],
+"wither_skeleton_spawn_egg": [
+"26.1",
+"Wither Skeleton Spawn Egg"
+],
+"wither_spawn_egg": [
+"26.1",
+"Wither Spawn Egg"
+],
+"wolf_armor": [
+"26.1",
+"Wolf Armor"
+],
+"wolf_spawn_egg": [
+"26.1",
+"Wolf Spawn Egg"
+],
+"wooden_axe": [
+"26.1",
+"Wooden Axe"
+],
+"wooden_hoe": [
+"26.1",
+"Wooden Hoe"
+],
+"wooden_pickaxe": [
+"26.1",
+"Wooden Pickaxe"
+],
+"wooden_shovel": [
+"26.1",
+"Wooden Shovel"
+],
+"wooden_spear": [
+"26.1",
+"Wooden Spear"
+],
+"wooden_sword": [
+"26.1",
+"Wooden Sword"
+],
+"woodland_mansion_map": [
+"26.3",
+"Woodland Mansion Map"
+],
+"writable_book": [
+"26.1",
+"Book and Quill"
+],
+"written_book": [
+"26.1",
+"Written Book"
+],
+"yellow_banner": [
+"26.1",
+"Yellow Banner"
+],
+"yellow_bed": [
+"26.1",
+"Yellow Bed"
+],
+"yellow_bundle": [
+"26.1",
+"Yellow Bundle"
+],
+"yellow_candle": [
+"26.1",
+"Yellow Candle"
+],
+"yellow_carpet": [
+"26.1",
+"Yellow Carpet"
+],
+"yellow_concrete": [
+"26.1",
+"Yellow Concrete"
+],
+"yellow_concrete_powder": [
+"26.1",
+"Yellow Concrete Powder"
+],
+"yellow_concrete_slab": [
+"26.3",
+"Yellow Concrete Slab"
+],
+"yellow_concrete_stairs": [
+"26.3",
+"Yellow Concrete Stairs"
+],
+"yellow_cushion": [
+"26.3",
+"Yellow Cushion"
+],
+"yellow_dye": [
+"26.1",
+"Yellow Dye"
+],
+"yellow_glazed_terracotta": [
+"26.1",
+"Yellow Glazed Terracotta"
+],
+"yellow_harness": [
+"26.1",
+"Yellow Harness"
+],
+"yellow_poplar_leaves": [
+"26.3",
+"Yellow Poplar Leaves"
+],
+"yellow_shulker_box": [
+"26.1",
+"Yellow Shulker Box"
+],
+"yellow_stained_glass": [
+"26.1",
+"Yellow Stained Glass"
+],
+"yellow_stained_glass_pane": [
+"26.1",
+"Yellow Stained Glass Pane"
+],
+"yellow_terracotta": [
+"26.1",
+"Yellow Terracotta"
+],
+"yellow_wool": [
+"26.1",
+"Yellow Wool"
+],
+"yellow_wool_slab": [
+"26.3",
+"Yellow Wool Slab"
+],
+"yellow_wool_stairs": [
+"26.3",
+"Yellow Wool Stairs"
+],
+"zoglin_spawn_egg": [
+"26.1",
+"Zoglin Spawn Egg"
+],
+"zombie_head": [
+"26.1",
+"Zombie Head"
+],
+"zombie_horse_spawn_egg": [
+"26.1",
+"Zombie Horse Spawn Egg"
+],
+"zombie_nautilus_spawn_egg": [
+"26.1",
+"Zombie Nautilus Spawn Egg"
+],
+"zombie_spawn_egg": [
+"26.1",
+"Zombie Spawn Egg"
+],
+"zombie_villager_spawn_egg": [
+"26.1",
+"Zombie Villager Spawn Egg"
+],
+"zombified_piglin_spawn_egg": [
+"26.1",
+"Zombified Piglin Spawn Egg"
 ]
+},
+"potions": {
+"awkward": [
+"26.1",
+"Awkward Potion"
+],
+"fire_resistance": [
+"26.1",
+"Potion of Fire Resistance"
+],
+"freezing": [
+"26.4",
+"Potion of Freezing"
+],
+"harming": [
+"26.1",
+"Potion of Harming"
+],
+"healing": [
+"26.1",
+"Potion of Healing"
+],
+"infested": [
+"26.1",
+"Potion of Infestation"
+],
+"invisibility": [
+"26.1",
+"Potion of Invisibility"
+],
+"leaping": [
+"26.1",
+"Potion of Leaping"
+],
+"levitation": [
+"26.4",
+"Potion of Levitation"
+],
+"long_fire_resistance": [
+"26.1",
+"Potion of Fire Resistance (lasts longer)"
+],
+"long_freezing": [
+"26.4",
+"Potion of Freezing (lasts longer)"
+],
+"long_invisibility": [
+"26.1",
+"Potion of Invisibility (lasts longer)"
+],
+"long_leaping": [
+"26.1",
+"Potion of Leaping (lasts longer)"
+],
+"long_night_vision": [
+"26.1",
+"Potion of Night Vision (lasts longer)"
+],
+"long_poison": [
+"26.1",
+"Potion of Poison (lasts longer)"
+],
+"long_regeneration": [
+"26.1",
+"Potion of Regeneration (lasts longer)"
+],
+"long_slow_falling": [
+"26.1",
+"Potion of Slow Falling (lasts longer)"
+],
+"long_slowness": [
+"26.1",
+"Potion of Slowness (lasts longer)"
+],
+"long_strength": [
+"26.1",
+"Potion of Strength (lasts longer)"
+],
+"long_swiftness": [
+"26.1",
+"Potion of Swiftness (lasts longer)"
+],
+"long_turtle_master": [
+"26.1",
+"Potion of the Turtle Master (lasts longer)"
+],
+"long_water_breathing": [
+"26.1",
+"Potion of Water Breathing (lasts longer)"
+],
+"long_weakness": [
+"26.1",
+"Potion of Weakness (lasts longer)"
+],
+"luck": [
+"26.1",
+"Potion of Luck"
+],
+"mundane": [
+"26.1",
+"Mundane Potion"
+],
+"night_vision": [
+"26.1",
+"Potion of Night Vision"
+],
+"oozing": [
+"26.1",
+"Potion of Oozing"
+],
+"poison": [
+"26.1",
+"Potion of Poison"
+],
+"regeneration": [
+"26.1",
+"Potion of Regeneration"
+],
+"slow_falling": [
+"26.1",
+"Potion of Slow Falling"
+],
+"slowness": [
+"26.1",
+"Potion of Slowness"
+],
+"strength": [
+"26.1",
+"Potion of Strength"
+],
+"strong_harming": [
+"26.1",
+"Potion of Harming (stronger)"
+],
+"strong_healing": [
+"26.1",
+"Potion of Healing (stronger)"
+],
+"strong_leaping": [
+"26.1",
+"Potion of Leaping (stronger)"
+],
+"strong_poison": [
+"26.1",
+"Potion of Poison (stronger)"
+],
+"strong_regeneration": [
+"26.1",
+"Potion of Regeneration (stronger)"
+],
+"strong_slowness": [
+"26.1",
+"Potion of Slowness (stronger)"
+],
+"strong_strength": [
+"26.1",
+"Potion of Strength (stronger)"
+],
+"strong_swiftness": [
+"26.1",
+"Potion of Swiftness (stronger)"
+],
+"strong_turtle_master": [
+"26.1",
+"Potion of the Turtle Master (stronger)"
+],
+"swiftness": [
+"26.1",
+"Potion of Swiftness"
+],
+"thick": [
+"26.1",
+"Thick Potion"
+],
+"turtle_master": [
+"26.1",
+"Potion of the Turtle Master"
+],
+"water": [
+"26.1",
+"Water Bottle"
+],
+"water_breathing": [
+"26.1",
+"Potion of Water Breathing"
+],
+"weakness": [
+"26.1",
+"Potion of Weakness"
+],
+"weaving": [
+"26.1",
+"Potion of Weaving"
+],
+"wind_charged": [
+"26.1",
+"Potion of Wind Charging"
+]
+}
+}

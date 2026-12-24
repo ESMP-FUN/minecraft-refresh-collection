@@ -3,9 +3,8 @@
   "folder": "strongholds",
   "name": "Strongholds",
   "description": "New Strongholds to uncover and conquer.",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "mod_id": "strongholds",
   "modrinth_id": "tA5fSlQx",
-  "logo": "strongholds_pack.png",
   "kind": "data+resource"
 }

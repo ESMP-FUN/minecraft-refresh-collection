@@ -3,6 +3,11 @@
   "folder": "golems refreshed",
   "name": "Golems Refreshed",
   "description": "New looks for Iron Golems and Snow Golems.",
-  "version": "3.0",
-  "kind": "resource"
+  "version": "3.0.1",
+  "modrinth_id": "ZVIAMFMV",
+  "kind": "resource",
+  "optional_dependencies": {
+    "Entity Model Features": "4I1XuqiY",
+    "Entity Texture Features": "BVzZfTc1"
+  }
 }

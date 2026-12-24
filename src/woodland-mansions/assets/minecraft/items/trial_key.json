@@ -11,7 +11,7 @@
           "model": "minecraft:item/stronghold_key"
         }
       },
-       {
+      {
         "when": "Mansion Key",
         "model": {
           "type": "minecraft:model",

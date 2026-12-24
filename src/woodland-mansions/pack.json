@@ -3,9 +3,8 @@
   "folder": "woodland mansions",
   "name": "Woodland Mansions",
   "description": "New Mansions to explore and traverse.",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "mod_id": "woodland_mansions",
   "modrinth_id": "z4NIOLjI",
-  "logo": "woodland-mansions_pack.png",
   "kind": "data+resource"
 }

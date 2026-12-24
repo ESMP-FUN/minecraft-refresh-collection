@@ -15,7 +15,7 @@ This resource pack completely refreshes most Hostile mobs with brand new designs
 
 ## What's been done
 
-- Works on **Minecraft 26.2, 26.3, 26.4 and 26.4.1** from one download
+- Works on **every Minecraft version from 26.1 to 26.4.1** from one download
 - Fixed MANY things that were broken or not behaving as intended
 - A resource pack you simply switch on. It needs **Entity Model Features (EMF)** or **OptiFine**: many of the new mob skins are drawn for reshaped mob bodies and look scrambled without one of them
 

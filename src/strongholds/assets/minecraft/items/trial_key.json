@@ -10,6 +10,13 @@
           "type": "minecraft:model",
           "model": "minecraft:item/stronghold_key"
         }
+      },
+      {
+        "when": "Mansion Key",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/mansion_key"
+        }
       }
     ],
     "fallback": {

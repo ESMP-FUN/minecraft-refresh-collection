@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4.2 - 2026-12-25
+- Also works on Minecraft 26.1, 26.1.1 and 26.1.2 now. One download for every version from 26.1 to 26.4.1
+- New loot editor: a small page that opens in your browser on Windows, Linux and Mac, with nothing to install. Open the pack in it, change the loot, save. It replaces Build-Loot.exe and the settings files
+- The mod version for Fabric and Quilt no longer needs a part of Fabric API that is on its way out
+- The game now shows what the pack is in the list of data packs, and the download is smaller
+
 ## v1.4.1 - 2026-12-23
 - Works on Minecraft 26.4 and 26.4.1. The same download still works on the older versions
 - Opening an armorer's chest no longer fills the server console with "Couldn't set damage of loot item" warnings. The loot itself is the same

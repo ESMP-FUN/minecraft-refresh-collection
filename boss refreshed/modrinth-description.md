@@ -19,7 +19,7 @@ New looks for the **Ender Dragon**, the **Wither**, the **Warden** and the **Eld
 
 ## What's been done
 
-- Works on **Minecraft 26.2, 26.3, 26.4 and 26.4.1** from one download
+- Works on **every Minecraft version from 26.1 to 26.4.1** from one download
 - Fixed MANY things that were broken or not behaving as intended
 - Works on any Minecraft launcher - it is a plain resource pack, no mod loader needed
 
@@ -29,7 +29,7 @@ Drop the `.zip` into your `resourcepacks` folder, then turn it on in **Options >
 
 **Want the custom body shapes too?** The pack also carries a set of optional model files. 
 
-To see the reshaped mobs as well, use **OptiFine** or **Entity Model Features (EMF)** if you are on Fabric.
+To see the reshaped mobs as well, use **OptiFine** or **Entity Model Features (EMF)** on Fabric or NeoForge.
 
 ## Credits
 

@@ -1,0 +1,29 @@
+name: Add Minecraft version
+
+# For a new Minecraft version that the packs already work on. It is added to the
+# newest version of each pack on Modrinth, without a new release.
+on:
+  workflow_dispatch:
+    inputs:
+      versions:
+        description: Minecraft versions to add, for example 26.4.2
+        required: true
+      packs:
+        description: Packs to change, for example strongholds (empty means all of them)
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Add to Modrinth
+        run: python3 tools/release.py add-minecraft "$VERSIONS" $PACKS
+        env:
+          VERSIONS: ${{ inputs.versions }}
+          PACKS: ${{ inputs.packs }}
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}

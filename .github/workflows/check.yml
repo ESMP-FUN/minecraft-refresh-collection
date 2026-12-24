@@ -1,0 +1,24 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Packs
+        run: python3 tools/check.py --archives
+
+      - name: Loot editor
+        run: |
+          python3 tools/build_editor.py --check
+          node tools/test_editor.mjs

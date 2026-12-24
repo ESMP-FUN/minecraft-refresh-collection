@@ -11,7 +11,7 @@
           "model": "minecraft:item/dragon_key"
         }
       },
-       {
+      {
         "when": "Ravager Key",
         "model": {
           "type": "minecraft:model",
