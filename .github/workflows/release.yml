@@ -29,6 +29,7 @@ jobs:
             grand-capitals) PROJECT_ID=ZvQgzPPs ;;
             mobs-refreshed) PROJECT_ID=95sf3rN0 ;;
             boss-refreshed) PROJECT_ID=fwQ9d5ra ;;
+            golems-refreshed) PROJECT_ID=ZVIAMFMV ;;
             *) echo "No Modrinth project for '$SLUG'"; exit 1 ;;
           esac
           python3 - "$SLUG" "$VERSION" >> "$GITHUB_ENV" <<'PY'
@@ -112,6 +113,8 @@ jobs:
               "${FORM[@]}"
           }
           export TYPE
+          # The resource packs need 26.2 or newer.
+          [ "$KIND" = resource ] && MC_VERSIONS="${MC_VERSIONS#26.1 26.1.1 26.1.2 }"
           STEM="$FOLDER/$SLUG-v$VERSION-mc26.4"
           if [ "$KIND" = resource ]; then
             # The main zip comes first, so it is the primary file.

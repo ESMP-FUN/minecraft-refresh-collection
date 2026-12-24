@@ -26,8 +26,9 @@ These change how mobs look. Drop the `.zip` into your `resourcepacks` folder and
 |---|---|---|
 | [Boss Refreshed](./boss%20refreshed) | New looks for the Ender Dragon, Wither, Warden & Elder Guardian | ✅ 26.2 to 26.4.1 |
 | [Mobs Refreshed](./mobs%20refreshed) | New looks for the hostile mobs | ✅ 26.2 to 26.4.1 |
+| [Golems Refreshed](./golems%20refreshed) | 27 new looks for Iron Golems and Snow Golems, by biome and by name tag | ✅ 26.2 to 26.4.1 |
 
-Each resource pack also carries optional model files for reshaped mob bodies. The reshaped bodies need **OptiFine**, or **Entity Model Features (EMF)** on Fabric or NeoForge. Mobs Refreshed needs one of the two: many of its skins are drawn for the reshaped bodies and look scrambled in plain Minecraft.
+Each resource pack also carries optional model files for reshaped mob bodies. The reshaped bodies need **OptiFine**, or **Entity Model Features (EMF)** on Fabric or NeoForge. Mobs Refreshed and Golems Refreshed need one of the two: many of their skins are drawn for the reshaped bodies and look scrambled in plain Minecraft. With EMF, Golems Refreshed also needs **Entity Texture Features (ETF)**.
 
 Mobs Refreshed comes as two files. Pick `mobs-refreshed-v...zip` if you use the **Fresh Animations** pack (it makes the mobs move, and needs EMF or OptiFine), and put Mobs Refreshed above it. Pick `mobs-refreshed-no-fa-v...zip` if you don't.
 
