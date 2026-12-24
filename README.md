@@ -1,88 +1,138 @@
 # Minecraft Refresh Collection
 
-Improved & optimised derivatives of abandoned Minecraft data packs, mods & resource packs, reworked for current versions of Minecraft.
+Data packs and resource packs that were abandoned by their author, fixed up and
+kept working on current Minecraft. Every download works on 26.2, 26.3, 26.4 and
+26.4.1.
 
-Every project here started as a data pack by **[lukidonu](https://modrinth.com/user/lukidonu)**, who has [discontinued all of their projects](https://www.curseforge.com/members/lukidon/projects) (*"Projects are discontinued #RIP"*). I tried to contact the author without success. Across several updates these have been substantially reworked — bug fixes, new features and optimisation — to the point that they now carry more added code than the originals, so they're best described as improved derivatives rather than straight re-releases.
+The originals were made by [lukidonu](https://modrinth.com/user/lukidonu), who
+[stopped working on all of them](https://www.curseforge.com/members/lukidon/projects)
+("Projects are discontinued #RIP"). I tried to get in touch and never heard back.
+By now I've added more to these packs than was in them to begin with.
 
-> **Based on originals by:** [lukidonu](https://modrinth.com/user/lukidonu) &nbsp;•&nbsp; **Reworked & extended by:** [darkstarworks](https://modrinth.com/user/darkstarworks)
->
-> **Are you lukidonu?** Please reach out — darkstarworks@gmail.com. Happy to hand a project back or take it down on request.
+**Are you lukidonu?** Mail me at darkstarworks@gmail.com. I'll hand a project
+back or take it down if you ask.
 
-## Projects
+## Data packs
 
-| Project | What it does | Status |
+These change the structures in your world.
+
+| Pack | What you get |
+|---|---|
+| [Crazy Chambers](./crazy%20chambers) | Bigger Trial Chambers with more variety |
+| [Woodland Mansions](./woodland%20mansions) | Larger, rebuilt Woodland Mansions |
+| [Grand Capitals](./grand%20capitals) | Rebuilt villages and illager structures |
+| [Strongholds](./strongholds) | Bigger, more dangerous Strongholds |
+| [Ancient Cities](./ancient%20cities) | New Ancient Cities to get lost in |
+
+Each folder has the same pack in two forms:
+
+* The `.zip` goes in your world's `datapacks` folder.
+* The `.jar` goes in your `mods` folder, for Fabric, Forge, NeoForge or Quilt.
+  There's no code in it, only the data pack.
+
+Use one or the other, not both.
+
+## Resource packs
+
+These change how mobs look. Put the `.zip` in your `resourcepacks` folder and
+turn it on in **Options > Resource Packs**.
+
+| Pack | What you get | Needs |
 |---|---|---|
-| [Crazy Chambers](./crazy%20chambers) | Bigger, more varied Trial Chambers | ✅ 26.2 to 26.4.1 (data pack + mod) |
-| [Woodland Mansions](./woodland%20mansions) | Larger, reimagined Woodland Mansions | ✅ 26.2 to 26.4.1 (data pack + mod) |
-| [Grand Capitals](./grand%20capitals) | Rebuilt villages & illager structures | ✅ 26.2 to 26.4.1 (data pack + mod) |
-| [Strongholds](./strongholds) | Bigger, more dangerous Strongholds | ✅ 26.2 to 26.4.1 (data pack + mod) |
-| [Ancient Cities](./ancient%20cities) | New Ancient Cities to be lost in | ✅ 26.2 to 26.4.1 (data pack + mod) |
+| [Boss Refreshed](./boss%20refreshed) | New Ender Dragon, Wither, Warden and Elder Guardian | Nothing, but the new body shapes only show with EMF or OptiFine |
+| [Mobs Refreshed](./mobs%20refreshed) | New looks for the hostile mobs | EMF or OptiFine |
+| [Golems Refreshed](./golems%20refreshed) | 27 Iron and Snow Golems, by biome and by name tag | EMF with ETF, or OptiFine |
 
-### Resource packs
+EMF is Entity Model Features and ETF is Entity Texture Features, both for Fabric
+and NeoForge. Without them (or OptiFine), many of the mobs and golems look
+scrambled, because their skins are drawn for a different body.
 
-These change how mobs look. Drop the `.zip` into your `resourcepacks` folder and turn it on in **Options > Resource Packs**.
+Mobs Refreshed has two downloads:
 
-| Project | What it does | Status |
-|---|---|---|
-| [Boss Refreshed](./boss%20refreshed) | New looks for the Ender Dragon, Wither, Warden & Elder Guardian | ✅ 26.2 to 26.4.1 |
-| [Mobs Refreshed](./mobs%20refreshed) | New looks for the hostile mobs | ✅ 26.2 to 26.4.1 |
-| [Golems Refreshed](./golems%20refreshed) | 27 new looks for Iron Golems and Snow Golems, by biome and by name tag | ✅ 26.2 to 26.4.1 |
+* `mobs-refreshed-v...zip` if you use the Fresh Animations pack. Put Mobs
+  Refreshed above it in the list.
+* `mobs-refreshed-no-fa-v...zip` if you don't.
 
-Each resource pack also carries optional model files for reshaped mob bodies. The reshaped bodies need **OptiFine**, or **Entity Model Features (EMF)** on Fabric or NeoForge. Mobs Refreshed and Golems Refreshed need one of the two: many of their skins are drawn for the reshaped bodies and look scrambled in plain Minecraft. With EMF, Golems Refreshed also needs **Entity Texture Features (ETF)**.
+## Change the loot
 
-Mobs Refreshed comes as two files. Pick `mobs-refreshed-v...zip` if you use the **Fresh Animations** pack (it makes the mobs move, and needs EMF or OptiFine), and put Mobs Refreshed above it. Pick `mobs-refreshed-no-fa-v...zip` if you don't.
+You can change what's in every chest, barrel, pot and vault without editing
+JSON. Each data pack has a text file in [`loot/`](./loot) with three things to
+set:
 
-Each data pack folder contains the data pack (`.zip`), the loader mod (`.jar`, for Fabric / Forge / NeoForge / Quilt), and a `modrinth-description.md` used as the store page text. Resource pack folders hold just the `.zip` and their description.
+* `rarity`: how common an item is
+* `amount`: how many you get
+* `draws`: how full the container is
 
-## One download, every version from 26.2 to 26.4.1
+You can add and remove items too. When you're done, double-click
+`Build-Loot.exe`. It checks your item names first, then rebuilds the `.zip` and
+the `.jar`. On Linux and Mac, run [`tools/build_loot.py`](./tools/build_loot.py).
 
-Every pack works on **26.2**, **26.3**, **26.4** and **26.4.1** from the same file. 26.3 changed the way several things are written, so each pack carries a small extra folder with the 26.3 wording; Minecraft picks whichever set matches the version you are running and ignores the other. You do not have to choose a download.
+`Build-Loot.exe` doesn't know the items added in 26.4 yet. To use those, run
+`tools/build_loot.py` on Windows as well.
 
-## How these work
+The full guide is in [HOW TO CHANGE LOOT.txt](./loot/HOW%20TO%20CHANGE%20LOOT.txt).
 
-Each mod `.jar` is a Modrinth-style **data-pack-in-a-jar wrapper**: the same data pack payload plus loader metadata (`fabric.mod.json`, `quilt.mod.json`, `META-INF/mods.toml`, `META-INF/neoforge.mods.toml`) so mod loaders can load the data pack without dropping it into a world's `datapacks/` folder. There is no compiled code — Minecraft version compatibility is governed by the `min_format` / `max_format` block in `pack.mcmeta`. Use the `.zip` for a vanilla world data pack, or the `.jar` on a modded (Fabric/Forge/NeoForge/Quilt) client/server.
+## Change how often villages appear
 
-## Building from source
+Grand Capitals villages are a lot bigger than normal ones, so they're also
+further apart. To change that, make a small data pack of your own:
 
-The editable files live in [`src/`](./src), one folder per pack. Run `python3 tools/build_pack.py` to turn them back into the `.zip` and `.jar` you see in each project folder. The 26.3 folder inside each pack is generated automatically by `tools/convert_26_3.py`, so only the main files are ever edited by hand. Ancient Cities also has a small `v26_4` folder, for the one block in its loot that only exists from 26.4 on.
+1. Make a folder, for example `my-village-spacing`.
+2. Put a file called `pack.mcmeta` in it with this inside:
+   `{"pack": {"description": "Village spacing", "min_format": 107, "max_format": 999}}`
+3. Copy [villages.json from Grand Capitals](./src/grand-capitals/data/minecraft/worldgen/structure_set/villages.json)
+   to `data/minecraft/worldgen/structure_set/villages.json` in your folder.
+4. Change these two numbers. Both are in chunks, and a chunk is 16 blocks.
+   * `spacing` is roughly how far apart villages are. Lower means more villages.
+     Grand Capitals uses 40, plain Minecraft uses 34.
+   * `separation` is the closest two villages can be. Keep it lower than
+     `spacing`. Grand Capitals uses 12.
+5. Put the folder in your world's `datapacks` folder.
 
-## How to release
+Your pack has to load after Grand Capitals, so check that it comes later in
+`/datapack list`. Only new parts of the world change. Villages you already have
+stay where they are.
 
-Each pack is released on its own, by pushing a tag named after the pack and its new version.
+## Building the packs
 
-1. Raise `version` in `src/<pack>/pack.json` and add a `## v<version> - <date>` section at the top of that pack's `CHANGELOG.md`.
-2. Commit and push.
-3. Tag and push the tag, for example for Ancient Cities 1.7:
+The files to edit are in [`src/`](./src), one folder per pack. This turns them
+into the `.zip` and `.jar` files:
+
+```
+python3 tools/build_pack.py
+```
+
+Don't edit the `v26_3` folders. 26.3 writes some files differently, and
+`tools/convert_26_3.py` makes those folders for you on every build. The `v26_4`
+folder in Ancient Cities is made by hand, for one block that's new in 26.4.
+
+## Releasing a pack
+
+1. Raise `version` in `src/<pack>/pack.json`. For a data pack, also raise it in
+   the files in `src/<pack>/.loader`.
+2. Add a `## v<version> - <date>` section at the top of the pack's `CHANGELOG.md`.
+3. Commit and push.
+4. Push a tag with the pack's name and version:
 
    ```
    git tag ancient-cities-v1.7
    git push origin ancient-cities-v1.7
    ```
 
-GitHub then builds that pack, makes a GitHub release with the new changelog section, and uploads it to the pack's Modrinth page: the `.zip` as a data pack and the `.jar` as a mod, or just the `.zip` for a resource pack (Mobs Refreshed sends both of its zips in one version). A version with `alpha`, `beta` or `rc` in it goes up as an alpha or beta.
+GitHub builds the pack, makes the release and uploads it to Modrinth. If the tag
+and `pack.json` have different versions, it stops before uploading anything. Put
+`alpha`, `beta` or `rc` in the version to release it as an alpha or beta.
 
-The pack names to use are `ancient-cities`, `crazy-chambers`, `strongholds`, `woodland-mansions`, `grand-capitals`, `mobs-refreshed` and `boss-refreshed`. The release stops without uploading anything if the tag's version does not match `pack.json`.
+The names to use are `ancient-cities`, `crazy-chambers`, `strongholds`,
+`woodland-mansions`, `grand-capitals`, `mobs-refreshed`, `boss-refreshed` and
+`golems-refreshed`.
 
-The repository needs a secret called `MODRINTH_TOKEN` (a Modrinth personal access token that may create versions) under **Settings > Secrets and variables > Actions**. When a new Minecraft version comes out, add it to `MC_VERSIONS` in `.github/workflows/release.yml`.
-
-## Change how often villages appear (Grand Capitals)
-
-Grand Capitals villages are much bigger than normal ones, so they are spread further apart than in plain Minecraft. If you want more or fewer of them, you can make a tiny data pack of your own:
-
-1. Make a folder, for example `my-village-spacing`.
-2. Inside it, create `pack.mcmeta` containing: `{"pack": {"description": "Village spacing", "min_format": 107, "max_format": 999}}`
-3. Create the file `data/minecraft/worldgen/structure_set/villages.json` inside that folder, and copy [the one from Grand Capitals](./src/grand-capitals/data/minecraft/worldgen/structure_set/villages.json) into it.
-4. Change the two numbers:
-   - `spacing` is roughly how far apart villages are, measured in chunks (1 chunk = 16 blocks). Grand Capitals uses 40. Plain Minecraft uses 34. Lower means more villages.
-   - `separation` is the closest two villages may ever be, in chunks. It must be smaller than `spacing`. Grand Capitals uses 12.
-5. Put the folder in your world's `datapacks` folder. It works the same whether you use the Grand Capitals `.zip` or the mod `.jar`, as long as your pack loads after Grand Capitals (check with `/datapack list`; it should be listed later).
-
-Only new, unexplored parts of the world are affected. Villages that already generated stay where they are.
-
-## Customise the loot
-
-Every chest, barrel, pot and reward vault in these packs can be tuned without touching any JSON. Each pack has a plain-text settings file in [`loot/`](./loot) where you set how common each item is (`rarity`), how many drop (`amount`), and how full each container rolls (`draws`) — you can add or remove items too. Double-click **`Build-Loot.exe`** and it validates your changes (misspelled item names are caught before anything is written), then rebuilds every pack's `.zip` **and** `.jar` in sync. On Linux/Mac, run [`tools/build_loot.py`](./tools/build_loot.py) instead — it's identical. Full guide: [`loot/HOW TO CHANGE LOOT.txt`](./loot/HOW%20TO%20CHANGE%20LOOT.txt).
+The repository needs a `MODRINTH_TOKEN` secret that's allowed to create versions.
+For a new Minecraft version, add it to `MC_VERSIONS` in
+`.github/workflows/release.yml`.
 
 ## License
 
-Based on original works © [lukidonu](https://modrinth.com/user/lukidonu), released as *All Rights Reserved*; modifications and added code © [darkstarworks](https://modrinth.com/user/darkstarworks). These derivatives are published for the community under the same terms and will be removed or transferred at the original author's request.
+The original works are © [lukidonu](https://modrinth.com/user/lukidonu), All
+Rights Reserved. My changes and additions are ©
+[darkstarworks](https://modrinth.com/user/darkstarworks), under the same terms.
