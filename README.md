@@ -60,9 +60,13 @@ Mobs Refreshed has two downloads:
 
 ## Change the loot
 
-Download **[Loot-Editor.html](https://github.com/ESMP-FUN/minecraft-refresh-collection/releases/latest/download/Loot-Editor.html)** and double-click it. It opens in your
-browser, on Windows, Linux or Mac. There's nothing to install, and it works
-without internet.
+Open the **[Loot Editor](https://esmp-fun.github.io/minecraft-refresh-collection/)**
+in your browser, on Windows, Linux or Mac. There's nothing to install, and your
+pack never leaves your computer.
+
+Rather have it without internet? Download
+[Loot-Editor.html](https://github.com/ESMP-FUN/minecraft-refresh-collection/releases/latest/download/Loot-Editor.html)
+and double-click it.
 
 1. Open the `.zip` or `.jar` of a data pack in it.
 2. Pick a chest, barrel, pot or vault on the left.
@@ -118,7 +122,8 @@ python3 tools/check.py
 ```
 
 The loot editor is made from the files in `tools/editor`. Run
-`python3 tools/build_editor.py` after changing those.
+`python3 tools/build_editor.py` after changing those. Pushing the result
+to `main` also updates the page online.
 
 ## Releasing a pack
 
