@@ -9,6 +9,10 @@
 ### Trial Chambers, but **bigger, wilder, and far less repetitive.** 
 This data pack overhauls Trial Chamber generation so every chamber comes out larger. <br>Far more varied and interesting layouts, instead of the same handful of vanilla rooms.
 
+[![Discord](https://img.shields.io/badge/join_%E2%86%92_-_Discord-gray?style=flat&logo=discord&logoSize=amd)](https://discord.gg/aWMU2JNXex)
+[![Ko-Fi](https://img.shields.io/badge/support_%E2%86%92_-_KoFi-gray?style=flat&logo=kofi&logoSize=amd)](https://ko-fi.com/darkstarworks)
+[![Patreon](https://img.shields.io/badge/support_%E2%86%92_-_Patreon-gray?style=flat&logo=patreon&logoSize=amd)](https://patreon.com/cw/darkstarworks)
+
 <br>
 
 > **Works great with [Better Trial Chambers](https://modrinth.com/plugin/bettertrialchambers):** the **trial spawners** and **trial vaults** can be paired with BTC (+ its premium modules) to snapshot, protect, auto-reset and manage loot for each chamber easily.

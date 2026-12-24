@@ -7,6 +7,10 @@
 ### Woodland Mansions **reimagined**
 Larger, more varied, and actually worth the long trek out to find one. This data pack replaces the repetitive vanilla mansion layout with bigger, more interesting structures to explore and traverse.
 
+[![Discord](https://img.shields.io/badge/join_%E2%86%92_-_Discord-gray?style=flat&logo=discord&logoSize=amd)](https://discord.gg/aWMU2JNXex)
+[![Ko-Fi](https://img.shields.io/badge/support_%E2%86%92_-_KoFi-gray?style=flat&logo=kofi&logoSize=amd)](https://ko-fi.com/darkstarworks)
+[![Patreon](https://img.shields.io/badge/support_%E2%86%92_-_Patreon-gray?style=flat&logo=patreon&logoSize=amd)](https://patreon.com/cw/darkstarworks)
+
 <br>
 
 > **Works great with [Better Trial Chambers](https://modrinth.com/plugin/bettertrialchambers):** the **trial spawners** and **trial vaults** can be paired with BTC (+ its premium modules) to snapshot, protect, auto-reset and manage loot for each chamber easily.

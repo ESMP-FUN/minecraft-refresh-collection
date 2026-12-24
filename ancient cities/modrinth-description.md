@@ -5,14 +5,17 @@
 <br>
 
 ### New **Ancient Cities** to get lost in
-Bigger, more varied, and far more rewarding to explore than the vanilla deep-dark layout. This data pack overhauls Ancient City generation so every city comes out larger, with more custom buildings, bridges and structures instead of the same handful of vanilla rooms — all while the Warden still lurks in the dark below.
+Bigger, more varied, and far more rewarding to explore than the vanilla deep-dark layout.
+
+This data pack overhauls Ancient City generation so every city comes out larger with more custom buildings, bridges and structures instead of the same handful of vanilla rooms.
+
+All while the Warden still lurks in the dark below.
 
 <br>
 
-> **Pairs perfectly with Better Ancient Cities:** these cities still generate as regular `minecraft:ancient_city` structures, so a management plugin like Better Ancient Cities (AncientCityPro) can discover, snapshot, protect, auto-reset and manage loot. <br>
+> **Pairs perfectly with [Better Ancient Cities](https://github.com/ESMP-FUN/BetterAncientCities):** these cities still generate as regular `minecraft:ancient_city` structures, so a management plugin like [Better Ancient Cities](https://github.com/ESMP-FUN/BetterAncientCities) can discover, snapshot, protect, auto-reset and manage loot. <br>
 Turn your Ancient Cities into renewable, multiplayer-friendly content.
 
-Find it alongside my other plugins in the [ESMP collection](https://modrinth.com/organization/esmp).
 
 <br>
 
